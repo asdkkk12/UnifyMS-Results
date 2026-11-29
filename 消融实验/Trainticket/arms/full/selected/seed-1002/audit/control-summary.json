@@ -1,0 +1,20 @@
+{
+	"mode":"jev",
+	"status":"success",
+	"policyVersion":"online-novelty-gain-history-v1",
+	"promptVersion":"novelty-gain-history-choice-v2",
+	"contextHash":"7e613c2625d127c2ed120caa11c7c27eb32c5bbf8168ef8911aa6ff30c21b124",
+	"auditDirectory":"/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/trainticket-ed-screen-20261127/arms/full/seed-1002/audit",
+	"observedGenerations":100,
+	"decisionCount":9,
+	"requestCount":9,
+	"fallbackCount":0,
+	"finalProbability":0.5,
+	"knownTokens":0,
+	"usageComplete":false,
+	"totalTokens":null,
+	"totalResponseMillis":3864.782167,
+	"monitoringMillis":33438.412082,
+	"controlMillis":3865.4652909999995,
+	"auditMillis":46.99933699999998
+}

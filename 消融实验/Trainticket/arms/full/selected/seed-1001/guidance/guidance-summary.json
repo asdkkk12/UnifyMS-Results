@@ -1,0 +1,30 @@
+{
+	"version":"nominal-10gen-llm-consistency-batch-v1",
+	"mode":"jev",
+	"contextHash":"1fcc86658ed8feae67d1b7c8b2c2d669785b6a0730976b8f41c678879611307e",
+	"windowCount":9,
+	"candidateEvaluations":27,
+	"guidanceMillis":487150.876791,
+	"auditDirectory":"/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/trainticket-ed-screen-20261127/arms/full/seed-1001/guidance",
+	"llm":{
+		"requestCount":32,
+		"failureCount":3,
+		"localBudgetRejectedCount":0,
+		"knownTokens":722677,
+		"usageComplete":false,
+		"responseMillis":486171.5460830001,
+		"totalTokens":null
+	},
+	"jev":{
+		"requestCount":1,
+		"failureCount":0,
+		"localBudgetRejectedCount":0,
+		"knownTokens":0,
+		"usageComplete":false,
+		"responseMillis":537.145958,
+		"totalTokens":null
+	},
+	"selectedCount":0,
+	"retainedCount":0,
+	"retentionRate":null
+}

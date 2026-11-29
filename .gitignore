@@ -1,0 +1,5 @@
+# Ignore Markdown files at every depth
+*.[mM][dD]
+
+# macOS metadata
+.DS_Store

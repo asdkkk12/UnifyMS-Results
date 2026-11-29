@@ -1,0 +1,443 @@
+{
+  "bounds": {
+    "IFN": {
+      "min": 4.6957,
+      "max": 13.6667
+    },
+    "CHD": {
+      "min": 0.0249,
+      "max": 0.2662
+    },
+    "Instability": {
+      "min": 0.2803,
+      "max": 0.5244
+    },
+    "UCM": {
+      "min": 0.004,
+      "max": 0.1391
+    },
+    "CMQ": {
+      "min": 0.01,
+      "max": 0.0697
+    }
+  },
+  "ideal": [
+    0,
+    1,
+    1,
+    1,
+    1
+  ],
+  "order": [
+    "IFN",
+    "CHD",
+    "Instability",
+    "UCM",
+    "CMQ"
+  ],
+  "zeroSpan": "zero contribution",
+  "formula": "sqrt(sum((z-ideal)^2))",
+  "aggregation": "mean of per-run ED",
+  "runs": [
+    {
+      "arm": "full",
+      "seed": 101,
+      "IFN": 9.2222,
+      "CHD": 0.0799,
+      "Instability": 0.5161,
+      "UCM": 0.0327,
+      "CMQ": 0.0246,
+      "ED": 1.429262049635047
+    },
+    {
+      "arm": "full",
+      "seed": 103,
+      "IFN": 5.0,
+      "CHD": 0.0681,
+      "Instability": 0.2866,
+      "UCM": 0.092,
+      "CMQ": 0.0277,
+      "ED": 1.4968868235787178
+    },
+    {
+      "arm": "full",
+      "seed": 107,
+      "IFN": 5.15,
+      "CHD": 0.0509,
+      "Instability": 0.3476,
+      "UCM": 0.0876,
+      "CMQ": 0.0361,
+      "ED": 1.3361692934947669
+    },
+    {
+      "arm": "full",
+      "seed": 109,
+      "IFN": 4.6957,
+      "CHD": 0.0427,
+      "Instability": 0.3513,
+      "UCM": 0.1216,
+      "CMQ": 0.0304,
+      "ED": 1.3456995617794478
+    },
+    {
+      "arm": "full",
+      "seed": 113,
+      "IFN": 12.3333,
+      "CHD": 0.2054,
+      "Instability": 0.4177,
+      "UCM": 0.0228,
+      "CMQ": 0.0265,
+      "ED": 1.498017664867258
+    },
+    {
+      "arm": "full",
+      "seed": 127,
+      "IFN": 8.0833,
+      "CHD": 0.1343,
+      "Instability": 0.3173,
+      "UCM": 0.0445,
+      "CMQ": 0.0289,
+      "ED": 1.4555348120759395
+    },
+    {
+      "arm": "full",
+      "seed": 131,
+      "IFN": 5.5,
+      "CHD": 0.0763,
+      "Instability": 0.3025,
+      "UCM": 0.0865,
+      "CMQ": 0.0202,
+      "ED": 1.5142109159782653
+    },
+    {
+      "arm": "full",
+      "seed": 137,
+      "IFN": 5.5,
+      "CHD": 0.063,
+      "Instability": 0.3774,
+      "UCM": 0.1091,
+      "CMQ": 0.0179,
+      "ED": 1.3718610494932415
+    },
+    {
+      "arm": "full",
+      "seed": 139,
+      "IFN": 13.6667,
+      "CHD": 0.2662,
+      "Instability": 0.3515,
+      "UCM": 0.014,
+      "CMQ": 0.0144,
+      "ED": 1.7936500675234628
+    },
+    {
+      "arm": "full",
+      "seed": 149,
+      "IFN": 8.875,
+      "CHD": 0.12,
+      "Instability": 0.5244,
+      "UCM": 0.0135,
+      "CMQ": 0.023,
+      "ED": 1.4353897812582737
+    },
+    {
+      "arm": "without-offline",
+      "seed": 101,
+      "IFN": 11.25,
+      "CHD": 0.1603,
+      "Instability": 0.3377,
+      "UCM": 0.0239,
+      "CMQ": 0.0155,
+      "ED": 1.691960158045313
+    },
+    {
+      "arm": "without-offline",
+      "seed": 103,
+      "IFN": 5.6667,
+      "CHD": 0.0514,
+      "Instability": 0.3317,
+      "UCM": 0.09,
+      "CMQ": 0.0232,
+      "ED": 1.4717657629304457
+    },
+    {
+      "arm": "without-offline",
+      "seed": 107,
+      "IFN": 4.9524,
+      "CHD": 0.0624,
+      "Instability": 0.3234,
+      "UCM": 0.0776,
+      "CMQ": 0.0362,
+      "ED": 1.3835811444733757
+    },
+    {
+      "arm": "without-offline",
+      "seed": 109,
+      "IFN": 5.4118,
+      "CHD": 0.0549,
+      "Instability": 0.3676,
+      "UCM": 0.0466,
+      "CMQ": 0.0292,
+      "ED": 1.454235683710963
+    },
+    {
+      "arm": "without-offline",
+      "seed": 113,
+      "IFN": 5.3889,
+      "CHD": 0.0761,
+      "Instability": 0.3355,
+      "UCM": 0.0352,
+      "CMQ": 0.0497,
+      "ED": 1.3889466937278954
+    },
+    {
+      "arm": "without-offline",
+      "seed": 127,
+      "IFN": 7.8462,
+      "CHD": 0.0962,
+      "Instability": 0.3691,
+      "UCM": 0.0436,
+      "CMQ": 0.0182,
+      "ED": 1.5060842589767915
+    },
+    {
+      "arm": "without-offline",
+      "seed": 131,
+      "IFN": 5.0476,
+      "CHD": 0.0459,
+      "Instability": 0.3492,
+      "UCM": 0.0721,
+      "CMQ": 0.0332,
+      "ED": 1.4035483016580135
+    },
+    {
+      "arm": "without-offline",
+      "seed": 137,
+      "IFN": 5.5789,
+      "CHD": 0.0629,
+      "Instability": 0.3372,
+      "UCM": 0.0723,
+      "CMQ": 0.0142,
+      "ED": 1.5544744926611131
+    },
+    {
+      "arm": "without-offline",
+      "seed": 139,
+      "IFN": 6.2,
+      "CHD": 0.0944,
+      "Instability": 0.3234,
+      "UCM": 0.0179,
+      "CMQ": 0.0451,
+      "ED": 1.4790797625203151
+    },
+    {
+      "arm": "without-offline",
+      "seed": 149,
+      "IFN": 5.4444,
+      "CHD": 0.059,
+      "Instability": 0.3301,
+      "UCM": 0.0651,
+      "CMQ": 0.0453,
+      "ED": 1.3582925071857845
+    },
+    {
+      "arm": "without-probability",
+      "seed": 101,
+      "IFN": 9.2222,
+      "CHD": 0.0799,
+      "Instability": 0.5161,
+      "UCM": 0.0327,
+      "CMQ": 0.0246,
+      "ED": 1.429262049635047
+    },
+    {
+      "arm": "without-probability",
+      "seed": 103,
+      "IFN": 11.7143,
+      "CHD": 0.1915,
+      "Instability": 0.4853,
+      "UCM": 0.017,
+      "CMQ": 0.0124,
+      "ED": 1.5721361876811086
+    },
+    {
+      "arm": "without-probability",
+      "seed": 107,
+      "IFN": 5.15,
+      "CHD": 0.0509,
+      "Instability": 0.3476,
+      "UCM": 0.0876,
+      "CMQ": 0.0361,
+      "ED": 1.3361692934947669
+    },
+    {
+      "arm": "without-probability",
+      "seed": 109,
+      "IFN": 4.8,
+      "CHD": 0.0521,
+      "Instability": 0.2803,
+      "UCM": 0.0825,
+      "CMQ": 0.0662,
+      "ED": 1.402266505686298
+    },
+    {
+      "arm": "without-probability",
+      "seed": 113,
+      "IFN": 6.2941,
+      "CHD": 0.0636,
+      "Instability": 0.3339,
+      "UCM": 0.1091,
+      "CMQ": 0.0592,
+      "ED": 1.1941527830605683
+    },
+    {
+      "arm": "without-probability",
+      "seed": 127,
+      "IFN": 8.0833,
+      "CHD": 0.1343,
+      "Instability": 0.3173,
+      "UCM": 0.0445,
+      "CMQ": 0.0289,
+      "ED": 1.4555348120759395
+    },
+    {
+      "arm": "without-probability",
+      "seed": 131,
+      "IFN": 5.1905,
+      "CHD": 0.0251,
+      "Instability": 0.3063,
+      "UCM": 0.1391,
+      "CMQ": 0.0281,
+      "ED": 1.511706774405606
+    },
+    {
+      "arm": "without-probability",
+      "seed": 137,
+      "IFN": 5.5789,
+      "CHD": 0.0249,
+      "Instability": 0.3913,
+      "UCM": 0.0508,
+      "CMQ": 0.0697,
+      "ED": 1.3168864297846399
+    },
+    {
+      "arm": "without-probability",
+      "seed": 139,
+      "IFN": 7.25,
+      "CHD": 0.252,
+      "Instability": 0.492,
+      "UCM": 0.004,
+      "CMQ": 0.01,
+      "ED": 1.4498797700778348
+    },
+    {
+      "arm": "without-probability",
+      "seed": 149,
+      "IFN": 8.875,
+      "CHD": 0.12,
+      "Instability": 0.5244,
+      "UCM": 0.0135,
+      "CMQ": 0.023,
+      "ED": 1.4353897812582737
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 101,
+      "IFN": 9.2222,
+      "CHD": 0.0799,
+      "Instability": 0.5161,
+      "UCM": 0.0327,
+      "CMQ": 0.0246,
+      "ED": 1.429262049635047
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 103,
+      "IFN": 5.0,
+      "CHD": 0.0681,
+      "Instability": 0.2866,
+      "UCM": 0.092,
+      "CMQ": 0.0277,
+      "ED": 1.4968868235787178
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 107,
+      "IFN": 5.15,
+      "CHD": 0.0509,
+      "Instability": 0.3476,
+      "UCM": 0.0876,
+      "CMQ": 0.0361,
+      "ED": 1.3361692934947669
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 109,
+      "IFN": 4.6957,
+      "CHD": 0.0427,
+      "Instability": 0.3513,
+      "UCM": 0.1216,
+      "CMQ": 0.0304,
+      "ED": 1.3456995617794478
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 113,
+      "IFN": 12.0,
+      "CHD": 0.201,
+      "Instability": 0.4236,
+      "UCM": 0.0252,
+      "CMQ": 0.0233,
+      "ED": 1.4904120941530175
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 127,
+      "IFN": 4.9048,
+      "CHD": 0.0661,
+      "Instability": 0.3682,
+      "UCM": 0.0965,
+      "CMQ": 0.022,
+      "ED": 1.3548090283510643
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 131,
+      "IFN": 5.1905,
+      "CHD": 0.0251,
+      "Instability": 0.3063,
+      "UCM": 0.1391,
+      "CMQ": 0.0281,
+      "ED": 1.511706774405606
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 137,
+      "IFN": 5.5789,
+      "CHD": 0.0249,
+      "Instability": 0.3913,
+      "UCM": 0.0508,
+      "CMQ": 0.0697,
+      "ED": 1.3168864297846399
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 139,
+      "IFN": 7.25,
+      "CHD": 0.252,
+      "Instability": 0.492,
+      "UCM": 0.004,
+      "CMQ": 0.01,
+      "ED": 1.4498797700778348
+    },
+    {
+      "arm": "without-guidance",
+      "seed": 149,
+      "IFN": 8.875,
+      "CHD": 0.12,
+      "Instability": 0.5244,
+      "UCM": 0.0135,
+      "CMQ": 0.023,
+      "ED": 1.4353897812582737
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "runs": 40,
+  "ed": "recomputed from all forty representatives",
+  "aggregation": "mean and sample standard deviation verified",
+  "exports": {
+    "req": 40,
+    "html": 40,
+    "usecaseSVG": 40,
+    "domainSVG": 40
+  },
+  "relativeLinks": "verified",
+  "credentialScan": "passed"
+}
