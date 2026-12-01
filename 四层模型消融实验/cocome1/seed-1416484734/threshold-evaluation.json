@@ -1,0 +1,15 @@
+{
+  "attempt": 28,
+  "seed": 1416484734,
+  "ED": 0.7784744191698796,
+  "thresholdPassed": true,
+  "MS_Num": 2,
+  "run": "seed-1416484734/run.json",
+  "originalForcedGroupsValid": true,
+  "IFN": 5.0,
+  "CHD": 0.2965,
+  "CMQ": 0.2014,
+  "Instability": 0.5,
+  "UCM": 0.2629,
+  "sourceAttemptRun": "audit/cocome1-all-attempts-20261130-235547/attempts/0028-seed-1416484734/run.json"
+}

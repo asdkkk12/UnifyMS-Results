@@ -1,5 +1,9 @@
-# Ignore Markdown files at every depth
+# Ignore Markdown files and their backup copies at every depth
 *.[mM][dD]
+*.[mM][dD].*
+*.[mM][dD]-*
 
-# macOS metadata
+# Local system and Python cache files
 .DS_Store
+__pycache__/
+*.pyc

@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "case": "java-online-taxi",
+  "formalRuns": 50,
+  "calibrationRuns": 5,
+  "independentlyReevaluated": 50,
+  "EDRecomputed": 50,
+  "maskSnapshotsChecked": 50,
+  "meanAndStdChecks": 35,
+  "rankingChecks": 6,
+  "pairedSeedsChecked": true,
+  "inputUnchanged": true,
+  "resultDependentRetries": false
+}

@@ -1,0 +1,36 @@
+{
+  "caseId": "Spring",
+  "inputName": "Spring.remodel",
+  "protocolVersion": "four-input-layer-nsga2-v1",
+  "inputSource": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/spring-ablation-20261114-rerun2/shared/Spring.remodel",
+  "inputSha256": "11b712b6f27c990ddb86be946ceb57f0e1dd4b4cbc2787089db4df647bacfa02",
+  "implementationHash": "6c00d94c5454d5138c84d538c5279139c26f11c70258faa54b20aa1089eb31d4",
+  "generations": 100,
+  "populationSize": 400,
+  "crossoverProbability": 0.7,
+  "moveProbability": 0.5,
+  "formalSeeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "calibrationSeed": 11,
+  "startedAt": "2026-11-30T23:19:50.359299+08:00",
+  "sourceScriptSha256": "164e1bc3258c00da419b4ef4ff2de505d1e4d9d6fb59c26651cc70989b0493a2",
+  "algorithm": "NSGA-II only",
+  "arms": {
+    "full": "Full：完整输入",
+    "without-usecases": "−U：缺失用例信息",
+    "without-entities": "−E：缺失实体信息",
+    "without-operations": "−O：缺失操作信息",
+    "without-actors": "−A：缺失参与者信息"
+  },
+  "stoppingRule": "fixed paired seeds for all arms; no result-dependent retries"
+}

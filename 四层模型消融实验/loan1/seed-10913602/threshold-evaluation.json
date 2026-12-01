@@ -1,0 +1,16 @@
+{
+  "attempt": 1,
+  "seed": 10913602,
+  "ED": 0.7965060407240726,
+  "thresholdPassed": true,
+  "MS_Num": 6,
+  "run": "seed-10913602/run.json",
+  "originalForcedGroupsValid": true,
+  "IFN": 3.6667,
+  "CHD": 0.4488,
+  "CMQ": 0.4746,
+  "Instability": 0.4028,
+  "UCM": 0.3697,
+  "eligible": true,
+  "sourceAttemptRun": "audit/loan1-all-attempts-20261201-001237/attempts/0001-seed-10913602/run.json"
+}

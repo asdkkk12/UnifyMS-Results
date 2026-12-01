@@ -1,0 +1,200 @@
+{
+  "selected": [
+    {
+      "attempt": 3,
+      "seed": 1975613658,
+      "ED": 0.8694367111556773,
+      "thresholdPassed": true,
+      "MS_Num": 4,
+      "run": "attempts/0003-seed-1975613658/run.json",
+      "originalForcedGroupsValid": true,
+      "IFN": 5.75,
+      "CHD": 0.3114,
+      "CMQ": 0.1699,
+      "Instability": 0.4125,
+      "UCM": 0.3781
+    },
+    {
+      "attempt": 7,
+      "seed": 2036113554,
+      "ED": 0.7860454892707783,
+      "thresholdPassed": true,
+      "MS_Num": 2,
+      "run": "attempts/0007-seed-2036113554/run.json",
+      "originalForcedGroupsValid": true,
+      "IFN": 1.0,
+      "CHD": 0.2965,
+      "CMQ": 0.1239,
+      "Instability": 0.5,
+      "UCM": 0.2629
+    },
+    {
+      "attempt": 8,
+      "seed": 1807307752,
+      "ED": 0.8433711008173639,
+      "thresholdPassed": true,
+      "MS_Num": 4,
+      "run": "attempts/0008-seed-1807307752/run.json",
+      "originalForcedGroupsValid": true,
+      "IFN": 6.0,
+      "CHD": 0.2478,
+      "CMQ": 0.2864,
+      "Instability": 0.3958,
+      "UCM": 0.3428
+    },
+    {
+      "attempt": 11,
+      "seed": 1018247152,
+      "ED": 0.8603431718059227,
+      "thresholdPassed": true,
+      "MS_Num": 3,
+      "run": "attempts/0011-seed-1018247152/run.json",
+      "originalForcedGroupsValid": true,
+      "IFN": 5.3333,
+      "CHD": 0.2743,
+      "CMQ": 0.2342,
+      "Instability": 0.4365,
+      "UCM": 0.2052
+    },
+    {
+      "attempt": 19,
+      "seed": 1063985458,
+      "ED": 0.8565095900803436,
+      "thresholdPassed": true,
+      "MS_Num": 2,
+      "run": "attempts/0019-seed-1063985458/run.json",
+      "originalForcedGroupsValid": true,
+      "IFN": 4.0,
+      "CHD": 0.2965,
+      "CMQ": 0.1137,
+      "Instability": 0.5,
+      "UCM": 0.2629
+    },
+    {
+      "attempt": 20,
+      "seed": 442777597,
+      "ED": 0.8565095900803436,
+      "thresholdPassed": true,
+      "MS_Num": 2,
+      "run": "attempts/0020-seed-442777597/run.json",
+      "originalForcedGroupsValid": true,
+      "IFN": 4.0,
+      "CHD": 0.2965,
+      "CMQ": 0.1137,
+      "Instability": 0.5,
+      "UCM": 0.2629
+    },
+    {
+      "attempt": 22,
+      "seed": 2048901230,
+      "ED": 0.817775537140455,
+      "thresholdPassed": true,
+      "MS_Num": 4,
+      "run": "attempts/0022-seed-2048901230/run.json",
+      "originalForcedGroupsValid": true,
+      "IFN": 6.5,
+      "CHD": 0.3019,
+      "CMQ": 0.3028,
+      "Instability": 0.4274,
+      "UCM": 0.2715
+    },
+    {
+      "attempt": 24,
+      "seed": 1563057507,
+      "ED": 0.7784744191698796,
+      "thresholdPassed": true,
+      "MS_Num": 2,
+      "run": "attempts/0024-seed-1563057507/run.json",
+      "originalForcedGroupsValid": true,
+      "IFN": 5.0,
+      "CHD": 0.2965,
+      "CMQ": 0.2014,
+      "Instability": 0.5,
+      "UCM": 0.2629
+    },
+    {
+      "attempt": 28,
+      "seed": 1416484734,
+      "ED": 0.7784744191698796,
+      "thresholdPassed": true,
+      "MS_Num": 2,
+      "run": "attempts/0028-seed-1416484734/run.json",
+      "originalForcedGroupsValid": true,
+      "IFN": 5.0,
+      "CHD": 0.2965,
+      "CMQ": 0.2014,
+      "Instability": 0.5,
+      "UCM": 0.2629
+    },
+    {
+      "attempt": 30,
+      "seed": 948762991,
+      "ED": 0.8391812074451336,
+      "thresholdPassed": true,
+      "MS_Num": 4,
+      "run": "attempts/0030-seed-948762991/run.json",
+      "originalForcedGroupsValid": true,
+      "IFN": 6.0,
+      "CHD": 0.3114,
+      "CMQ": 0.218,
+      "Instability": 0.4063,
+      "UCM": 0.3781
+    }
+  ],
+  "statistics": {
+    "MS_Num": {
+      "mean": 2.9,
+      "sampleStd": 0.9944289260117533
+    },
+    "IFN": {
+      "mean": 4.8583300000000005,
+      "sampleStd": 1.5889509118003335
+    },
+    "CHD": {
+      "mean": 0.29292999999999997,
+      "sampleStd": 0.018886388396585168
+    },
+    "CMQ": {
+      "mean": 0.19654,
+      "sampleStd": 0.0674975258805832
+    },
+    "Instability": {
+      "mean": 0.45785,
+      "sampleStd": 0.0457412590314016
+    },
+    "UCM": {
+      "mean": 0.28902,
+      "sampleStd": 0.05725847438492304
+    },
+    "ED": {
+      "mean": 0.8286121236135777,
+      "sampleStd": 0.03577166066170688
+    }
+  },
+  "attempts": 30,
+  "passingAttempts": 10,
+  "threshold": 0.871632,
+  "edBounds": {
+    "IFN": {
+      "min": 1.0,
+      "max": 11.0
+    },
+    "CHD": {
+      "min": 0.0193,
+      "max": 0.314
+    },
+    "Instability": {
+      "min": 0.2634,
+      "max": 0.5
+    },
+    "UCM": {
+      "min": -0.1247,
+      "max": 0.5365
+    },
+    "CMQ": {
+      "min": -0.055,
+      "max": 0.4801
+    }
+  },
+  "selectionConditioned": true
+}

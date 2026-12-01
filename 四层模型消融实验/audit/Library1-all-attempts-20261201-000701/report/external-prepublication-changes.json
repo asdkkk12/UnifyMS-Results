@@ -1,0 +1,6 @@
+{
+  "alreadyAbsent": [
+    "cocome1/selected-ten.csv"
+  ],
+  "action": "Preserve current state; do not restore or modify unrelated files"
+}

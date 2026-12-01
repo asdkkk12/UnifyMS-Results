@@ -1,0 +1,15 @@
+{
+  "attempt": 25,
+  "seed": 1237338552,
+  "ED": 0.8856650310901263,
+  "thresholdPassed": false,
+  "MS_Num": 6,
+  "run": "attempts/0025-seed-1237338552/run.json",
+  "originalForcedGroupsValid": true,
+  "IFN": 3.5,
+  "CHD": 0.4905,
+  "CMQ": 0.4701,
+  "Instability": 0.3639,
+  "UCM": 0.2177,
+  "eligible": false
+}

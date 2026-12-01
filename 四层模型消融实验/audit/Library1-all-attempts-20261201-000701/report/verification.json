@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "allAttempts": 21,
+  "independentlyReevaluated": 21,
+  "selected": 10,
+  "threshold": 1.12248,
+  "allSelectedStrictlyBelowThreshold": true,
+  "allSelectedOriginalForcedGroupsValid": true,
+  "maxSelectedED": 1.1122025273307867,
+  "meanSelectedED": 1.0920558175467105,
+  "frozenEDBounds": true,
+  "allAttemptsRetained": true,
+  "firstTenEligibleInPredeclaredOrder": true
+}

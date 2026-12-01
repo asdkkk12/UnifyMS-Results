@@ -1,0 +1,204 @@
+{
+  "exploratory": true,
+  "selectionConditioned": true,
+  "comparableToUnbiasedAblation": false,
+  "attempts": 30,
+  "selected": 10,
+  "rejectedByThreshold": 20,
+  "selectedStatistics": {
+    "MS_Num": {
+      "mean": 2.9,
+      "sampleStd": 0.9944289260117533
+    },
+    "IFN": {
+      "mean": 4.8583300000000005,
+      "sampleStd": 1.5889509118003335
+    },
+    "CHD": {
+      "mean": 0.29292999999999997,
+      "sampleStd": 0.018886388396585168
+    },
+    "CMQ": {
+      "mean": 0.19654,
+      "sampleStd": 0.0674975258805832
+    },
+    "Instability": {
+      "mean": 0.45785,
+      "sampleStd": 0.0457412590314016
+    },
+    "UCM": {
+      "mean": 0.28902,
+      "sampleStd": 0.05725847438492304
+    },
+    "ED": {
+      "mean": 0.8286121236135777,
+      "sampleStd": 0.03577166066170688
+    }
+  },
+  "selectedUniquePartitions": 8,
+  "originalFullStatistics": {
+    "MS_Num": {
+      "mean": 4.2,
+      "sampleStd": 1.3165611772087666
+    },
+    "IFN": {
+      "mean": 4.99667,
+      "sampleStd": 2.234561304223568
+    },
+    "CHD": {
+      "mean": 0.2932,
+      "sampleStd": 0.0278713313480198
+    },
+    "Instability": {
+      "mean": 0.399,
+      "sampleStd": 0.06965763896850559
+    },
+    "UCM": {
+      "mean": 0.30056,
+      "sampleStd": 0.11267499180287424
+    },
+    "CMQ": {
+      "mean": 0.18148,
+      "sampleStd": 0.09128048105823185
+    },
+    "ED": {
+      "mean": 0.9783840311603933,
+      "sampleStd": 0.11449937066408969
+    },
+    "originalForcedGroupsValidRuns": 10
+  },
+  "mixedSamplingDescriptiveRankings": {
+    "IFN": [
+      {
+        "arm": "without-actors",
+        "mean": 4.00333
+      },
+      {
+        "arm": "full",
+        "mean": 4.8583300000000005
+      },
+      {
+        "arm": "without-operations",
+        "mean": 5.80833
+      },
+      {
+        "arm": "without-usecases",
+        "mean": 5.92333
+      },
+      {
+        "arm": "without-entities",
+        "mean": 8.5
+      }
+    ],
+    "CHD": [
+      {
+        "arm": "full",
+        "mean": 0.29292999999999997
+      },
+      {
+        "arm": "without-actors",
+        "mean": 0.26613
+      },
+      {
+        "arm": "without-entities",
+        "mean": 0.1077
+      },
+      {
+        "arm": "without-operations",
+        "mean": 0.09583
+      },
+      {
+        "arm": "without-usecases",
+        "mean": 0.03689
+      }
+    ],
+    "Instability": [
+      {
+        "arm": "without-entities",
+        "mean": 0.5
+      },
+      {
+        "arm": "full",
+        "mean": 0.45785
+      },
+      {
+        "arm": "without-actors",
+        "mean": 0.41237
+      },
+      {
+        "arm": "without-operations",
+        "mean": 0.39606
+      },
+      {
+        "arm": "without-usecases",
+        "mean": 0.35476
+      }
+    ],
+    "UCM": [
+      {
+        "arm": "without-actors",
+        "mean": 0.3111
+      },
+      {
+        "arm": "without-entities",
+        "mean": 0.3031
+      },
+      {
+        "arm": "full",
+        "mean": 0.28902
+      },
+      {
+        "arm": "without-operations",
+        "mean": 0.19587000000000002
+      },
+      {
+        "arm": "without-usecases",
+        "mean": -0.00672
+      }
+    ],
+    "CMQ": [
+      {
+        "arm": "without-usecases",
+        "mean": 0.39899
+      },
+      {
+        "arm": "without-operations",
+        "mean": 0.32431
+      },
+      {
+        "arm": "without-actors",
+        "mean": 0.24
+      },
+      {
+        "arm": "full",
+        "mean": 0.19654
+      },
+      {
+        "arm": "without-entities",
+        "mean": 0.009399999999999999
+      }
+    ],
+    "ED": [
+      {
+        "arm": "full",
+        "mean": 0.8286121236135777
+      },
+      {
+        "arm": "without-actors",
+        "mean": 0.8716317445165375
+      },
+      {
+        "arm": "without-operations",
+        "mean": 1.2191246699500446
+      },
+      {
+        "arm": "without-entities",
+        "mean": 1.409035707851125
+      },
+      {
+        "arm": "without-usecases",
+        "mean": 1.5236428368415245
+      }
+    ]
+  }
+}
