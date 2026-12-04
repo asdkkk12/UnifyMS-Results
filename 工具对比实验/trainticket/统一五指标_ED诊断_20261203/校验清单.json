@@ -1,0 +1,31 @@
+{
+  "original_archive_files_unchanged": 150,
+  "source_files_verified": 19,
+  "files": [
+    {
+      "path": "operation_domain_sensitivity.json",
+      "sha256": "71c9506808cbe36b67284ee8f2b0189df285acfdc85cd26da35290e8bfd582ae",
+      "bytes": 3201
+    },
+    {
+      "path": "trainticket_ed_domain_sensitivity.py",
+      "sha256": "8114a8719c069361bbc63634678c3340935ae4df347aa2cdca5a451099c66d5b",
+      "bytes": 3399
+    },
+    {
+      "path": "trainticket_unified_ed_20261203.py",
+      "sha256": "11f33e5e332dc21fade70b9ad52d3f67c6496eaa6319eb558e49f783c2117423",
+      "bytes": 20528
+    },
+    {
+      "path": "uniform_metrics_ed_diagnostic.json",
+      "sha256": "0ca13a4429eaa58695569e477092392fe0b712a3e548037cf483db0758f1b109",
+      "bytes": 388309
+    },
+    {
+      "path": "统一五指标_ED诊断结果.txt",
+      "sha256": "178767bd84210192a8e5b59d71eefad7b3384c4d7a65ba90cc36142512045c33",
+      "bytes": 4050
+    }
+  ]
+}

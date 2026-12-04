@@ -1,0 +1,15 @@
+{
+  "case": "Library",
+  "input": "/Users/yuanyaowu/Desktop/新实验/library/input/library.remodel",
+  "mode": "report",
+  "stages": [
+    {
+      "stage": "export-visualize-report",
+      "status": "success",
+      "seconds": 0.244224583
+    }
+  ],
+  "status": "success",
+  "report": "/Users/yuanyaowu/Desktop/新实验/library/report/analysis.md",
+  "elapsedSeconds": 0.24432062499999996
+}

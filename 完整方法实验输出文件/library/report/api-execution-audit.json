@@ -1,0 +1,26 @@
+{
+  "case": "library",
+  "batchId": "two-case-rerun-20261203-221815",
+  "calls": {
+    "generator": {
+      "success": 655,
+      "records": 687,
+      "failed": 32
+    },
+    "selection": {
+      "success": 55,
+      "records": 55,
+      "failed": 0
+    }
+  },
+  "onlineControl": {
+    "requestCount": 190,
+    "fallbackCount": 0
+  },
+  "windows": 190,
+  "selected": 18,
+  "retained": 12,
+  "failures": {
+    "generator: 429 IOException: HTTP 429": 32
+  }
+}

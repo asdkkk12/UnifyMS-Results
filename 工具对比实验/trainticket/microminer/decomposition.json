@@ -1,0 +1,355 @@
+{
+  "application": "trainticket",
+  "method": "microminer-remodel-adapter",
+  "is_official_microminer": false,
+  "warning": "Adapted MicroMiner signals for .remodel; published implementation requires Java/KDM artifacts.",
+  "model": "/tmp/trainticket_20261202_01/microminer/input/trainticket.remodel",
+  "membership_threshold": 0.7,
+  "clusters": [
+    {
+      "cluster": 0,
+      "members": [
+        "trainticket.service.TrainticketSystem",
+        "trainticket.domain.Price",
+        "trainticket.domain.Assurance",
+        "trainticket.domain.User",
+        "trainticket.domain.Order",
+        "trainticket.domain.Accout",
+        "trainticket.domain.Config",
+        "trainticket.domain.Consign",
+        "trainticket.domain.Contacts",
+        "trainticket.domain.Food",
+        "trainticket.domain.Payment",
+        "trainticket.domain.PriceConfig",
+        "trainticket.domain.Route",
+        "trainticket.domain.SecurityConfig",
+        "trainticket.domain.Station",
+        "trainticket.domain.Train",
+        "trainticket.domain.Seat",
+        "trainticket.domain.Travel"
+      ],
+      "service_names": [
+        "TrainticketSystem"
+      ],
+      "membership_scores": {
+        "Price": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.10552897060221726,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.02559453484444957,
+          "RebookService": 0.06092717958449424
+        },
+        "Assurance": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.0,
+          "CancelTicketService": 0.029268470350248176,
+          "PayService": 0.0,
+          "PreserveService": 0.023543547789870934,
+          "RebookService": 0.0
+        },
+        "User": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.0,
+          "CancelTicketService": 0.02820380374088831,
+          "PayService": 0.0,
+          "PreserveService": 0.022687130324325754,
+          "RebookService": 0.027003086243366083
+        },
+        "Order": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.02487341690815455,
+          "CancelTicketService": 0.022498852128662875,
+          "PayService": 0.0,
+          "PreserveService": 0.036196138299651334,
+          "RebookService": 0.021541010921383226
+        },
+        "Accout": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.0,
+          "CancelTicketService": 0.0,
+          "PayService": 0.03535533905932737,
+          "PreserveService": 0.0,
+          "RebookService": 0.0
+        },
+        "Config": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.0,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.0,
+          "RebookService": 0.0
+        },
+        "Consign": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.028295822920905513,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.020588235294117647,
+          "RebookService": 0.0
+        },
+        "Contacts": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.0,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.0346551640041836,
+          "RebookService": 0.0
+        },
+        "Food": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.03689323936863109,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.02684377460965796,
+          "RebookService": 0.0
+        },
+        "Payment": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.03517632353407242,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.02559453484444957,
+          "RebookService": 0.0
+        },
+        "PriceConfig": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.04124789556921527,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.0,
+          "RebookService": 0.0
+        },
+        "Route": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.03888888888888888,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.028295822920905513,
+          "RebookService": 0.06735753140545633
+        },
+        "SecurityConfig": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.0,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.0346551640041836,
+          "RebookService": 0.0
+        },
+        "Station": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.05217491947499509,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.0,
+          "RebookService": 0.0
+        },
+        "Train": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.04409585518440983,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.0,
+          "RebookService": 0.038188130791298666
+        },
+        "Seat": {
+          "TrainticketSystem": 1.0,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.03517632353407242,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.0,
+          "RebookService": 0.06092717958449424
+        },
+        "Travel": {
+          "TrainticketSystem": 1.047628967220784,
+          "ThirdPartyServices": 0.0,
+          "QueryForTravelService": 0.04762896722078402,
+          "CancelTicketService": 0.0,
+          "PayService": 0.0,
+          "PreserveService": 0.0346551640041836,
+          "RebookService": 0.04124789556921527
+        }
+      }
+    },
+    {
+      "cluster": 1,
+      "members": [
+        "trainticket.service.ThirdPartyServices"
+      ],
+      "service_names": [
+        "ThirdPartyServices"
+      ],
+      "membership_scores": {}
+    },
+    {
+      "cluster": 2,
+      "members": [
+        "trainticket.service.QueryForTravelService"
+      ],
+      "service_names": [
+        "QueryForTravelService"
+      ],
+      "membership_scores": {}
+    },
+    {
+      "cluster": 3,
+      "members": [
+        "trainticket.service.CancelTicketService"
+      ],
+      "service_names": [
+        "CancelTicketService"
+      ],
+      "membership_scores": {}
+    },
+    {
+      "cluster": 4,
+      "members": [
+        "trainticket.service.PayService"
+      ],
+      "service_names": [
+        "PayService"
+      ],
+      "membership_scores": {}
+    },
+    {
+      "cluster": 5,
+      "members": [
+        "trainticket.service.PreserveService"
+      ],
+      "service_names": [
+        "PreserveService"
+      ],
+      "membership_scores": {}
+    },
+    {
+      "cluster": 6,
+      "members": [
+        "trainticket.service.RebookService"
+      ],
+      "service_names": [
+        "RebookService"
+      ],
+      "membership_scores": {}
+    }
+  ],
+  "entity_memberships": {
+    "Price": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Assurance": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "User": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Order": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Accout": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Config": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Consign": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Contacts": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Food": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Payment": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "PriceConfig": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Route": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "SecurityConfig": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Station": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Train": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Seat": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.0
+      }
+    ],
+    "Travel": [
+      {
+        "service": "TrainticketSystem",
+        "score": 1.047629
+      }
+    ]
+  }
+}

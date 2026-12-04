@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "groupCounts": {
+    "full": 10,
+    "without-usecases": 10,
+    "without-entities": 10,
+    "without-operations": 10,
+    "without-actors": 10
+  },
+  "allRunHashesChecked": true,
+  "statisticsUnchanged": true,
+  "selectedFullThreshold": 1.12248,
+  "selectedFullAllPassing": true,
+  "selectionBiasExplicit": true,
+  "oldLayoutBackup": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/backups/文件树整理-20261203-155221/Library1"
+}

@@ -1,0 +1,33 @@
+--- original/remodel_to_servicecutter.py
++++ runtime/remodel_to_servicecutter.py
+@@ -8,7 +8,7 @@
+ import sys
+ from pathlib import Path
+ 
+-TOOLS = Path('/Users/yuanyaowu/Desktop/u/MonoEmbed-EMSE25-RP/tools')
++TOOLS = Path(__file__).resolve().parents[3] / 'MonoEmbed-EMSE25-RP' / 'tools'
+ sys.path.insert(0, str(TOOLS))
+ from compute_airms_metrics import parse_model, operation_info  # noqa: E402
+ 
+--- original/servicecutter_result_to_metrics_input.py
++++ runtime/servicecutter_result_to_metrics_input.py
+@@ -4,7 +4,7 @@
+ import argparse, json, sys
+ from pathlib import Path
+ 
+-TOOLS = Path('/Users/yuanyaowu/Desktop/u/MonoEmbed-EMSE25-RP/tools')
++TOOLS = Path(__file__).resolve().parents[3] / 'MonoEmbed-EMSE25-RP' / 'tools'
+ sys.path.insert(0, str(TOOLS))
+ from compute_airms_metrics import parse_model  # noqa: E402
+ 
+--- original/compute_airms_metrics.py
++++ runtime/compute_airms_metrics.py
+@@ -53,7 +53,7 @@
+     use_cases = []
+ 
+     for line in lines:
+-        m = re.match(r"\s*UC::([A-Za-z_]\w*)\s*\(", code(line))
++        m = re.match(r"\s*UC::([A-Za-z_]\w*)\b", code(line))
+         if m:
+             use_cases.append(m.group(1))
+ 

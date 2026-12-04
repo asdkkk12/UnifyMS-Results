@@ -1,0 +1,21 @@
+{
+	"command":"select",
+	"profile":"formal",
+	"binding":"2864e136fd81f85dd943f0492546fcb238489de74dccf863f7ad49a0c7755b0d",
+	"systems":[
+		{
+			"system":"Library",
+			"status":"success",
+			"elapsedMillis":1095.429875
+		}
+	],
+	"events":[
+		{
+			"stage":"select",
+			"system":"Library",
+			"status":"success",
+			"elapsedMillis":1093.326292
+		}
+	],
+	"endToEndMillis":1095.445209
+}

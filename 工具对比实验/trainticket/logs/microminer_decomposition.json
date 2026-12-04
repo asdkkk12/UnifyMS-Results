@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python3",
+    "/tmp/trainticket_20261202_01/runtime/MonoEmbed-EMSE25-RP/tools/microminer_remodel_decompose.py",
+    "--app",
+    "trainticket",
+    "--model",
+    "/tmp/trainticket_20261202_01/microminer/input/trainticket.remodel",
+    "--output",
+    "/tmp/trainticket_20261202_01/microminer/decomposition.json",
+    "--membership-threshold",
+    "0.70"
+  ],
+  "status": "success",
+  "started_at": "2026-12-02T23:02:15.408457+08:00",
+  "returncode": 0,
+  "seconds": 0.059244374999999995
+}

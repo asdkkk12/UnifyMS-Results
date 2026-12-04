@@ -1,0 +1,166 @@
+{
+  "method": "unifyms",
+  "run_id": "seed-103",
+  "seed": 103,
+  "service_count": 7,
+  "owners": {
+    "entities": {
+      "CheckingAccount": [
+        0
+      ],
+      "ApprovalLetter": [
+        1
+      ],
+      "LoanAgreement": [
+        1
+      ],
+      "LoanAccount": [
+        2
+      ],
+      "LoanTerm": [
+        3
+      ],
+      "CreditHistory": [
+        4
+      ],
+      "Loan": [
+        5
+      ],
+      "LoanRequest": [
+        6
+      ]
+    },
+    "use_cases": {
+      "evaluateLoanRequest": [
+        0
+      ],
+      "manageLoanTerm": [
+        1
+      ],
+      "enterValidatedCreditReferences": [
+        2
+      ],
+      "generateLoanLetterAndAgreement": [
+        3
+      ],
+      "bookNewLoan": [
+        3
+      ],
+      "loanPayment": [
+        4
+      ],
+      "closeOutLoan": [
+        4
+      ],
+      "generateStandardPaymentNotice": [
+        5
+      ],
+      "generateLateNotice": [
+        5
+      ],
+      "submitLoanRequest": [
+        6
+      ]
+    },
+    "operations": {
+      "EvaluateLoanRequest::addLoanTerm": [
+        0
+      ],
+      "EvaluateLoanRequest::approveLoanRequest": [
+        0
+      ],
+      "EvaluateLoanRequest::checkCreditHistory": [
+        0
+      ],
+      "EvaluateLoanRequest::chooseOneForReview": [
+        0
+      ],
+      "EvaluateLoanRequest::listAvaiableLoanTerm": [
+        0
+      ],
+      "EvaluateLoanRequest::listTenLoanRequest": [
+        0
+      ],
+      "EvaluateLoanRequest::reviewCheckingAccount": [
+        0
+      ],
+      "ManageLoanTermCRUDService::createLoanTerm": [
+        1
+      ],
+      "ManageLoanTermCRUDService::deleteLoanTerm": [
+        1
+      ],
+      "ManageLoanTermCRUDService::modifyLoanTerm": [
+        1
+      ],
+      "ManageLoanTermCRUDService::queryLoanTerm": [
+        1
+      ],
+      "EnterValidatedCreditReferences::chooseLoanRequest": [
+        2
+      ],
+      "EnterValidatedCreditReferences::listSubmitedLoanRequest": [
+        2
+      ],
+      "EnterValidatedCreditReferences::markRequestValid": [
+        2
+      ],
+      "GenerateLoanLetterAndAgreement::emailToAppliant": [
+        3
+      ],
+      "GenerateLoanLetterAndAgreement::generateLoanAgreement": [
+        3
+      ],
+      "GenerateLoanLetterAndAgreement::genereateApprovalLetter": [
+        3
+      ],
+      "GenerateLoanLetterAndAgreement::listApprovalRequest": [
+        3
+      ],
+      "GenerateLoanLetterAndAgreement::printLoanAgreement": [
+        3
+      ],
+      "LoanProcessingSystemSystem::bookNewLoan": [
+        3
+      ],
+      "LoanProcessingSystemSystem::loanPayment": [
+        4
+      ],
+      "LoanProcessingSystemSystem::closeOutLoan": [
+        4
+      ],
+      "LoanProcessingSystemSystem::generateStandardPaymentNotice": [
+        5
+      ],
+      "LoanProcessingSystemSystem::generateLateNotice": [
+        5
+      ],
+      "SubmitLoanRequest::accountStatusRequest": [
+        6
+      ],
+      "SubmitLoanRequest::calculateScore": [
+        6
+      ],
+      "SubmitLoanRequest::creditRequest": [
+        6
+      ],
+      "SubmitLoanRequest::enterLoanInformation": [
+        6
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Loan/unifyms/experiment/Loan/online-jev/guidance-jev/run-jev-103.json",
+    "sha256": "e3bf46b7aca7a9240a2ab9f92e1fd472986cf635276bcef896592701066d727c",
+    "input_sha256": "e666fbd5bb2b797d77a1bbdcc6731e1caf0dd99ed28dc3e29c5f79877ba563fa",
+    "saved_partition_retained": true,
+    "saved_native_metrics_reference_only": [
+      3.7143,
+      0.5361,
+      0.9251,
+      0.3776,
+      0.449
+    ],
+    "operation_ownership": "unanimous saved native UC ownership for observed UC-operation links; uncovered or split ownership remains unresolved"
+  }
+}

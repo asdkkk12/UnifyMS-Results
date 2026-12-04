@@ -1,0 +1,522 @@
+[
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "TrainticketSystem",
+    "fullName": "trainticket.service.TrainticketSystem",
+    "serviceName": "TrainticketSystem",
+    "content": "// Derived from RapidOOD .remodel\n// service TrainticketSystem: queryForTravel, cancelTicket, drawBack\npublic class TrainticketSystem {\n    public void queryForTravel(Object info) {}\n    public void cancelTicket(Object orderId, Object loginId) {}\n    public void drawBack() {}\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "ThirdPartyServices",
+    "fullName": "trainticket.service.ThirdPartyServices",
+    "serviceName": "ThirdPartyServices",
+    "content": "// Derived from RapidOOD .remodel\n// service ThirdPartyServices: \npublic class ThirdPartyServices {\n\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "QueryForTravelService",
+    "fullName": "trainticket.service.QueryForTravelService",
+    "serviceName": "QueryForTravelService",
+    "content": "// Derived from RapidOOD .remodel\n// service QueryForTravelService: queryStation, queryTrain, queryRoute, showPrice\npublic class QueryForTravelService {\n    public void queryStation(Object stationId) {}\n    public void queryTrain(Object trainId) {}\n    public void queryRoute(Object routeId) {}\n    public void showPrice(Object tripId) {}\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "CancelTicketService",
+    "fullName": "trainticket.service.CancelTicketService",
+    "serviceName": "CancelTicketService",
+    "content": "// Derived from RapidOOD .remodel\n// service CancelTicketService: queryOrder, modifyOrder, caculate, drawback, queryUser, sendNotification\npublic class CancelTicketService {\n    public void queryOrder(Object orderId) {}\n    public void modifyOrder() {}\n    public void caculate() {}\n    public void drawback(Object accountId, Object price) {}\n    public void queryUser(Object userId) {}\n    public void sendNotification(Object message) {}\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "PayService",
+    "fullName": "trainticket.service.PayService",
+    "serviceName": "PayService",
+    "content": "// Derived from RapidOOD .remodel\n// service PayService: queryOder, queryAccout, sendEmial\npublic class PayService {\n    public void queryOder(Object orderId) {}\n    public void queryAccout(Object accoutId) {}\n    public void sendEmial(Object message) {}\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "PreserveService",
+    "fullName": "trainticket.service.PreserveService",
+    "serviceName": "PreserveService",
+    "content": "// Derived from RapidOOD .remodel\n// service PreserveService: checkSecurity, queryContacts, queryTravels, queryTravelInfo, createNewOrder, buyAssurance, addFoodOrder, addConsign\npublic class PreserveService {\n    public void checkSecurity() {}\n    public void queryContacts() {}\n    public void queryTravels() {}\n    public void queryTravelInfo() {}\n    public void createNewOrder() {}\n    public void buyAssurance() {}\n    public void addFoodOrder() {}\n    public void addConsign() {}\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "RebookService",
+    "fullName": "trainticket.service.RebookService",
+    "serviceName": "RebookService",
+    "content": "// Derived from RapidOOD .remodel\n// service RebookService: getOrder, getTrip, modifyNewOder, setNewRoute, setNewTrain, setNewSeat\npublic class RebookService {\n    public void getOrder(Object orderId) {}\n    public void getTrip(Object tripId) {}\n    public void modifyNewOder(Object orderId) {}\n    public void setNewRoute(Object routeId) {}\n    public void setNewTrain(Object trainId) {}\n    public void setNewSeat(Object seatId) {}\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Price",
+    "fullName": "trainticket.domain.Price",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Price {\n    private String Id;\n    private String TrainType;\n    private String RouteId;\n    private Real BasicPriceRate;\n    private Real FirstClassPriceRate;\n    private Train Train;\n    private Route Route;\n    private PriceInfo Info;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "PriceInfo",
+    "fullName": "trainticket.domain.PriceInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class PriceInfo {\n    private String Id;\n    private String TrainType;\n    private String RouteId;\n    private Real BasicPriceRate;\n    private Real FirstClassPriceRate;\n    private Train Train;\n    private Route Route;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Assurance",
+    "fullName": "trainticket.domain.Assurance",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Assurance {\n    private String Id;\n    private String OrderId;\n    private AssuranceType Type;\n    private AssuranceTypeBean AssurancetoAssuranceTypeBean;\n    private PlainAssurance AssurancetoPlainAssurance;\n    private User BelongedToUser;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "AssuranceTypeBean",
+    "fullName": "trainticket.domain.AssuranceTypeBean",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class AssuranceTypeBean {\n    private Integer Index;\n    private String Name;\n    private Real Price;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "PlainAssurance",
+    "fullName": "trainticket.domain.PlainAssurance",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class PlainAssurance {\n    private String Id;\n    private String OrderId;\n    private Integer TypeIndex;\n    private String TypeName;\n    private Real TypePrice;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "User",
+    "fullName": "trainticket.domain.User",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class User {\n    private String UserId;\n    private String UserName;\n    private String Password;\n    private Set Roles;\n    private Integer Gender;\n    private Integer DocumentType;\n    private String DocumentNum;\n    private String Email;\n    private Assurance Own;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "AuthDto",
+    "fullName": "trainticket.domain.AuthDto",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class AuthDto {\n    private String UserId;\n    private String Username;\n    private String Password;\n    private User BelongedUser;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "BasicAuthDto",
+    "fullName": "trainticket.domain.BasicAuthDto",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class BasicAuthDto {\n    private String Username;\n    private String Password;\n    private String VerficationCode;\n    private User BelongedUser;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "TokenDto",
+    "fullName": "trainticket.domain.TokenDto",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class TokenDto {\n    private String UserId;\n    private String Username;\n    private String Token;\n    private User BelongedUser;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "GetAccountByIdInfo",
+    "fullName": "trainticket.domain.GetAccountByIdInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class GetAccountByIdInfo {\n    private String AccoutId;\n    private Accout Accout;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "GetAccountByIdResult",
+    "fullName": "trainticket.domain.GetAccountByIdResult",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class GetAccountByIdResult {\n    private Boolean Status;\n    private String Message;\n    private Accout Accout;\n    private Accout Accout;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "GetOrderByIdInfo",
+    "fullName": "trainticket.domain.GetOrderByIdInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class GetOrderByIdInfo {\n    private String OrderId;\n    private Order Order;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Order",
+    "fullName": "trainticket.domain.Order",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Order {\n    private String Id;\n    private String BoughtData;\n    private String TravelDate;\n    private String TravelTime;\n    private String AccoutId;\n    private String ContactsName;\n    private Integer DocumentType;\n    private String ContactsDocumentNumber;\n    private String TrainNumber;\n    private Integer CoachNumber;\n    private Integer SeatClass;\n    private String SeatNumber;\n    private String From;\n    private String To;\n    private Integer Status;\n    private String Price;\n    private OrderAlterInfo AlterInfo;\n    private OrderInfo OrderInfo;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "OrderAlterInfo",
+    "fullName": "trainticket.domain.OrderAlterInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class OrderAlterInfo {\n    private String AccoutId;\n    private String PreviousOrderId;\n    private String LoginToken;\n    private Order NewOrderInfo;\n    private Order NewOrderInfo;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "OrderInfo",
+    "fullName": "trainticket.domain.OrderInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class OrderInfo {\n    private String LoginId;\n    private String TravelDateStart;\n    private String TravelDateEnd;\n    private String BoughtDateStart;\n    private String BoughtDateEnd;\n    private Integer State;\n    private Boolean EnableTravelDateQuery;\n    private Boolean EnableBoughtDateQuery;\n    private Boolean EnableStateQuery;\n    private Order Order;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Accout",
+    "fullName": "trainticket.domain.Accout",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Accout {\n    private String Id;\n    private String AccoutId;\n    private String LoginId;\n    private String Password;\n    private String Gender;\n    private String Name;\n    private String Money;\n    private Integer DocumentType;\n    private String DocumentNum;\n    private String Email;\n    private Balance Balances;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Config",
+    "fullName": "trainticket.domain.Config",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Config {\n    private String Name;\n    private String Value;\n    private String Description;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "ConsignPrice",
+    "fullName": "trainticket.domain.ConsignPrice",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class ConsignPrice {\n    private String Id;\n    private Integer Index;\n    private Real InitialWeight;\n    private Real InitialPrice;\n    private Real WithinPrice;\n    private Real BeyondPrice;\n    private Consign Consigns;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Consign",
+    "fullName": "trainticket.domain.Consign",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Consign {\n    private String Id;\n    private String OrderId;\n    private String AccoutId;\n    private String HandleDate;\n    private String TargetDate;\n    private String From;\n    private String To;\n    private String Consignee;\n    private String Phone;\n    private Real Weight;\n    private Boolean IsWithin;\n    private ConsignPrice Price;\n    private ConsignRecord Record;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "ConsignRecord",
+    "fullName": "trainticket.domain.ConsignRecord",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class ConsignRecord {\n    private String Id;\n    private String OrderId;\n    private String HandleDate;\n    private String TargetDate;\n    private String From;\n    private String To;\n    private String Consignee;\n    private String Phone;\n    private Real Weight;\n    private Boolean IsWithin;\n    private Consign Consign;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "GetPriceDomain",
+    "fullName": "trainticket.domain.GetPriceDomain",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class GetPriceDomain {\n    private Real Weight;\n    private Boolean IsWithinRegion;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "InsertConsignRecordResult",
+    "fullName": "trainticket.domain.InsertConsignRecordResult",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class InsertConsignRecordResult {\n    private Boolean Status;\n    private String Message;\n    private ConsignRecord ConsignRecord;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Contacts",
+    "fullName": "trainticket.domain.Contacts",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Contacts {\n    private String Id;\n    private String AccountId;\n    private String Name;\n    private String DocumentNumber;\n    private String PhoneNumber;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Delivery",
+    "fullName": "trainticket.domain.Delivery",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Delivery {\n    private String Id;\n    private String OrderId;\n    private String FoodName;\n    private String StoreName;\n    private String StationName;\n    private DeliveryInfo Info;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "DeliveryInfo",
+    "fullName": "trainticket.domain.DeliveryInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class DeliveryInfo {\n    private String OrderId;\n    private String DeliveryTime;\n    private Delivery Delivery;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "FoodDeliveryOrder",
+    "fullName": "trainticket.domain.FoodDeliveryOrder",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class FoodDeliveryOrder {\n    private String Id;\n    private String StationFoodStoreId;\n    private Set FoodList;\n    private String TripId;\n    private Integer SeatNo;\n    private String CreatedTime;\n    private String DeliveryTime;\n    private String DeliveryFee;\n    private Food Food;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "SeatInfo",
+    "fullName": "trainticket.domain.SeatInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class SeatInfo {\n    private String OrderId;\n    private Integer SeatNo;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "StationFoodStore",
+    "fullName": "trainticket.domain.StationFoodStore",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class StationFoodStore {\n    private String Id;\n    private String StationId;\n    private String StoreName;\n    private String Telephone;\n    private String BusinessTime;\n    private Real DeliveryFee;\n    private Set FoodList;\n    private Food Food;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "TripOrderInfo",
+    "fullName": "trainticket.domain.TripOrderInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class TripOrderInfo {\n    private String OrderId;\n    private String TripId;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "AllTripFood",
+    "fullName": "trainticket.domain.AllTripFood",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class AllTripFood {\n    private Set TrainFoodList;\n    private Set FoodStoreList;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Food",
+    "fullName": "trainticket.domain.Food",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Food {\n    private String Id;\n    private String OrderId;\n    private Integer FoodType;\n    private String StationName;\n    private String StoreName;\n    private String FoodName;\n    private Real Price;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Balance",
+    "fullName": "trainticket.domain.Balance",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Balance {\n    private String UserId;\n    private String Balance;\n    private Accout Accout;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Money",
+    "fullName": "trainticket.domain.Money",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Money {\n    private String Id;\n    private String UserId;\n    private String Name;\n    private MoneyType Type;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Payment",
+    "fullName": "trainticket.domain.Payment",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Payment {\n    private String Id;\n    private String OrderId;\n    private String UserId;\n    private String Price;\n    private PaymentType Type;\n    private OutsidePaymentInfo PaymentInfo;\n    private PaymentInfo Info;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "OutsidePaymentInfo",
+    "fullName": "trainticket.domain.OutsidePaymentInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class OutsidePaymentInfo {\n    private String OrderId;\n    private String Price;\n    private String UserId;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "PaymentInfo",
+    "fullName": "trainticket.domain.PaymentInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class PaymentInfo {\n    private String UserId;\n    private String OrderId;\n    private String TripId;\n    private String Price;\n    private Payment Payment;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Mail",
+    "fullName": "trainticket.domain.Mail",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Mail {\n    private String MailFrom;\n    private String MailTo;\n    private String MailCc;\n    private String MailBcc;\n    private String MailSubject;\n    private String MailContent;\n    private String ContentType;\n    private Set Attachment;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "NotifyInfo",
+    "fullName": "trainticket.domain.NotifyInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class NotifyInfo {\n    private String Id;\n    private Boolean SendStatus;\n    private String Email;\n    private String OrderNumber;\n    private String UserName;\n    private String StartPlace;\n    private String EndPlace;\n    private String StartTime;\n    private String Time;\n    private String SeatClass;\n    private String SeatNumber;\n    private String Price;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "PriceConfig",
+    "fullName": "trainticket.domain.PriceConfig",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class PriceConfig {\n    private String Id;\n    private String TrainType;\n    private String RouteId;\n    private Real BasicPriceRate;\n    private Real FirstClassPriceRate;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "RebookInfo",
+    "fullName": "trainticket.domain.RebookInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class RebookInfo {\n    private String LoginId;\n    private String OrderId;\n    private String OldTripId;\n    private String TripId;\n    private Integer SeatType;\n    private String Time;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Route",
+    "fullName": "trainticket.domain.Route",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Route {\n    private String Id;\n    private Set Stations;\n    private Set Distances;\n    private String StartStation;\n    private String EndStation;\n    private RouteInfo Info;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "RouteInfo",
+    "fullName": "trainticket.domain.RouteInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class RouteInfo {\n    private String Id;\n    private String StationList;\n    private Integer DistanceList;\n    private String StartStation;\n    private String EndStation;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "SecurityConfig",
+    "fullName": "trainticket.domain.SecurityConfig",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class SecurityConfig {\n    private String Id;\n    private String Name;\n    private String Value;\n    private String Description;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Station",
+    "fullName": "trainticket.domain.Station",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Station {\n    private String Id;\n    private String Name;\n    private Integer StayTime;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "TrainFood",
+    "fullName": "trainticket.domain.TrainFood",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class TrainFood {\n    private String Id;\n    private String TripId;\n    private Set FoodList;\n    private Food Food;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Train",
+    "fullName": "trainticket.domain.Train",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Train {\n    private String Id;\n    private String Name;\n    private Integer EconomyClass;\n    private Integer ConfortClass;\n    private Integer AverageSpeed;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Seat",
+    "fullName": "trainticket.domain.Seat",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Seat {\n    private String TravelDate;\n    private String TrainNumber;\n    private String StartStation;\n    private String DestStation;\n    private Integer SeatType;\n    private Set Stations;\n    private Station Stations;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Travel",
+    "fullName": "trainticket.domain.Travel",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Travel {\n    private Trip Trip;\n    private String StartPlace;\n    private String EndPlace;\n    private String DepartureTime;\n    private Trip Trip;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "Trip",
+    "fullName": "trainticket.domain.Trip",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class Trip {\n    private String Id;\n    private TripId TripId;\n    private String TrainName;\n    private String RouteId;\n    private String StartStationName;\n    private String StationsName;\n    private String TerminalStationName;\n    private String StartTime;\n    private String EndTime;\n    private TripId TripId;\n    private Train Train;\n    private Route Route;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "TripId",
+    "fullName": "trainticket.domain.TripId",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class TripId {\n    private Type Type;\n    private String Number;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "AdminTrip",
+    "fullName": "trainticket.domain.AdminTrip",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class AdminTrip {\n    private Trip Trip;\n    private Train Train;\n    private Route Route;\n    private Trip Trip;\n    private Train Train;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "TripAllDetail",
+    "fullName": "trainticket.domain.TripAllDetail",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class TripAllDetail {\n    private Boolean Status;\n    private String Message;\n    private TripResponse TripResponse;\n    private Trip Trip;\n    private TripResponse TripResponse;\n    private Trip Trip;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "TripResponse",
+    "fullName": "trainticket.domain.TripResponse",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class TripResponse {\n    private TripId TripId;\n    private String TrainName;\n    private String RouteId;\n    private String StartStationName;\n    private String StationsName;\n    private String TerminalStationName;\n    private String StartTime;\n    private String EndTime;\n    private Integer EconomyClass;\n    private Integer ConfortClass;\n    private String PriceForEconomyClass;\n    private String PriceForConfortClass;\n    private TripId TripId;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "TravelAdvanceResultInfo",
+    "fullName": "trainticket.domain.TravelAdvanceResultInfo",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class TravelAdvanceResultInfo {\n    private String TripId;\n    private String TrainTypeId;\n    private String StartStation;\n    private String EndStation;\n    private Set StopStations;\n    private String PriceForSecondClassSeat;\n    private Integer NumberOfRestTicketSecondClass;\n    private String PriceForFirstClassSeat;\n    private Integer NumberOfRestTicketFirstClass;\n    private String StartTime;\n    private String EndTime;\n    private Trip Trip;\n    private Train Train;\n    private Station Station;\n    private Seat Seat;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "TransferTravelResult",
+    "fullName": "trainticket.domain.TransferTravelResult",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class TransferTravelResult {\n    private Set FirstSectionResult;\n    private Set SecondSectionResult;\n    private TripResponse TripResponse;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "TravelAdvanceResultUnit",
+    "fullName": "trainticket.domain.TravelAdvanceResultUnit",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class TravelAdvanceResultUnit {\n    private String TripId;\n    private String TrainType;\n    private String StartStation;\n    private String EndStation;\n    private Set StopStations;\n    private String PriceForSecondClassSet;\n    private Integer NumberOfRestTicketSecondSeat;\n    private String StartTime;\n    private String EndTime;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "WaitListOrder",
+    "fullName": "trainticket.domain.WaitListOrder",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class WaitListOrder {\n    private String Id;\n    private String TravelTime;\n    private String AccountId;\n    private String ContactsId;\n    private String ContactsName;\n    private Integer ContactsDocumentType;\n    private String ContactsDocumentNumber;\n    private String TrainNumber;\n    private Integer SeatType;\n    private Accout Accout;\n    private Train Train;\n    private Seat Seat;\n}"
+  },
+  {
+    "isInterface": false,
+    "isAnnotation": false,
+    "simpleName": "WaitListOrderVO",
+    "fullName": "trainticket.domain.WaitListOrderVO",
+    "serviceName": "domain-model",
+    "content": "// Derived from RapidOOD .remodel\npublic class WaitListOrderVO {\n    private String AccoutId;\n    private String ContactsId;\n    private String TripId;\n    private Integer SeatType;\n    private String Time;\n    private String From;\n    private String To;\n    private String Price;\n    private Trip Trip;\n    private Accout Accout;\n    private Seat Seat;\n}"
+  }
+]

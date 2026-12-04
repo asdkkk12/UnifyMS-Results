@@ -1,0 +1,234 @@
+{
+  "schema": "full-five-metrics-rerun-v1",
+  "case": "library",
+  "batchId": "two-case-rerun-20261203-221815",
+  "sampleCount": 10,
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "selectedConfig": "C5",
+  "metricVersion": "paper-ieee-eq5-21-v2-isolated-zero",
+  "inputHash": "2f46f25515e81daff152fa32ce0f572c6f27f726243e970040236e3d20034b79",
+  "normalization": {
+    "max": [
+      10.0,
+      -0.032,
+      0.0619,
+      -0.0,
+      0.0871
+    ],
+    "min": [
+      -0.0,
+      -0.4376,
+      -0.0821,
+      -0.7262,
+      -0.4162
+    ],
+    "reference": [
+      1.1,
+      1.1,
+      1.1,
+      1.1,
+      1.1
+    ],
+    "zeroSpan": [
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "edCalculated": false,
+  "aggregates": {
+    "MS_Num": {
+      "mean": 3.2,
+      "sampleSD": 1.0327955589886444
+    },
+    "IFN": {
+      "mean": 3.91333,
+      "sampleSD": 0.741692658795482
+    },
+    "CHD": {
+      "mean": 0.31175,
+      "sampleSD": 0.05927911848947224
+    },
+    "Instability": {
+      "mean": 0.5465,
+      "sampleSD": 0.0513026531694241
+    },
+    "UCM": {
+      "mean": 0.20838,
+      "sampleSD": 0.02131977694275643
+    },
+    "CMQ": {
+      "mean": 0.02081,
+      "sampleSD": 0.012790834392034182
+    },
+    "HV": {
+      "mean": 0.524162862569882,
+      "sampleSD": 0.023076597986332534
+    }
+  },
+  "runs": [
+    {
+      "seed": 101,
+      "MS_Num": 5,
+      "HV": 0.5228999212334828,
+      "evaluations": 108230,
+      "completedGenerations": 200,
+      "runFile": "library/experiment/Library/online-jev/guidance-jev/run-jev-101.json",
+      "sha256": "d1de2f80e65556a2918ae136319a5c1776ae3c50256f8613e42ce0de3b07ebb8",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 3.8,
+      "CHD": 0.1822,
+      "CMQ": 0.0282,
+      "Instability": 0.6171,
+      "UCM": 0.203
+    },
+    {
+      "seed": 103,
+      "MS_Num": 4,
+      "HV": 0.49708684868141406,
+      "evaluations": 108249,
+      "completedGenerations": 200,
+      "runFile": "library/experiment/Library/online-jev/guidance-jev/run-jev-103.json",
+      "sha256": "019ae11f050ff41ec0afe904d9318ae6ca5b723e34b12406ea69443392e7dd4a",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 4.25,
+      "CHD": 0.3101,
+      "CMQ": 0.0042,
+      "Instability": 0.5417,
+      "UCM": 0.2134
+    },
+    {
+      "seed": 107,
+      "MS_Num": 2,
+      "HV": 0.5717024719430671,
+      "evaluations": 108246,
+      "completedGenerations": 200,
+      "runFile": "library/experiment/Library/online-jev/guidance-jev/run-jev-107.json",
+      "sha256": "6c69e87fe3e088475db649a3e3745e9777b1094e3f19eea8676e071d5c1b678e",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 3.0,
+      "CHD": 0.3506,
+      "CMQ": 0.0209,
+      "Instability": 0.5,
+      "UCM": 0.1907
+    },
+    {
+      "seed": 109,
+      "MS_Num": 3,
+      "HV": 0.5288383663598262,
+      "evaluations": 108234,
+      "completedGenerations": 200,
+      "runFile": "library/experiment/Library/online-jev/guidance-jev/run-jev-109.json",
+      "sha256": "5fb9b782811398c28ade190df58f4f02626eae3540a0d25aaee02b15e4c2701c",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 4.0,
+      "CHD": 0.2853,
+      "CMQ": 0.0311,
+      "Instability": 0.6,
+      "UCM": 0.2296
+    },
+    {
+      "seed": 113,
+      "MS_Num": 3,
+      "HV": 0.5217367940312997,
+      "evaluations": 108207,
+      "completedGenerations": 200,
+      "runFile": "library/experiment/Library/online-jev/guidance-jev/run-jev-113.json",
+      "sha256": "85db85b521f4b7ee4ba8bd4e572e237d7d744f538f1caca4b12170a708ad2d40",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 4.0,
+      "CHD": 0.2853,
+      "CMQ": 0.0139,
+      "Instability": 0.6,
+      "UCM": 0.1967
+    },
+    {
+      "seed": 127,
+      "MS_Num": 3,
+      "HV": 0.4955830880515432,
+      "evaluations": 108232,
+      "completedGenerations": 200,
+      "runFile": "library/experiment/Library/online-jev/guidance-jev/run-jev-127.json",
+      "sha256": "3b5901fe31e4ca2ca687759ce1133bc67df7f606082249b20809d4700bd59828",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 4.3333,
+      "CHD": 0.2853,
+      "CMQ": 0.0172,
+      "Instability": 0.5889,
+      "UCM": 0.2389
+    },
+    {
+      "seed": 131,
+      "MS_Num": 4,
+      "HV": 0.5249972749854236,
+      "evaluations": 108234,
+      "completedGenerations": 200,
+      "runFile": "library/experiment/Library/online-jev/guidance-jev/run-jev-131.json",
+      "sha256": "1b39d0c5d2c88097c562d26b8a2e9b7ae06ac255ac1a8cd492c2c9bb5fba0a34",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 5.25,
+      "CHD": 0.3221,
+      "CMQ": 0.047,
+      "Instability": 0.4786,
+      "UCM": 0.1972
+    },
+    {
+      "seed": 137,
+      "MS_Num": 2,
+      "HV": 0.5415010288417204,
+      "evaluations": 108221,
+      "completedGenerations": 200,
+      "runFile": "library/experiment/Library/online-jev/guidance-jev/run-jev-137.json",
+      "sha256": "16cae2826378cf8b6244d839621e27a74d5fb62e43206f7f37166c7801027319",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 3.0,
+      "CHD": 0.4055,
+      "CMQ": 0.0209,
+      "Instability": 0.5,
+      "UCM": 0.168
+    },
+    {
+      "seed": 139,
+      "MS_Num": 2,
+      "HV": 0.5358346369009144,
+      "evaluations": 108231,
+      "completedGenerations": 200,
+      "runFile": "library/experiment/Library/online-jev/guidance-jev/run-jev-139.json",
+      "sha256": "51acf40a1a6f61804a308434189e5e4a2d7f1d723644e214f70d185a9f5c5aba",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 3.0,
+      "CHD": 0.3506,
+      "CMQ": 0.0209,
+      "Instability": 0.5,
+      "UCM": 0.2258
+    },
+    {
+      "seed": 149,
+      "MS_Num": 4,
+      "HV": 0.5014481946701284,
+      "evaluations": 108232,
+      "completedGenerations": 200,
+      "runFile": "library/experiment/Library/online-jev/guidance-jev/run-jev-149.json",
+      "sha256": "14713caffc5044d824cfcea4b1ee8a2d5cde23416a1c6319f421ad8035c5def7",
+      "batchId": "two-case-rerun-20261203-221815",
+      "IFN": 4.5,
+      "CHD": 0.3405,
+      "CMQ": 0.0038,
+      "Instability": 0.5387,
+      "UCM": 0.2205
+    }
+  ]
+}

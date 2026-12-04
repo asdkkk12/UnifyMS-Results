@@ -1,0 +1,34 @@
+{
+  "protocolVersion": "four-input-layer-nsga2-v1",
+  "inputSource": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/cocome.remodel",
+  "inputSha256": "b0d36476c404b6692ddd7ceb82089cde7388e2804d26b2580cdf89e06e075f1c",
+  "implementationHash": "6c00d94c5454d5138c84d538c5279139c26f11c70258faa54b20aa1089eb31d4",
+  "generations": 100,
+  "populationSize": 160,
+  "crossoverProbability": 0.7,
+  "moveProbability": 0.5,
+  "formalSeeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "calibrationSeed": 11,
+  "startedAt": "2026-11-30T22:55:48.530936+08:00",
+  "sourceScriptSha256": "4ddb9f0009938de8531e72c67c1b384ae7426d49efa271b7ac4951cd9c77ee0d",
+  "algorithm": "NSGA-II only",
+  "arms": {
+    "full": "Full：完整输入",
+    "without-usecases": "−U：缺失用例信息",
+    "without-entities": "−E：缺失实体信息",
+    "without-operations": "−O：缺失操作信息",
+    "without-actors": "−A：缺失参与者信息"
+  },
+  "stoppingRule": "fixed paired seeds for all arms; no result-dependent retries"
+}

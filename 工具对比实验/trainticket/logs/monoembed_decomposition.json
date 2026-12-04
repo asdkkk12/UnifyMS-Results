@@ -1,0 +1,19 @@
+{
+  "command": [
+    "/Volumes/PPLE/unifyms对比工具/MonoEmbed-EMSE25-RP/.venv-api/bin/python",
+    "/tmp/trainticket_20261202_01/runtime/MonoEmbed-EMSE25-RP/tools/api_decompose.py",
+    "--app",
+    "trainticket",
+    "--config",
+    "/Volumes/PPLE/unifyms对比工具/MonoEmbed-EMSE25-RP/.local/embedding_api.json",
+    "--input-dir",
+    "/tmp/trainticket_20261202_01/monoembed/input",
+    "--output",
+    "/tmp/trainticket_20261202_01/monoembed/decomposition.json",
+    "--refresh"
+  ],
+  "status": "success",
+  "started_at": "2026-12-02T23:02:27.910509+08:00",
+  "returncode": 0,
+  "seconds": 6.816442708
+}

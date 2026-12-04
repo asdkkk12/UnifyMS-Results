@@ -1,0 +1,21 @@
+{
+	"command":"run",
+	"profile":"formal",
+	"binding":"15d2f85e6ab25b98109d7d5968680578c5116a5372ca946bbf010c6e823a2225",
+	"systems":[
+		{
+			"system":"Spring",
+			"status":"success",
+			"elapsedMillis":513498.080292
+		}
+	],
+	"events":[
+		{
+			"stage":"run",
+			"system":"Spring",
+			"status":"success",
+			"elapsedMillis":513493.227667
+		}
+	],
+	"endToEndMillis":513498.09525
+}

@@ -1,0 +1,1504 @@
+{
+  "source": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMs论文/output/pdf/unifyms_ieee_format.pdf",
+  "pages": [
+    9,
+    10
+  ],
+  "attribute_policy": "Literal case-sensitive attribute names, inherited fields included, reference ends excluded; unordered distinct entity pairs; empty pair-set mean zero.",
+  "attributes": {
+    "Price": [
+      "BasicPriceRate",
+      "FirstClassPriceRate",
+      "Id",
+      "RouteId",
+      "TrainType"
+    ],
+    "PriceInfo": [
+      "BasicPriceRate",
+      "FirstClassPriceRate",
+      "Id",
+      "RouteId",
+      "TrainType"
+    ],
+    "Assurance": [
+      "Id",
+      "OrderId",
+      "Type"
+    ],
+    "AssuranceTypeBean": [
+      "Index",
+      "Name",
+      "Price"
+    ],
+    "PlainAssurance": [
+      "Id",
+      "OrderId",
+      "TypeIndex",
+      "TypeName",
+      "TypePrice"
+    ],
+    "User": [
+      "DocumentNum",
+      "DocumentType",
+      "Email",
+      "Gender",
+      "Password",
+      "Roles",
+      "UserId",
+      "UserName"
+    ],
+    "AuthDto": [
+      "Password",
+      "UserId",
+      "Username"
+    ],
+    "BasicAuthDto": [
+      "Password",
+      "Username",
+      "VerficationCode"
+    ],
+    "TokenDto": [
+      "Token",
+      "UserId",
+      "Username"
+    ],
+    "GetAccountByIdInfo": [
+      "AccoutId"
+    ],
+    "GetAccountByIdResult": [
+      "Accout",
+      "Message",
+      "Status"
+    ],
+    "GetOrderByIdInfo": [
+      "OrderId"
+    ],
+    "Order": [
+      "AccoutId",
+      "BoughtData",
+      "CoachNumber",
+      "ContactsDocumentNumber",
+      "ContactsName",
+      "DocumentType",
+      "From",
+      "Id",
+      "Price",
+      "SeatClass",
+      "SeatNumber",
+      "Status",
+      "To",
+      "TrainNumber",
+      "TravelDate",
+      "TravelTime"
+    ],
+    "OrderAlterInfo": [
+      "AccoutId",
+      "LoginToken",
+      "NewOrderInfo",
+      "PreviousOrderId"
+    ],
+    "OrderInfo": [
+      "BoughtDateEnd",
+      "BoughtDateStart",
+      "EnableBoughtDateQuery",
+      "EnableStateQuery",
+      "EnableTravelDateQuery",
+      "LoginId",
+      "State",
+      "TravelDateEnd",
+      "TravelDateStart"
+    ],
+    "Accout": [
+      "AccoutId",
+      "DocumentNum",
+      "DocumentType",
+      "Email",
+      "Gender",
+      "Id",
+      "LoginId",
+      "Money",
+      "Name",
+      "Password"
+    ],
+    "Config": [
+      "Description",
+      "Name",
+      "Value"
+    ],
+    "ConsignPrice": [
+      "BeyondPrice",
+      "Id",
+      "Index",
+      "InitialPrice",
+      "InitialWeight",
+      "WithinPrice"
+    ],
+    "Consign": [
+      "AccoutId",
+      "Consignee",
+      "From",
+      "HandleDate",
+      "Id",
+      "IsWithin",
+      "OrderId",
+      "Phone",
+      "TargetDate",
+      "To",
+      "Weight"
+    ],
+    "ConsignRecord": [
+      "Consignee",
+      "From",
+      "HandleDate",
+      "Id",
+      "IsWithin",
+      "OrderId",
+      "Phone",
+      "TargetDate",
+      "To",
+      "Weight"
+    ],
+    "GetPriceDomain": [
+      "IsWithinRegion",
+      "Weight"
+    ],
+    "InsertConsignRecordResult": [
+      "Message",
+      "Status"
+    ],
+    "Contacts": [
+      "AccountId",
+      "DocumentNumber",
+      "Id",
+      "Name",
+      "PhoneNumber"
+    ],
+    "Delivery": [
+      "FoodName",
+      "Id",
+      "OrderId",
+      "StationName",
+      "StoreName"
+    ],
+    "DeliveryInfo": [
+      "DeliveryTime",
+      "OrderId"
+    ],
+    "FoodDeliveryOrder": [
+      "CreatedTime",
+      "DeliveryFee",
+      "DeliveryTime",
+      "FoodList",
+      "Id",
+      "SeatNo",
+      "StationFoodStoreId",
+      "TripId"
+    ],
+    "SeatInfo": [
+      "OrderId",
+      "SeatNo"
+    ],
+    "StationFoodStore": [
+      "BusinessTime",
+      "DeliveryFee",
+      "FoodList",
+      "Id",
+      "StationId",
+      "StoreName",
+      "Telephone"
+    ],
+    "TripOrderInfo": [
+      "OrderId",
+      "TripId"
+    ],
+    "AllTripFood": [
+      "FoodStoreList",
+      "TrainFoodList"
+    ],
+    "Food": [
+      "FoodName",
+      "FoodType",
+      "Id",
+      "OrderId",
+      "Price",
+      "StationName",
+      "StoreName"
+    ],
+    "Balance": [
+      "Balance",
+      "UserId"
+    ],
+    "Money": [
+      "Id",
+      "Name",
+      "Type",
+      "UserId"
+    ],
+    "Payment": [
+      "Id",
+      "OrderId",
+      "Price",
+      "Type",
+      "UserId"
+    ],
+    "OutsidePaymentInfo": [
+      "OrderId",
+      "Price",
+      "UserId"
+    ],
+    "PaymentInfo": [
+      "OrderId",
+      "Price",
+      "TripId",
+      "UserId"
+    ],
+    "Mail": [
+      "Attachment",
+      "ContentType",
+      "MailBcc",
+      "MailCc",
+      "MailContent",
+      "MailFrom",
+      "MailSubject",
+      "MailTo"
+    ],
+    "NotifyInfo": [
+      "Email",
+      "EndPlace",
+      "Id",
+      "OrderNumber",
+      "Price",
+      "SeatClass",
+      "SeatNumber",
+      "SendStatus",
+      "StartPlace",
+      "StartTime",
+      "Time",
+      "UserName"
+    ],
+    "PriceConfig": [
+      "BasicPriceRate",
+      "FirstClassPriceRate",
+      "Id",
+      "RouteId",
+      "TrainType"
+    ],
+    "RebookInfo": [
+      "LoginId",
+      "OldTripId",
+      "OrderId",
+      "SeatType",
+      "Time",
+      "TripId"
+    ],
+    "Route": [
+      "Distances",
+      "EndStation",
+      "Id",
+      "StartStation",
+      "Stations"
+    ],
+    "RouteInfo": [
+      "DistanceList",
+      "EndStation",
+      "Id",
+      "StartStation",
+      "StationList"
+    ],
+    "SecurityConfig": [
+      "Description",
+      "Id",
+      "Name",
+      "Value"
+    ],
+    "Station": [
+      "Id",
+      "Name",
+      "StayTime"
+    ],
+    "TrainFood": [
+      "FoodList",
+      "Id",
+      "TripId"
+    ],
+    "Train": [
+      "AverageSpeed",
+      "ConfortClass",
+      "EconomyClass",
+      "Id",
+      "Name"
+    ],
+    "Seat": [
+      "DestStation",
+      "SeatType",
+      "StartStation",
+      "Stations",
+      "TrainNumber",
+      "TravelDate"
+    ],
+    "Travel": [
+      "DepartureTime",
+      "EndPlace",
+      "StartPlace",
+      "Trip"
+    ],
+    "Trip": [
+      "EndTime",
+      "Id",
+      "RouteId",
+      "StartStationName",
+      "StartTime",
+      "StationsName",
+      "TerminalStationName",
+      "TrainName",
+      "TripId"
+    ],
+    "TripId": [
+      "Number",
+      "Type"
+    ],
+    "AdminTrip": [
+      "Route",
+      "Train",
+      "Trip"
+    ],
+    "TripAllDetail": [
+      "Message",
+      "Status",
+      "Trip",
+      "TripResponse"
+    ],
+    "TripResponse": [
+      "ConfortClass",
+      "EconomyClass",
+      "EndTime",
+      "PriceForConfortClass",
+      "PriceForEconomyClass",
+      "RouteId",
+      "StartStationName",
+      "StartTime",
+      "StationsName",
+      "TerminalStationName",
+      "TrainName",
+      "TripId"
+    ],
+    "TravelAdvanceResultInfo": [
+      "EndStation",
+      "EndTime",
+      "NumberOfRestTicketFirstClass",
+      "NumberOfRestTicketSecondClass",
+      "PriceForFirstClassSeat",
+      "PriceForSecondClassSeat",
+      "StartStation",
+      "StartTime",
+      "StopStations",
+      "TrainTypeId",
+      "TripId"
+    ],
+    "TransferTravelResult": [
+      "FirstSectionResult",
+      "SecondSectionResult"
+    ],
+    "TravelAdvanceResultUnit": [
+      "EndStation",
+      "EndTime",
+      "NumberOfRestTicketSecondSeat",
+      "PriceForSecondClassSet",
+      "StartStation",
+      "StartTime",
+      "StopStations",
+      "TrainType",
+      "TripId"
+    ],
+    "WaitListOrder": [
+      "AccountId",
+      "ContactsDocumentNumber",
+      "ContactsDocumentType",
+      "ContactsId",
+      "ContactsName",
+      "Id",
+      "SeatType",
+      "TrainNumber",
+      "TravelTime"
+    ],
+    "WaitListOrderVO": [
+      "AccoutId",
+      "ContactsId",
+      "From",
+      "Price",
+      "SeatType",
+      "Time",
+      "To",
+      "TripId"
+    ]
+  },
+  "methods": {
+    "microminer": {
+      "IFN": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "No complete cross-service interface inventory; 27/30 declared operations lack Contract, 21 Contracts are not declared operations. Existing operation-count IFN is not paper interface-count IFN."
+      },
+      "CHD": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "Entity-access sets of 27/30 declared operations are unknown, not proven empty; cannot certify a complete paper CHD by substituting zero."
+      },
+      "Instability": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "Same missing cross-service provided/required interface inventory; legacy counts use operations/CRUD and the opposite ratio."
+      },
+      "UCM": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "Full assignment of 50 use cases is not uniquely represented by saved service-class partitions; no dropping/guessing unknown use cases.",
+        "missing_use_cases": [
+          "manageContacts",
+          "manageStation",
+          "manageTrain",
+          "manageConfig",
+          "managePrice",
+          "manageOrder",
+          "executeOrder",
+          "manageRoute",
+          "manageTravel",
+          "manageUser",
+          "manageAssurance",
+          "manageConsignPrice",
+          "manageConsign",
+          "manageFoodDelivery",
+          "updateTripId",
+          "updateSeatNo",
+          "updateDeliveryTime",
+          "manageFood",
+          "addMoney",
+          "manageAccout",
+          "createAccout",
+          "managePayment",
+          "getMinStopStations",
+          "manageSeat",
+          "manageSecurityConfig",
+          "getFoodStores",
+          "getTrainFood",
+          "getByCheapestTravel",
+          "getByQuickestTravel",
+          "manageWaitListOrders"
+        ],
+        "ambiguous_use_cases": [
+          "queryForTravel",
+          "cancelTicket",
+          "pay",
+          "preserve",
+          "rebook"
+        ],
+        "uc_binding_evidence": {
+          "manageContacts": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageStation": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageTrain": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageConfig": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "managePrice": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageOrder": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "executeOrder": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageRoute": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageTravel": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageUser": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageAssurance": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "queryForTravel": {
+            "candidate_services": [
+              "QueryForTravelService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0,
+              2
+            ]
+          },
+          "cancelTicket": {
+            "candidate_services": [
+              "CancelTicketService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0,
+              3
+            ]
+          },
+          "manageConsignPrice": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getPriceByWeightAndRegion": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageConsign": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "executeTicket": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageFoodDelivery": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "updateTripId": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "updateSeatNo": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "updateDeliveryTime": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageFood": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "pay": {
+            "candidate_services": [
+              "PayService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0,
+              4
+            ]
+          },
+          "addMoney": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageAccout": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "createAccout": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "drawBack": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "payDifference": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "preserve_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "order_create_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "order_changed_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "order_cancel_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "securityInfoCheck": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "managePayment": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "preserve": {
+            "candidate_services": [
+              "PreserveService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0,
+              5
+            ]
+          },
+          "rebook": {
+            "candidate_services": [
+              "RebookService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0,
+              6
+            ]
+          },
+          "getCheapestRoutes": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "getQuickestRoutes": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "getMinStopStations": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageSeat": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "distributeSeat": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageSecurityConfig": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getFoodStores": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getTrainFood": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getTransferResult": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "getByCheapestTravel": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getByQuickestTravel": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getByMinStation": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageWaitListOrders": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getLeftTicketOfInterval": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          }
+        }
+      },
+      "CMQ": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "Only17/58 entities assigned; 41 have no saved owner. Do not treat all unassigned pairs as cross-service pairs."
+      }
+    },
+    "monoembed": {
+      "IFN": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "No complete cross-service interface inventory; 27/30 declared operations lack Contract, 21 Contracts are not declared operations. Existing operation-count IFN is not paper interface-count IFN."
+      },
+      "CHD": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "Entity-access sets of 27/30 declared operations are unknown, not proven empty; cannot certify a complete paper CHD by substituting zero."
+      },
+      "Instability": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "Same missing cross-service provided/required interface inventory; legacy counts use operations/CRUD and the opposite ratio."
+      },
+      "UCM": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "Full assignment of 50 use cases is not uniquely represented by saved service-class partitions; no dropping/guessing unknown use cases.",
+        "missing_use_cases": [
+          "manageContacts",
+          "manageStation",
+          "manageTrain",
+          "manageConfig",
+          "managePrice",
+          "manageOrder",
+          "executeOrder",
+          "manageRoute",
+          "manageTravel",
+          "manageUser",
+          "manageAssurance",
+          "manageConsignPrice",
+          "manageConsign",
+          "manageFoodDelivery",
+          "updateTripId",
+          "updateSeatNo",
+          "updateDeliveryTime",
+          "manageFood",
+          "addMoney",
+          "manageAccout",
+          "createAccout",
+          "managePayment",
+          "getMinStopStations",
+          "manageSeat",
+          "manageSecurityConfig",
+          "getFoodStores",
+          "getTrainFood",
+          "getByCheapestTravel",
+          "getByQuickestTravel",
+          "manageWaitListOrders"
+        ],
+        "ambiguous_use_cases": [
+          "queryForTravel",
+          "preserve",
+          "rebook"
+        ],
+        "uc_binding_evidence": {
+          "manageContacts": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageStation": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageTrain": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageConfig": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "managePrice": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageOrder": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "executeOrder": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageRoute": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageTravel": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageUser": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageAssurance": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "queryForTravel": {
+            "candidate_services": [
+              "QueryForTravelService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0,
+              12
+            ]
+          },
+          "cancelTicket": {
+            "candidate_services": [
+              "CancelTicketService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageConsignPrice": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getPriceByWeightAndRegion": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageConsign": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "executeTicket": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageFoodDelivery": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "updateTripId": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "updateSeatNo": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "updateDeliveryTime": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageFood": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "pay": {
+            "candidate_services": [
+              "PayService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "addMoney": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageAccout": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "createAccout": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "drawBack": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "payDifference": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "preserve_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "order_create_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "order_changed_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "order_cancel_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "securityInfoCheck": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "managePayment": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "preserve": {
+            "candidate_services": [
+              "PreserveService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0,
+              1
+            ]
+          },
+          "rebook": {
+            "candidate_services": [
+              "RebookService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0,
+              10
+            ]
+          },
+          "getCheapestRoutes": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "getQuickestRoutes": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "getMinStopStations": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageSeat": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "distributeSeat": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageSecurityConfig": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getFoodStores": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getTrainFood": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getTransferResult": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "getByCheapestTravel": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getByQuickestTravel": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getByMinStation": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageWaitListOrders": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getLeftTicketOfInterval": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          }
+        }
+      },
+      "CMQ": {
+        "value": 0.07983496817325145,
+        "status": "computed_from_saved_entity_projection",
+        "IntraE": 0.12019455310034699,
+        "InterE": 0.04035958492709554,
+        "intra_pair_count": 154,
+        "inter_pair_count": 1499,
+        "note": "Service Cutter whole-entity ownership follows its documented majority-field projection. No native field clusters were changed."
+      }
+    },
+    "servicecutter": {
+      "IFN": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "No complete cross-service interface inventory; 27/30 declared operations lack Contract, 21 Contracts are not declared operations. Existing operation-count IFN is not paper interface-count IFN."
+      },
+      "CHD": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "Entity-access sets of 27/30 declared operations are unknown, not proven empty; cannot certify a complete paper CHD by substituting zero."
+      },
+      "Instability": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "Same missing cross-service provided/required interface inventory; legacy counts use operations/CRUD and the opposite ratio."
+      },
+      "UCM": {
+        "value": null,
+        "status": "not_computable_from_complete_paper_inputs",
+        "reason": "Full assignment of 50 use cases is not uniquely represented by saved service-class partitions; no dropping/guessing unknown use cases.",
+        "missing_use_cases": [
+          "manageContacts",
+          "manageStation",
+          "manageTrain",
+          "manageConfig",
+          "managePrice",
+          "manageOrder",
+          "executeOrder",
+          "manageRoute",
+          "manageTravel",
+          "manageUser",
+          "manageAssurance",
+          "manageConsignPrice",
+          "manageConsign",
+          "manageFoodDelivery",
+          "updateTripId",
+          "updateSeatNo",
+          "updateDeliveryTime",
+          "manageFood",
+          "addMoney",
+          "manageAccout",
+          "createAccout",
+          "managePayment",
+          "getMinStopStations",
+          "manageSeat",
+          "manageSecurityConfig",
+          "getFoodStores",
+          "getTrainFood",
+          "getByCheapestTravel",
+          "getByQuickestTravel",
+          "manageWaitListOrders"
+        ],
+        "ambiguous_use_cases": [],
+        "uc_binding_evidence": {
+          "manageContacts": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageStation": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageTrain": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageConfig": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "managePrice": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageOrder": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "executeOrder": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageRoute": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageTravel": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageUser": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageAssurance": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "queryForTravel": {
+            "candidate_services": [
+              "QueryForTravelService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "cancelTicket": {
+            "candidate_services": [
+              "CancelTicketService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageConsignPrice": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getPriceByWeightAndRegion": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageConsign": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "executeTicket": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageFoodDelivery": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "updateTripId": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "updateSeatNo": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "updateDeliveryTime": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageFood": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "pay": {
+            "candidate_services": [
+              "PayService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "addMoney": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageAccout": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "createAccout": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "drawBack": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "payDifference": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "preserve_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "order_create_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "order_changed_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "order_cancel_success": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "securityInfoCheck": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "managePayment": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "preserve": {
+            "candidate_services": [
+              "PreserveService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "rebook": {
+            "candidate_services": [
+              "RebookService",
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "getCheapestRoutes": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "getQuickestRoutes": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "getMinStopStations": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "manageSeat": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "distributeSeat": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageSecurityConfig": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getFoodStores": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getTrainFood": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getTransferResult": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "getByCheapestTravel": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getByQuickestTravel": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getByMinStation": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          },
+          "manageWaitListOrders": {
+            "candidate_services": [],
+            "candidate_clusters": []
+          },
+          "getLeftTicketOfInterval": {
+            "candidate_services": [
+              "TrainticketSystem"
+            ],
+            "candidate_clusters": [
+              0
+            ]
+          }
+        }
+      },
+      "CMQ": {
+        "value": 0.019430238589273674,
+        "status": "computed_from_saved_entity_projection",
+        "IntraE": 0.06604035648743037,
+        "InterE": 0.046610117898156694,
+        "intra_pair_count": 101,
+        "inter_pair_count": 1552,
+        "note": "Service Cutter whole-entity ownership follows its documented majority-field projection. No native field clusters were changed."
+      }
+    }
+  }
+}

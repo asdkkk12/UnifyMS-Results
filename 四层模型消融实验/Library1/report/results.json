@@ -1,0 +1,1290 @@
+{
+  "protocolVersion": "four-input-layer-display-layout-v1",
+  "caseId": "library",
+  "inputSha256": "2f46f25515e81daff152fa32ce0f572c6f27f726243e970040236e3d20034b79",
+  "metricVersion": "paper-ieee-eq5-21-v2-isolated-zero",
+  "edBounds": {
+    "IFN": {
+      "min": -0.0,
+      "max": 6.8
+    },
+    "CHD": {
+      "min": 0.0382,
+      "max": 0.4055
+    },
+    "Instability": {
+      "min": 0.0,
+      "max": 0.5179
+    },
+    "UCM": {
+      "min": -0.0916,
+      "max": 0.2629
+    },
+    "CMQ": {
+      "min": -0.0244,
+      "max": 0.1291
+    }
+  },
+  "statistics": {
+    "full": {
+      "MS_Num": {
+        "mean": 4.8,
+        "sampleStd": 1.9321835661585918
+      },
+      "IFN": {
+        "mean": 4.21944,
+        "sampleStd": 0.8717295378218586
+      },
+      "CHD": {
+        "mean": 0.30032,
+        "sampleStd": 0.05263124969487657
+      },
+      "Instability": {
+        "mean": 0.39507000000000003,
+        "sampleStd": 0.0799291915802147
+      },
+      "UCM": {
+        "mean": 0.17857,
+        "sampleStd": 0.046537942703896044
+      },
+      "CMQ": {
+        "mean": 0.01741,
+        "sampleStd": 0.01881952000804838
+      },
+      "ED": {
+        "mean": 1.0920558175467105,
+        "sampleStd": 0.022647053114815918
+      },
+      "originalForcedGroupsValidRuns": 10
+    },
+    "without-usecases": {
+      "MS_Num": {
+        "mean": 7.7,
+        "sampleStd": 2.8303906287138374
+      },
+      "IFN": {
+        "mean": 4.71718,
+        "sampleStd": 1.780927963356931
+      },
+      "CHD": {
+        "mean": 0.1275,
+        "sampleStd": 0.058501301030167034
+      },
+      "Instability": {
+        "mean": 0.19665,
+        "sampleStd": 0.07306300553479701
+      },
+      "UCM": {
+        "mean": -0.00269,
+        "sampleStd": 0.07744819702370238
+      },
+      "CMQ": {
+        "mean": 0.08338,
+        "sampleStd": 0.0298429146625385
+      },
+      "ED": {
+        "mean": 1.5024919192138793,
+        "sampleStd": 0.10967381249890049
+      },
+      "originalForcedGroupsValidRuns": 2
+    },
+    "without-entities": {
+      "MS_Num": {
+        "mean": 5.9,
+        "sampleStd": 0.5676462121975467
+      },
+      "IFN": {
+        "mean": 5.32762,
+        "sampleStd": 0.6191406424320013
+      },
+      "CHD": {
+        "mean": 0.12946,
+        "sampleStd": 0.015980488102683228
+      },
+      "Instability": {
+        "mean": 0.29651,
+        "sampleStd": 0.05354606428114022
+      },
+      "UCM": {
+        "mean": 0.22664,
+        "sampleStd": 0.021819165886898608
+      },
+      "CMQ": {
+        "mean": -0.00388,
+        "sampleStd": 0.022628045528601103
+      },
+      "ED": {
+        "mean": 1.46752793150796,
+        "sampleStd": 0.1078177546165476
+      },
+      "originalForcedGroupsValidRuns": 0
+    },
+    "without-operations": {
+      "MS_Num": {
+        "mean": 7.8,
+        "sampleStd": 1.6193277068654826
+      },
+      "IFN": {
+        "mean": 5.17314,
+        "sampleStd": 0.538307141158486
+      },
+      "CHD": {
+        "mean": 0.11565,
+        "sampleStd": 0.053039780668224235
+      },
+      "Instability": {
+        "mean": 0.22738,
+        "sampleStd": 0.0560573079783339
+      },
+      "UCM": {
+        "mean": 0.1255,
+        "sampleStd": 0.04398456800085937
+      },
+      "CMQ": {
+        "mean": 0.0393,
+        "sampleStd": 0.024778933704975192
+      },
+      "ED": {
+        "mean": 1.4396652056856574,
+        "sampleStd": 0.09575639714293052
+      },
+      "originalForcedGroupsValidRuns": 9
+    },
+    "without-actors": {
+      "MS_Num": {
+        "mean": 2.9,
+        "sampleStd": 1.911950719959998
+      },
+      "IFN": {
+        "mean": 4.92917,
+        "sampleStd": 0.8300967146463517
+      },
+      "CHD": {
+        "mean": 0.34914,
+        "sampleStd": 0.06065824483668043
+      },
+      "Instability": {
+        "mean": 0.46255999999999997,
+        "sampleStd": 0.08497524083846751
+      },
+      "UCM": {
+        "mean": 0.1191,
+        "sampleStd": 0.03618207045239703
+      },
+      "CMQ": {
+        "mean": 0.02512,
+        "sampleStd": 0.015529956714542237
+      },
+      "ED": {
+        "mean": 1.1224795030827146,
+        "sampleStd": 0.07175003172120112
+      },
+      "originalForcedGroupsValidRuns": 10
+    }
+  },
+  "rankings": {
+    "IFN": [
+      {
+        "arm": "full",
+        "mean": 4.21944,
+        "rank": 1
+      },
+      {
+        "arm": "without-usecases",
+        "mean": 4.71718,
+        "rank": 2
+      },
+      {
+        "arm": "without-actors",
+        "mean": 4.92917,
+        "rank": 3
+      },
+      {
+        "arm": "without-operations",
+        "mean": 5.17314,
+        "rank": 4
+      },
+      {
+        "arm": "without-entities",
+        "mean": 5.32762,
+        "rank": 5
+      }
+    ],
+    "CHD": [
+      {
+        "arm": "without-actors",
+        "mean": 0.34914,
+        "rank": 1
+      },
+      {
+        "arm": "full",
+        "mean": 0.30032,
+        "rank": 2
+      },
+      {
+        "arm": "without-entities",
+        "mean": 0.12946,
+        "rank": 3
+      },
+      {
+        "arm": "without-usecases",
+        "mean": 0.1275,
+        "rank": 4
+      },
+      {
+        "arm": "without-operations",
+        "mean": 0.11565,
+        "rank": 5
+      }
+    ],
+    "Instability": [
+      {
+        "arm": "without-actors",
+        "mean": 0.46255999999999997,
+        "rank": 1
+      },
+      {
+        "arm": "full",
+        "mean": 0.39507000000000003,
+        "rank": 2
+      },
+      {
+        "arm": "without-entities",
+        "mean": 0.29651,
+        "rank": 3
+      },
+      {
+        "arm": "without-operations",
+        "mean": 0.22738,
+        "rank": 4
+      },
+      {
+        "arm": "without-usecases",
+        "mean": 0.19665,
+        "rank": 5
+      }
+    ],
+    "UCM": [
+      {
+        "arm": "without-entities",
+        "mean": 0.22664,
+        "rank": 1
+      },
+      {
+        "arm": "full",
+        "mean": 0.17857,
+        "rank": 2
+      },
+      {
+        "arm": "without-operations",
+        "mean": 0.1255,
+        "rank": 3
+      },
+      {
+        "arm": "without-actors",
+        "mean": 0.1191,
+        "rank": 4
+      },
+      {
+        "arm": "without-usecases",
+        "mean": -0.00269,
+        "rank": 5
+      }
+    ],
+    "CMQ": [
+      {
+        "arm": "without-usecases",
+        "mean": 0.08338,
+        "rank": 1
+      },
+      {
+        "arm": "without-operations",
+        "mean": 0.0393,
+        "rank": 2
+      },
+      {
+        "arm": "without-actors",
+        "mean": 0.02512,
+        "rank": 3
+      },
+      {
+        "arm": "full",
+        "mean": 0.01741,
+        "rank": 4
+      },
+      {
+        "arm": "without-entities",
+        "mean": -0.00388,
+        "rank": 5
+      }
+    ],
+    "ED": [
+      {
+        "arm": "full",
+        "mean": 1.0920558175467105,
+        "rank": 1
+      },
+      {
+        "arm": "without-actors",
+        "mean": 1.1224795030827146,
+        "rank": 2
+      },
+      {
+        "arm": "without-operations",
+        "mean": 1.4396652056856574,
+        "rank": 3
+      },
+      {
+        "arm": "without-entities",
+        "mean": 1.46752793150796,
+        "rank": 4
+      },
+      {
+        "arm": "without-usecases",
+        "mean": 1.5024919192138793,
+        "rank": 5
+      }
+    ]
+  },
+  "rows": [
+    {
+      "seed": 1178958726,
+      "MS_Num": 6,
+      "IFN": 4.8333,
+      "CHD": 0.3091,
+      "Instability": 0.3946,
+      "UCM": 0.2125,
+      "CMQ": 0.0116,
+      "ED": 1.1121743312604087,
+      "arm": "full",
+      "run": "full/seed-1178958726/run.json",
+      "runSha256": "70401ce32ae063fdd2e3d44277606fa684da8cd7ec6d95b54e5bf84b1aa5e6cc",
+      "originalForcedGroupsValid": true,
+      "samplePolicy": "ED-threshold-selected"
+    },
+    {
+      "seed": 1857703543,
+      "MS_Num": 3,
+      "IFN": 3.3333,
+      "CHD": 0.3115,
+      "Instability": 0.3333,
+      "UCM": 0.0874,
+      "CMQ": 0.0209,
+      "ED": 1.0838747373282211,
+      "arm": "full",
+      "run": "full/seed-1857703543/run.json",
+      "runSha256": "46dfdfc21a380146249c36d750d98c519fa8c79dbbe2668cd956cb81d8277aa1",
+      "originalForcedGroupsValid": true,
+      "samplePolicy": "ED-threshold-selected"
+    },
+    {
+      "seed": 251251022,
+      "MS_Num": 2,
+      "IFN": 3.0,
+      "CHD": 0.4055,
+      "Instability": 0.5,
+      "UCM": 0.168,
+      "CMQ": -0.0091,
+      "ED": 1.0383070352147037,
+      "arm": "full",
+      "run": "full/seed-251251022/run.json",
+      "runSha256": "195cdb5d26278043aa3115484400c3a0fa3613079c8243ab6d4f2eb380946886",
+      "originalForcedGroupsValid": true,
+      "samplePolicy": "ED-threshold-selected"
+    },
+    {
+      "seed": 1524798201,
+      "MS_Num": 6,
+      "IFN": 5.0,
+      "CHD": 0.3334,
+      "Instability": 0.3519,
+      "UCM": 0.2011,
+      "CMQ": 0.0264,
+      "ED": 1.077010924589021,
+      "arm": "full",
+      "run": "full/seed-1524798201/run.json",
+      "runSha256": "af3de1d24c317d809584b6467b5af18fd773d86ae84a5b9d456a4956495fba98",
+      "originalForcedGroupsValid": true,
+      "samplePolicy": "ED-threshold-selected"
+    },
+    {
+      "seed": 1332697945,
+      "MS_Num": 4,
+      "IFN": 3.0,
+      "CHD": 0.3017,
+      "Instability": 0.4583,
+      "UCM": 0.2115,
+      "CMQ": -0.0184,
+      "ED": 1.1100087257408469,
+      "arm": "full",
+      "run": "full/seed-1332697945/run.json",
+      "runSha256": "33231cc451f86dc602e50f58c88a46bdcee5aa4929e3993c7ceaedbdd04ad1f8",
+      "originalForcedGroupsValid": true,
+      "samplePolicy": "ED-threshold-selected"
+    },
+    {
+      "seed": 1299042907,
+      "MS_Num": 4,
+      "IFN": 4.75,
+      "CHD": 0.307,
+      "Instability": 0.3083,
+      "UCM": 0.2171,
+      "CMQ": 0.0269,
+      "ED": 1.087947655694493,
+      "arm": "full",
+      "run": "full/seed-1299042907/run.json",
+      "runSha256": "4ca1e83b916b48cea862a76061f99bdedfdc96db80ed518b0bc2a59696b26f07",
+      "originalForcedGroupsValid": true,
+      "samplePolicy": "ED-threshold-selected"
+    },
+    {
+      "seed": 502092591,
+      "MS_Num": 5,
+      "IFN": 5.4,
+      "CHD": 0.2907,
+      "Instability": 0.46,
+      "UCM": 0.1285,
+      "CMQ": 0.0402,
+      "ED": 1.1045198874953779,
+      "arm": "full",
+      "run": "full/seed-502092591/run.json",
+      "runSha256": "2073bf279a89a443d11ad25b0d0454ad00fd1415eb9d28552ccdae9b0a0d565f",
+      "originalForcedGroupsValid": true,
+      "samplePolicy": "ED-threshold-selected"
+    },
+    {
+      "seed": 1845517773,
+      "MS_Num": 9,
+      "IFN": 3.7778,
+      "CHD": 0.2024,
+      "Instability": 0.2574,
+      "UCM": 0.2386,
+      "CMQ": 0.0389,
+      "ED": 1.1033603442367652,
+      "arm": "full",
+      "run": "full/seed-1845517773/run.json",
+      "runSha256": "d836bc8be5b1789df67cadc29dbe36a17690969f6d101c3dcaabb4d62a51ab5a",
+      "originalForcedGroupsValid": true,
+      "samplePolicy": "ED-threshold-selected"
+    },
+    {
+      "seed": 523976014,
+      "MS_Num": 5,
+      "IFN": 4.6,
+      "CHD": 0.2946,
+      "Instability": 0.4167,
+      "UCM": 0.1543,
+      "CMQ": 0.0195,
+      "ED": 1.0911520065764808,
+      "arm": "full",
+      "run": "full/seed-523976014/run.json",
+      "runSha256": "d4b2457a8886c06cc144610f2f8734f940528ff1212ec2a06ba2b7b69c0d4437",
+      "originalForcedGroupsValid": true,
+      "samplePolicy": "ED-threshold-selected"
+    },
+    {
+      "seed": 2037743613,
+      "MS_Num": 4,
+      "IFN": 4.5,
+      "CHD": 0.2473,
+      "Instability": 0.4702,
+      "UCM": 0.1667,
+      "CMQ": 0.0172,
+      "ED": 1.1122025273307867,
+      "arm": "full",
+      "run": "full/seed-2037743613/run.json",
+      "runSha256": "e6f0d45aaf07ca38f1982627da2c0cb2499e71b2f5a82babdf279376642cec56",
+      "originalForcedGroupsValid": true,
+      "samplePolicy": "ED-threshold-selected"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 101,
+      "MS_Num": 10,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.4997343330000001,
+      "run": "without-usecases/seed-101/run.json",
+      "runSha256": "e8f772ae8dceea9be7da138f4288162684c30b5ddc313d8bd6671565431243de",
+      "IFN": 4.8,
+      "CHD": 0.047,
+      "CMQ": 0.065,
+      "Instability": 0.2293,
+      "UCM": -0.0542,
+      "ED": 1.654075199967295,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 103,
+      "MS_Num": 9,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.510239208,
+      "run": "without-usecases/seed-103/run.json",
+      "runSha256": "61f2b8623f28c22624df4d23cbb744df82fab0e98b51ca4024628430d50d09bd",
+      "IFN": 4.7778,
+      "CHD": 0.0707,
+      "CMQ": 0.1291,
+      "Instability": 0.1759,
+      "UCM": 0.0047,
+      "ED": 1.5136384797938938,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 107,
+      "MS_Num": 1,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.4983387090000002,
+      "run": "without-usecases/seed-107/run.json",
+      "runSha256": "b0963f2e4c9c336e50444f5aa676d1d3a20e9746cc1fc17b9d1f42e82c4fddcc",
+      "IFN": -0.0,
+      "CHD": 0.2069,
+      "CMQ": 0.0209,
+      "Instability": 0.0,
+      "UCM": 0.1979,
+      "ED": 1.3501270699999917,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 109,
+      "MS_Num": 8,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.4983199170000001,
+      "run": "without-usecases/seed-109/run.json",
+      "runSha256": "e3b306c69545fa2f80e6e5d85354e10c0352d44a5db3101dea227614950727f4",
+      "IFN": 5.25,
+      "CHD": 0.1192,
+      "CMQ": 0.0768,
+      "Instability": 0.2162,
+      "UCM": -0.0491,
+      "ED": 1.560030804747102,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 113,
+      "MS_Num": 10,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.532155833,
+      "run": "without-usecases/seed-113/run.json",
+      "runSha256": "d42589a844f6a8c38e919284276b7fab5c7622dd20406f88ddf737bfb4b71e7f",
+      "IFN": 4.9,
+      "CHD": 0.0772,
+      "CMQ": 0.0954,
+      "Instability": 0.206,
+      "UCM": -0.0916,
+      "ED": 1.65198472435773,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 127,
+      "MS_Num": 7,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.552759875,
+      "run": "without-usecases/seed-127/run.json",
+      "runSha256": "2f2d1d7db08b5d6d1f187e72a01ff6bd2203064a0bc2d6bc09bd04f5fef33307",
+      "IFN": 5.2857,
+      "CHD": 0.195,
+      "CMQ": 0.0641,
+      "Instability": 0.2127,
+      "UCM": 0.0045,
+      "ED": 1.4108719137177357,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 131,
+      "MS_Num": 10,
+      "originalForcedGroupViolations": 1,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.534876875,
+      "run": "without-usecases/seed-131/run.json",
+      "runSha256": "2058a9996200d24d062dd02000c16026762bd0f782917bc464314ac571ad66eb",
+      "IFN": 4.4,
+      "CHD": 0.0905,
+      "CMQ": 0.0954,
+      "Instability": 0.2083,
+      "UCM": 0.008,
+      "ED": 1.4410975343972046,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 137,
+      "MS_Num": 8,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.677202833,
+      "run": "without-usecases/seed-137/run.json",
+      "runSha256": "a0dd29098ee50726bf9fb2f7ab2e4bb7c45cd9c6305da16e1d26ec23aed1bb44",
+      "IFN": 5.625,
+      "CHD": 0.1948,
+      "CMQ": 0.0944,
+      "Instability": 0.2299,
+      "UCM": -0.03,
+      "ED": 1.4339952283252708,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 139,
+      "MS_Num": 5,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.513404708,
+      "run": "without-usecases/seed-139/run.json",
+      "runSha256": "31c541e68e6e4cc11f4f517f7a6f4d4faefbd7ddddf0d2f258ab610e48087a03",
+      "IFN": 6.8,
+      "CHD": 0.1089,
+      "CMQ": 0.0802,
+      "Instability": 0.2706,
+      "UCM": -0.009,
+      "ED": 1.6030776508512399,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 149,
+      "MS_Num": 9,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.539958083,
+      "run": "without-usecases/seed-149/run.json",
+      "runSha256": "2804d2fec8fac8ea54e7af2aa6c52fb6b2251ef84fc76ffd48197b31d6633d05",
+      "IFN": 5.3333,
+      "CHD": 0.1648,
+      "CMQ": 0.1125,
+      "Instability": 0.2176,
+      "UCM": -0.0081,
+      "ED": 1.4060205859813293,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 101,
+      "MS_Num": 7,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.747669959,
+      "run": "without-entities/seed-101/run.json",
+      "runSha256": "77770437ded26008f46da9c963f3e9fe5f38192c9539bd9319e14f6c13e7e1ae",
+      "IFN": 4.1429,
+      "CHD": 0.1137,
+      "CMQ": -0.0117,
+      "Instability": 0.2381,
+      "UCM": 0.2435,
+      "ED": 1.4623875084350146,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 103,
+      "MS_Num": 6,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.703675958,
+      "run": "without-entities/seed-103/run.json",
+      "runSha256": "20f7dcce6a2e0697f63148fe19bebfa6a220a1a03f064936e8e968b140583847",
+      "IFN": 5.3333,
+      "CHD": 0.1352,
+      "CMQ": 0.0365,
+      "Instability": 0.2377,
+      "UCM": 0.214,
+      "ED": 1.3536493580283577,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 107,
+      "MS_Num": 5,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.607503042,
+      "run": "without-entities/seed-107/run.json",
+      "runSha256": "36c37741e245bf7c4086832901cfc063b4d71b76002946c7dcc2800751e103f5",
+      "IFN": 5.2,
+      "CHD": 0.1544,
+      "CMQ": -0.0011,
+      "Instability": 0.3705,
+      "UCM": 0.242,
+      "ED": 1.362377314880474,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 109,
+      "MS_Num": 6,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.732725125,
+      "run": "without-entities/seed-109/run.json",
+      "runSha256": "b861f2b586c80d2735e369627a885fac5ab1ce7ebdb92637a84fb06c8c92f648",
+      "IFN": 6.3333,
+      "CHD": 0.1099,
+      "CMQ": -0.0234,
+      "Instability": 0.2648,
+      "UCM": 0.192,
+      "ED": 1.6676272098027831,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 113,
+      "MS_Num": 6,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.7136259580000002,
+      "run": "without-entities/seed-113/run.json",
+      "runSha256": "9885d447c4aaf41066afd5fe55cb2c1313856ff01295e2a5d5976dea5242a993",
+      "IFN": 4.6667,
+      "CHD": 0.1281,
+      "CMQ": -0.0244,
+      "Instability": 0.356,
+      "UCM": 0.2452,
+      "ED": 1.463415667751569,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 127,
+      "MS_Num": 6,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.811549958,
+      "run": "without-entities/seed-127/run.json",
+      "runSha256": "53a295c1a32dfea7fa71bf8d9573f16ec09957cb58e4b8b1e05d7ef82f284096",
+      "IFN": 5.8333,
+      "CHD": 0.1281,
+      "CMQ": -0.0076,
+      "Instability": 0.2986,
+      "UCM": 0.2452,
+      "ED": 1.5103497544450042,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 131,
+      "MS_Num": 6,
+      "originalForcedGroupViolations": 1,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.795694833,
+      "run": "without-entities/seed-131/run.json",
+      "runSha256": "fa7a2efe3ed2d81980fbc5b0e34d515796509be7e7856e95ab2c6004406b3fdf",
+      "IFN": 5.0,
+      "CHD": 0.1294,
+      "CMQ": -0.0214,
+      "Instability": 0.3738,
+      "UCM": 0.237,
+      "ED": 1.4662065292704196,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 137,
+      "MS_Num": 6,
+      "originalForcedGroupViolations": 1,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.744162458,
+      "run": "without-entities/seed-137/run.json",
+      "runSha256": "691ae9ec7bf5311788fa5dcd1215074b9d87a1e4d5bb63dd15c7e02f7bd2b153",
+      "IFN": 5.6667,
+      "CHD": 0.1099,
+      "CMQ": -0.0244,
+      "Instability": 0.2708,
+      "UCM": 0.192,
+      "ED": 1.6154829003700042,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 139,
+      "MS_Num": 6,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.7535755830000002,
+      "run": "without-entities/seed-139/run.json",
+      "runSha256": "eaa3bd3a550a0bd0bbe185066e14d30f5552bf5efea79210bff0d6028a97a291",
+      "IFN": 5.5,
+      "CHD": 0.1315,
+      "CMQ": 0.0313,
+      "Instability": 0.3052,
+      "UCM": 0.2135,
+      "ED": 1.3433979020116762,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 149,
+      "MS_Num": 5,
+      "originalForcedGroupViolations": 1,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.769793958,
+      "run": "without-entities/seed-149/run.json",
+      "runSha256": "0b2e24724c5517235bae1a15318b7daaa12f20e71c5972c352129e505bf363dc",
+      "IFN": 5.6,
+      "CHD": 0.1544,
+      "CMQ": 0.0074,
+      "Instability": 0.2496,
+      "UCM": 0.242,
+      "ED": 1.4303851700842964,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 101,
+      "MS_Num": 9,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.793122625,
+      "run": "without-operations/seed-101/run.json",
+      "runSha256": "ee7d4b28e9b231e9ca2b9fce26df739db5aefa4325b2951d6b169d5f1b31c0f7",
+      "IFN": 5.0,
+      "CHD": 0.0618,
+      "CMQ": 0.0536,
+      "Instability": 0.2296,
+      "UCM": 0.1258,
+      "ED": 1.4552166878243151,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 103,
+      "MS_Num": 8,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.839513084,
+      "run": "without-operations/seed-103/run.json",
+      "runSha256": "4c57cb1419c425b7130ad9a3cd35fca41585029d4caeda79c2609d59d2e31c02",
+      "IFN": 5.375,
+      "CHD": 0.1215,
+      "CMQ": 0.0634,
+      "Instability": 0.2232,
+      "UCM": 0.1381,
+      "ED": 1.361460792450085,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 107,
+      "MS_Num": 8,
+      "originalForcedGroupViolations": 2,
+      "originalForcedGroupsValid": false,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.775897292,
+      "run": "without-operations/seed-107/run.json",
+      "runSha256": "41e209e8ffc731cf12f00b28d53bd2004e5b6185266c7ccdb54c108174ea5ef8",
+      "IFN": 5.625,
+      "CHD": 0.1651,
+      "CMQ": 0.0778,
+      "Instability": 0.2501,
+      "UCM": 0.0477,
+      "ED": 1.3639028690187762,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 109,
+      "MS_Num": 7,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.85391625,
+      "run": "without-operations/seed-109/run.json",
+      "runSha256": "27c1133ce61d8c061e2485069ed1a4424cd979b26f9d3cc7081499e7da4a4400",
+      "IFN": 6.0,
+      "CHD": 0.1377,
+      "CMQ": 0.0423,
+      "Instability": 0.1925,
+      "UCM": 0.0753,
+      "ED": 1.5181292319079602,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 113,
+      "MS_Num": 7,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.763865875,
+      "run": "without-operations/seed-113/run.json",
+      "runSha256": "9c02fae123de2c90f48b5947c5afe2cd949ab97c36b9d2ef2135c30a3bb1f634",
+      "IFN": 4.4286,
+      "CHD": 0.0551,
+      "CMQ": 0.0038,
+      "Instability": 0.1906,
+      "UCM": 0.0844,
+      "ED": 1.6289552091512567,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 127,
+      "MS_Num": 4,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.807064,
+      "run": "without-operations/seed-127/run.json",
+      "runSha256": "39bbdebc77e1b8b334f8b0b59fe17382d319da2c39ffc1a75e52369cfe730701",
+      "IFN": 5.75,
+      "CHD": 0.1825,
+      "CMQ": 0.0172,
+      "Instability": 0.375,
+      "UCM": 0.1751,
+      "ED": 1.3238321681736904,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 131,
+      "MS_Num": 9,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.841253833,
+      "run": "without-operations/seed-131/run.json",
+      "runSha256": "bcced2efba6c6f8f6b0717bf4cb6583681aec7914f32923ba823813c7bafe671",
+      "IFN": 4.7778,
+      "CHD": 0.0765,
+      "CMQ": 0.014,
+      "Instability": 0.1873,
+      "UCM": 0.1686,
+      "ED": 1.5285611488385542,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 137,
+      "MS_Num": 10,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.827260209,
+      "run": "without-operations/seed-137/run.json",
+      "runSha256": "b069278ffdea3e27f51591086b89815819946c5e77e53b0ef818879e53a17526",
+      "IFN": 4.4,
+      "CHD": 0.0382,
+      "CMQ": 0.0634,
+      "Instability": 0.2195,
+      "UCM": 0.1174,
+      "ED": 1.4499359751255587,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 139,
+      "MS_Num": 8,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.891099417,
+      "run": "without-operations/seed-139/run.json",
+      "runSha256": "5648b0e30c1616537c18274edb2818e6de577b2aff9aa8820043a3bc9646f288",
+      "IFN": 5.25,
+      "CHD": 0.1559,
+      "CMQ": 0.0341,
+      "Instability": 0.2192,
+      "UCM": 0.1566,
+      "ED": 1.3650839879480476,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 149,
+      "MS_Num": 8,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.839921208,
+      "run": "without-operations/seed-149/run.json",
+      "runSha256": "157f9d56021074f2d504a2a69c957c478a4759d5804570960318003861e611f3",
+      "IFN": 5.125,
+      "CHD": 0.1622,
+      "CMQ": 0.0234,
+      "Instability": 0.1868,
+      "UCM": 0.166,
+      "ED": 1.401573986418329,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 101,
+      "MS_Num": 8,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.816862417,
+      "run": "without-actors/seed-101/run.json",
+      "runSha256": "4bc929a448026294d0452d47a3afcf2f6962dd96c72c0086e53e957ada387fce",
+      "IFN": 4.625,
+      "CHD": 0.2636,
+      "CMQ": 0.0504,
+      "Instability": 0.2744,
+      "UCM": 0.1344,
+      "ED": 1.1077767566983256,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 103,
+      "MS_Num": 2,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.6869955,
+      "run": "without-actors/seed-103/run.json",
+      "runSha256": "36e5017dc87e8f6a64dc156785d636441080353d929e2b22d7d88aabbf123cfa",
+      "IFN": 5.0,
+      "CHD": 0.3427,
+      "CMQ": 0.0209,
+      "Instability": 0.5,
+      "UCM": 0.0569,
+      "ED": 1.1855913826665607,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 107,
+      "MS_Num": 2,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.7899853749999999,
+      "run": "without-actors/seed-107/run.json",
+      "runSha256": "d5ef7319eadb21d332f247b614b35afdba5f38ce3b8e8766f0640d80d66aa218",
+      "IFN": 5.0,
+      "CHD": 0.3241,
+      "CMQ": 0.031,
+      "Instability": 0.5,
+      "UCM": 0.0936,
+      "ED": 1.107915420682671,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 109,
+      "MS_Num": 3,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.661312458,
+      "run": "without-actors/seed-109/run.json",
+      "runSha256": "9dfcb4ec361dac9ee3ac4cfc9386ef5235201cfbb0500b5e1ce91343150d0fb7",
+      "IFN": 4.6667,
+      "CHD": 0.3507,
+      "CMQ": 0.0209,
+      "Instability": 0.3333,
+      "UCM": 0.151,
+      "ED": 1.1030825462564373,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 113,
+      "MS_Num": 2,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.7519639999999999,
+      "run": "without-actors/seed-113/run.json",
+      "runSha256": "7c5fbe3fc27848356ec72dd10fa630dc1d7252151a45132ca8a1c2cee21369b7",
+      "IFN": 5.0,
+      "CHD": 0.4055,
+      "CMQ": 0.0161,
+      "Instability": 0.5,
+      "UCM": 0.107,
+      "ED": 1.1301237332011038,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 127,
+      "MS_Num": 2,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.674208042,
+      "run": "without-actors/seed-127/run.json",
+      "runSha256": "235d86e328ad3784e993fe79a361265182423ce6af954071385e8c15c02ac2d7",
+      "IFN": 5.0,
+      "CHD": 0.4055,
+      "CMQ": 0.0011,
+      "Instability": 0.5,
+      "UCM": 0.107,
+      "ED": 1.1960781875955202,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 131,
+      "MS_Num": 4,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.9556279159999999,
+      "run": "without-actors/seed-131/run.json",
+      "runSha256": "04599bea56fb527c83a042333460f2f74323cea3ccd4ac69a400d3251d14dfcc",
+      "IFN": 6.0,
+      "CHD": 0.2377,
+      "CMQ": 0.0515,
+      "Instability": 0.5179,
+      "UCM": 0.1364,
+      "ED": 1.1705381183470054,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 137,
+      "MS_Num": 2,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.99639625,
+      "run": "without-actors/seed-137/run.json",
+      "runSha256": "e72da81fcf1f4fe11c8cf213ae7753bb75f25fb3408e30efca7d2565d201720a",
+      "IFN": 3.0,
+      "CHD": 0.4055,
+      "CMQ": 0.0209,
+      "Instability": 0.5,
+      "UCM": 0.107,
+      "ED": 0.9413272441757575,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 139,
+      "MS_Num": 2,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.742798708,
+      "run": "without-actors/seed-139/run.json",
+      "runSha256": "b734c670d9c7b469ac4a796d72ac0f91b6b6edfb1e884be156bb123214372b6c",
+      "IFN": 6.0,
+      "CHD": 0.3506,
+      "CMQ": 0.0223,
+      "Instability": 0.5,
+      "UCM": 0.1907,
+      "ED": 1.15223790800266,
+      "samplePolicy": "original-fixed-seeds"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 149,
+      "MS_Num": 2,
+      "originalForcedGroupViolations": 0,
+      "originalForcedGroupsValid": true,
+      "searchEvaluations": 54180,
+      "wallSeconds": 1.718795458,
+      "run": "without-actors/seed-149/run.json",
+      "runSha256": "34f888263df842965e9413851036c3e737c7729dadde209e2e632dcb2a00a18e",
+      "IFN": 5.0,
+      "CHD": 0.4055,
+      "CMQ": 0.0161,
+      "Instability": 0.5,
+      "UCM": 0.107,
+      "ED": 1.1301237332011038,
+      "samplePolicy": "original-fixed-seeds"
+    }
+  ],
+  "formalSeedsByArm": {
+    "full": [
+      1178958726,
+      1857703543,
+      251251022,
+      1524798201,
+      1332697945,
+      1299042907,
+      502092591,
+      1845517773,
+      523976014,
+      2037743613
+    ],
+    "without-usecases": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "without-entities": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "without-operations": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "without-actors": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ]
+  },
+  "samplingPolicy": {
+    "full": "ED-threshold-selected first ten eligible; outcome-conditioned",
+    "otherArms": "original fixed ten seeds; not selected"
+  },
+  "comparableToUnbiasedAblation": false,
+  "originalReport": "original-study-audit/results.json",
+  "selectedResults": "selected-results.json"
+}

@@ -1,0 +1,151 @@
+{
+  "method": "unifyms",
+  "run_id": "seed-131",
+  "seed": 131,
+  "service_count": 4,
+  "owners": {
+    "entities": {
+      "Store": [
+        0
+      ],
+      "ProductCatalog": [
+        0
+      ],
+      "CashDesk": [
+        0
+      ],
+      "Cashier": [
+        0
+      ],
+      "Supplier": [
+        0
+      ],
+      "OrderProduct": [
+        0
+      ],
+      "Item": [
+        1
+      ],
+      "Sale": [
+        2
+      ],
+      "SalesLineItem": [
+        2
+      ],
+      "Payment": [
+        2
+      ],
+      "CashPayment": [
+        2
+      ],
+      "CardPayment": [
+        2
+      ],
+      "OrderEntry": [
+        3
+      ]
+    },
+    "use_cases": {
+      "processSale": [
+        0
+      ],
+      "orderProducts": [
+        0
+      ],
+      "listSuppliers": [
+        0
+      ],
+      "openCashDesk": [
+        1
+      ],
+      "closeCashDesk": [
+        1
+      ],
+      "receiveOrderedProduct": [
+        2
+      ],
+      "showStockReports": [
+        2
+      ],
+      "changePrice": [
+        2
+      ],
+      "openStore": [
+        3
+      ],
+      "closeStore": [
+        3
+      ]
+    },
+    "operations": {
+      "ProcessSale::endSale": [
+        0
+      ],
+      "ProcessSale::enterItem": [
+        0
+      ],
+      "ProcessSale::makeCardPayment": [
+        0
+      ],
+      "ProcessSale::makeCashPayment": [
+        0
+      ],
+      "ProcessSale::makeNewSale": [
+        0
+      ],
+      "CoCoMESystem::openCashDesk": [
+        1
+      ],
+      "CoCoMESystem::closeCashDesk": [
+        1
+      ],
+      "OrderProducts::chooseSupplier": [
+        0
+      ],
+      "OrderProducts::listAllOutOfStoreProducts": [
+        0
+      ],
+      "OrderProducts::makeNewOrder": [
+        0
+      ],
+      "OrderProducts::orderItem": [
+        0
+      ],
+      "OrderProducts::placeOrder": [
+        0
+      ],
+      "CoCoMESystem::receiveOrderedProduct": [
+        2
+      ],
+      "CoCoMESystem::showStockReports": [
+        2
+      ],
+      "CoCoMESystem::changePrice": [
+        2
+      ],
+      "CoCoMESystem::listSuppliers": [
+        0
+      ],
+      "CoCoMESystem::openStore": [
+        3
+      ],
+      "CoCoMESystem::closeStore": [
+        3
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/COCOME/UnifyMS_LLM_JEV_loss05_10seeds_20261110/experiment/CoCoME/online-jev/guidance-jev/run-jev-131.json",
+    "sha256": "eb3f16655340f6689d3edc67e70fbdbfc062de970cbf0253f18f61e35ce92aee",
+    "input_sha256": "b0d36476c404b6692ddd7ceb82089cde7388e2804d26b2580cdf89e06e075f1c",
+    "saved_partition_retained": true,
+    "saved_native_metrics_reference_only": [
+      6.25,
+      0.3564,
+      0.3101,
+      0.3778,
+      0.3168
+    ],
+    "operation_ownership": "unanimous saved native UC ownership for observed UC-operation links; uncovered or split ownership remains unresolved"
+  }
+}

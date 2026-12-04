@@ -1,0 +1,619 @@
+{
+  "version": "paper-formulas-strict-model-v1",
+  "rows": [
+    {
+      "case": "COCOME",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num_mean": 11,
+      "IFN": null,
+      "CHD": 0.43041666666666667,
+      "Instability": null,
+      "UCM": 0.04417201289007011,
+      "CMQ": null,
+      "generation_inputs_identical": false
+    },
+    {
+      "case": "COCOME",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num_mean": 5,
+      "IFN": 4.4,
+      "CHD": 0.22447222222222224,
+      "Instability": 0.3944444444444445,
+      "UCM": 0.04417201289007011,
+      "CMQ": 0.12802343159486015,
+      "generation_inputs_identical": false
+    },
+    {
+      "case": "COCOME",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num_mean": 5,
+      "IFN": 2.6,
+      "CHD": 0.01952406706327745,
+      "Instability": 0.6,
+      "UCM": 0.1944106535628972,
+      "CMQ": 0.002537119000533633,
+      "generation_inputs_identical": false
+    },
+    {
+      "case": "COCOME",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num_mean": 4,
+      "IFN": 4.093571428571429,
+      "CHD": null,
+      "Instability": 0.41683477633477634,
+      "UCM": 0.3523953085428724,
+      "CMQ": 0.3368248283152045,
+      "generation_inputs_identical": false
+    },
+    {
+      "case": "Library",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num_mean": 9,
+      "IFN": null,
+      "CHD": null,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": null,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Library",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num_mean": 4,
+      "IFN": null,
+      "CHD": null,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": 0.07479689632626323,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Library",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num_mean": 5,
+      "IFN": null,
+      "CHD": null,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": 0.08771290682870951,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Library",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num_mean": 2.5,
+      "IFN": null,
+      "CHD": null,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": 0.13819805487136516,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Loan",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num_mean": 7,
+      "IFN": null,
+      "CHD": 0.4520980455674333,
+      "Instability": null,
+      "UCM": 0.36635115656090916,
+      "CMQ": null,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Loan",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num_mean": 3,
+      "IFN": 4.0,
+      "CHD": 0.4787797954926302,
+      "Instability": 0.611111111111111,
+      "UCM": 0.29130548517996147,
+      "CMQ": 0.40037740392599724,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Loan",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num_mean": 5,
+      "IFN": 1.6,
+      "CHD": 0.0438639455782313,
+      "Instability": 0.8,
+      "UCM": 0.21053026540166245,
+      "CMQ": 0.05483502360100827,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Loan",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num_mean": 6.5,
+      "IFN": 3.7417857142857143,
+      "CHD": null,
+      "Instability": 0.4222715419501134,
+      "UCM": 0.40664204747311034,
+      "CMQ": 0.811732917820631,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num_mean": 6,
+      "IFN": null,
+      "CHD": 0.26881513548180214,
+      "Instability": null,
+      "UCM": -0.1784077046688018,
+      "CMQ": null,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num_mean": 4,
+      "IFN": 6.25,
+      "CHD": 0.17129163353653148,
+      "Instability": 0.35714285714285715,
+      "UCM": 0.42184180945593536,
+      "CMQ": 0.15475651392632522,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num_mean": 4,
+      "IFN": 3.0,
+      "CHD": 0.2418698648290485,
+      "Instability": 0.4,
+      "UCM": 0.16807367183159283,
+      "CMQ": -0.006837271627937382,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num_mean": 4,
+      "IFN": 3.575,
+      "CHD": 0.38135064935064933,
+      "Instability": 0.6322222222222222,
+      "UCM": 0.3361294313450254,
+      "CMQ": 0.15663302909693028,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Spring",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num_mean": 66,
+      "IFN": null,
+      "CHD": 0.3051442843219343,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": null,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Spring",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num_mean": 21,
+      "IFN": null,
+      "CHD": 0.17704761518125423,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": 0.1016807456649198,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Spring",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num_mean": 44,
+      "IFN": null,
+      "CHD": 0.25935260183490344,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": 0.048829229314653166,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "Spring",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num_mean": 29.1,
+      "IFN": null,
+      "CHD": 0.3463544375333196,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": 0.0490006675991651,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num_mean": 31,
+      "IFN": null,
+      "CHD": 0.11939964157706093,
+      "Instability": null,
+      "UCM": -0.054239398588300305,
+      "CMQ": null,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num_mean": 7,
+      "IFN": 2.142857142857143,
+      "CHD": 0.28133392119406103,
+      "Instability": 0.5714285714285714,
+      "UCM": 0.11542510155205626,
+      "CMQ": 0.03921612280216786,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num_mean": 7,
+      "IFN": 0.0,
+      "CHD": 0.4882517697753155,
+      "Instability": 1.0,
+      "UCM": 0.14093784903478812,
+      "CMQ": 0.04341646772610104,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num_mean": 15.3,
+      "IFN": 1.3155918037071288,
+      "CHD": 0.2178266182598802,
+      "Instability": 0.4995906083725356,
+      "UCM": 0.19103099084107478,
+      "CMQ": 0.19173819782835613,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "light-reading",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num_mean": 12,
+      "IFN": null,
+      "CHD": 0.23400077160493826,
+      "Instability": null,
+      "UCM": -0.18998939362795808,
+      "CMQ": null,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "light-reading",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num_mean": 5,
+      "IFN": 4.4,
+      "CHD": 0.18747883597883597,
+      "Instability": 0.55,
+      "UCM": 0.08850206140770173,
+      "CMQ": 0.09894215815721755,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "light-reading",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num_mean": 5,
+      "IFN": 0.4,
+      "CHD": 0.05574867724867725,
+      "Instability": 0.8,
+      "UCM": 0.22277809478132268,
+      "CMQ": 0.050302477426297204,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "light-reading",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num_mean": 8,
+      "IFN": 2.904166666666667,
+      "CHD": 0.2704937429413973,
+      "Instability": 0.48319940476190476,
+      "UCM": 0.26996401687712623,
+      "CMQ": 0.20945102417603434,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "trainticket",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num_mean": 7,
+      "IFN": null,
+      "CHD": null,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": null,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "trainticket",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num_mean": 15,
+      "IFN": null,
+      "CHD": null,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": 0.07514425035721559,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "trainticket",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num_mean": 33,
+      "IFN": null,
+      "CHD": null,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": 0.019369456755776678,
+      "generation_inputs_identical": true
+    },
+    {
+      "case": "trainticket",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num_mean": 13.8,
+      "IFN": null,
+      "CHD": null,
+      "Instability": null,
+      "UCM": null,
+      "CMQ": 0.028347385738975807,
+      "generation_inputs_identical": true
+    }
+  ],
+  "comparisons": [
+    {
+      "case": "COCOME",
+      "four_method_metric_computable": {
+        "IFN": false,
+        "CHD": false,
+        "Instability": false,
+        "UCM": true,
+        "CMQ": false
+      },
+      "generation_inputs_identical": false,
+      "four_method_same_input_comparison_eligible": {
+        "IFN": false,
+        "CHD": false,
+        "Instability": false,
+        "UCM": false,
+        "CMQ": false
+      },
+      "metric_ranks": {
+        "UCM": {
+          "microminer": 3,
+          "monoembed": 3,
+          "servicecutter": 2,
+          "unifyms": 1
+        }
+      },
+      "ED": null,
+      "ED_status": "not_computable_incomplete_five_metric_vectors"
+    },
+    {
+      "case": "Library",
+      "four_method_metric_computable": {
+        "IFN": false,
+        "CHD": false,
+        "Instability": false,
+        "UCM": false,
+        "CMQ": false
+      },
+      "generation_inputs_identical": true,
+      "four_method_same_input_comparison_eligible": {
+        "IFN": false,
+        "CHD": false,
+        "Instability": false,
+        "UCM": false,
+        "CMQ": false
+      },
+      "metric_ranks": {},
+      "ED": null,
+      "ED_status": "not_computable_incomplete_five_metric_vectors"
+    },
+    {
+      "case": "Loan",
+      "four_method_metric_computable": {
+        "IFN": false,
+        "CHD": false,
+        "Instability": false,
+        "UCM": true,
+        "CMQ": false
+      },
+      "generation_inputs_identical": true,
+      "four_method_same_input_comparison_eligible": {
+        "IFN": false,
+        "CHD": false,
+        "Instability": false,
+        "UCM": true,
+        "CMQ": false
+      },
+      "metric_ranks": {
+        "UCM": {
+          "microminer": 2,
+          "monoembed": 3,
+          "servicecutter": 4,
+          "unifyms": 1
+        }
+      },
+      "ED": null,
+      "ED_status": "not_computable_incomplete_five_metric_vectors"
+    },
+    {
+      "case": "PiggyMetrics",
+      "four_method_metric_computable": {
+        "IFN": false,
+        "CHD": true,
+        "Instability": false,
+        "UCM": true,
+        "CMQ": false
+      },
+      "generation_inputs_identical": true,
+      "four_method_same_input_comparison_eligible": {
+        "IFN": false,
+        "CHD": true,
+        "Instability": false,
+        "UCM": true,
+        "CMQ": false
+      },
+      "metric_ranks": {
+        "CHD": {
+          "microminer": 2,
+          "monoembed": 4,
+          "servicecutter": 3,
+          "unifyms": 1
+        },
+        "UCM": {
+          "microminer": 4,
+          "monoembed": 1,
+          "servicecutter": 3,
+          "unifyms": 2
+        }
+      },
+      "ED": null,
+      "ED_status": "not_computable_incomplete_five_metric_vectors"
+    },
+    {
+      "case": "Spring",
+      "four_method_metric_computable": {
+        "IFN": false,
+        "CHD": true,
+        "Instability": false,
+        "UCM": false,
+        "CMQ": false
+      },
+      "generation_inputs_identical": true,
+      "four_method_same_input_comparison_eligible": {
+        "IFN": false,
+        "CHD": true,
+        "Instability": false,
+        "UCM": false,
+        "CMQ": false
+      },
+      "metric_ranks": {
+        "CHD": {
+          "microminer": 2,
+          "monoembed": 4,
+          "servicecutter": 3,
+          "unifyms": 1
+        }
+      },
+      "ED": null,
+      "ED_status": "not_computable_incomplete_five_metric_vectors"
+    },
+    {
+      "case": "java-online-taxi",
+      "four_method_metric_computable": {
+        "IFN": false,
+        "CHD": true,
+        "Instability": false,
+        "UCM": true,
+        "CMQ": false
+      },
+      "generation_inputs_identical": true,
+      "four_method_same_input_comparison_eligible": {
+        "IFN": false,
+        "CHD": true,
+        "Instability": false,
+        "UCM": true,
+        "CMQ": false
+      },
+      "metric_ranks": {
+        "CHD": {
+          "microminer": 4,
+          "monoembed": 2,
+          "servicecutter": 1,
+          "unifyms": 3
+        },
+        "UCM": {
+          "microminer": 4,
+          "monoembed": 3,
+          "servicecutter": 2,
+          "unifyms": 1
+        }
+      },
+      "ED": null,
+      "ED_status": "not_computable_incomplete_five_metric_vectors"
+    },
+    {
+      "case": "light-reading",
+      "four_method_metric_computable": {
+        "IFN": false,
+        "CHD": true,
+        "Instability": false,
+        "UCM": true,
+        "CMQ": false
+      },
+      "generation_inputs_identical": true,
+      "four_method_same_input_comparison_eligible": {
+        "IFN": false,
+        "CHD": true,
+        "Instability": false,
+        "UCM": true,
+        "CMQ": false
+      },
+      "metric_ranks": {
+        "CHD": {
+          "microminer": 2,
+          "monoembed": 3,
+          "servicecutter": 4,
+          "unifyms": 1
+        },
+        "UCM": {
+          "microminer": 4,
+          "monoembed": 3,
+          "servicecutter": 2,
+          "unifyms": 1
+        }
+      },
+      "ED": null,
+      "ED_status": "not_computable_incomplete_five_metric_vectors"
+    },
+    {
+      "case": "trainticket",
+      "four_method_metric_computable": {
+        "IFN": false,
+        "CHD": false,
+        "Instability": false,
+        "UCM": false,
+        "CMQ": false
+      },
+      "generation_inputs_identical": true,
+      "four_method_same_input_comparison_eligible": {
+        "IFN": false,
+        "CHD": false,
+        "Instability": false,
+        "UCM": false,
+        "CMQ": false
+      },
+      "metric_ranks": {},
+      "ED": null,
+      "ED_status": "not_computable_incomplete_five_metric_vectors"
+    }
+  ]
+}

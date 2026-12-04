@@ -9,6 +9,7 @@ import re
 import argparse
 from collections import defaultdict
 from itertools import combinations
+from ucm_metrics import compute_ucm, DEFINITION as UCM_DEFINITION
 from pathlib import Path
 
 
@@ -228,19 +229,9 @@ def main():
             "required_interface": required, "instability": instability, "CHD": chd,
         })
 
-    # Use-case/entity sets: the UC name maps to its contract operation.
-    uc_entities = {}
-    for uc in use_cases:
-        matches = [v["entities"] for (s, op), v in op_info.items() if op == uc]
-        uc_entities[uc] = set().union(*matches) if matches else set()
-    actor_by_uc = {uc: {a for a, ucs in actors.items() if uc in ucs} for uc in use_cases}
-    ucm_values = []
-    for a, b in combinations(use_cases, 2):
-        corra = 1 if actor_by_uc[a] & actor_by_uc[b] else 0
-        corrf = 0  # no Include/Extend association is declared in airms.remodel
-        corre = cosine(uc_entities[a], uc_entities[b])
-        ucm_values.append(0.2 * corra + 0.3 * corrf + 0.5 * corre)
-    ucm = sum(ucm_values) / len(ucm_values) if ucm_values else 0.0
+    # UCM must depend on saved decomposition ownership.
+    ucm_details = compute_ucm(args.model, services, contracts, actors, op_info, decomposition)
+    ucm = ucm_details["value"]
 
     entity_features = entity_feature_sets(entities)
     entity_cluster = {}
@@ -279,11 +270,11 @@ def main():
             "system_aggregation": "unweighted mean of defined per-cluster CHD and Instability values",
             "RequiredInterface": "external Contract calls + inferred entity CRUD actions",
             "CHD": "ordered operation-pair Jaccard average, including diagonal pairs",
-            "UCM": "0.2 CorrA + 0.3 CorrF + 0.5 CorrE averaged over use-case pairs",
+            "UCM": UCM_DEFINITION,
             "CMQ": "Intra_Cohesion - Inter_Coupling",
         },
         "assumptions": [
-            "This legacy evaluator fixes CorrF=0; Include/Extend relationships must be checked separately in the input model.",
+            "UCM uses the audited partition-aware model projection in UCM_details; unresolved ownership or access yields null.",
             "Contract calls are counted only when written as Service::operation().",
             "Implicit CRUD is inferred from OCL-like allInstance/includes/excludes/any expressions; other entity mentions count as read.",
             method_note,
@@ -293,9 +284,9 @@ def main():
             "Entity inheritance is retained as a parent reference; inherited fields are not flattened. Contract references use names, not full type resolution.",
             "Unqualified operation calls are not resolved; external-call counts may be incomplete and are not filtered by cluster ownership.",
             "CRUD inference is heuristic, includes preconditions, and does not fully identify updates; counts sum per-operation entity/action pairs.",
-            "Use cases map only to same-name operations; relatedService, SSD, and workflow mappings are not resolved.",
+            "UCM is based on parsed model access, not a certified complete runtime graph. Non-UCM metrics retain their legacy definitions.",
             "CMQ uses binary field/type feature vectors and last-cluster entity ownership for overlapping memberships; this is an explicit legacy convention, not a unique interpretation of fuzzy membership.",
-            "Empty entity-set Jaccard is defined as zero; UCM uses unordered distinct use-case pairs.",
+            "Empty entity-set Jaccard is defined as zero.",
         ],
         "MS_Num": len(cluster_metrics),
         "provided_interface_total": sum(x["provided_interface"] for x in cluster_metrics),
@@ -304,7 +295,8 @@ def main():
         "IFN": sum(x["provided_interface"] for x in cluster_metrics) / len(cluster_metrics),
         "microservices": cluster_metrics,
         "UCM": ucm,
-        "UCM_pair_count": len(ucm_values),
+        "UCM_pair_count": ucm_details["pair_count"],
+        "UCM_details": ucm_details,
         "Intra_Cohesion": intra_c,
         "Inter_Coupling": inter_c,
         "CMQ": intra_c - inter_c,

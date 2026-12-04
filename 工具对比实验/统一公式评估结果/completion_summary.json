@@ -1,0 +1,1643 @@
+{
+  "counts": {
+    "assumption_dependent": 54,
+    "original_frozen_model_computable": 96,
+    "supplementary_extraction_or_export_evidence": 10
+  },
+  "NA_before": 64,
+  "NA_after": 0,
+  "rows": [
+    {
+      "case": "light-reading",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 12,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 1.5833333333333333,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.23400077160493826,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.4861111111111111,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": -0.18998939362795808,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.17734569521883697,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        }
+      }
+    },
+    {
+      "case": "light-reading",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 5,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 4.4,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.18747883597883597,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.55,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.08850206140770173,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.09894215815721755,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "light-reading",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 5,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 0.4,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.05574867724867725,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.8,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.22277809478132268,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.050302477426297204,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "light-reading",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num": {
+        "mean": 8,
+        "sample_std": 1.4142135623730951
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 2.904166666666667,
+          "sample_std": 0.32294844195184175,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.2704937429413973,
+          "sample_std": 0.03457340002918846,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.48319940476190476,
+          "sample_std": 0.0505943437952898,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.26996401687712623,
+          "sample_std": 0.06542050630868113,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.20945102417603434,
+          "sample_std": 0.06319406610453193,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "Loan",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 7,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 2.2857142857142856,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.4520980455674333,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.47619047619047616,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": 0.36635115656090916,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.05483502360100827,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        }
+      }
+    },
+    {
+      "case": "Loan",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 3,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 4.0,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.4787797954926302,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.611111111111111,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.29130548517996147,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.40037740392599724,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "Loan",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 5,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 1.6,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.0438639455782313,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.8,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.21053026540166245,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.05483502360100827,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "Loan",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num": {
+        "mean": 6.5,
+        "sample_std": 0.97182531580755
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 3.7417857142857143,
+          "sample_std": 0.42641005915521374,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.45280104839959506,
+          "sample_std": 0.02560227434081024,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "Instability": {
+          "mean": 0.4222715419501134,
+          "sample_std": 0.03881229754935111,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.40664204747311034,
+          "sample_std": 0.05596553691617328,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.811732917820631,
+          "sample_std": 0.12988565930488896,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "COCOME",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 11,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 2.090909090909091,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.43041666666666667,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.6439393939393939,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": 0.04417201289007011,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.0327859268707483,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        }
+      }
+    },
+    {
+      "case": "COCOME",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 5,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 4.4,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.22447222222222224,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.3944444444444445,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.04417201289007011,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.12802343159486015,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "COCOME",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 5,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 2.6,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.01952406706327745,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.6,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.1944106535628972,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.002537119000533633,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "COCOME",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num": {
+        "mean": 4,
+        "sample_std": 1.699673171197595
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 4.093571428571429,
+          "sample_std": 2.304295628748881,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.29659039913480956,
+          "sample_std": 0.04219862283093793,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "Instability": {
+          "mean": 0.41683477633477634,
+          "sample_std": 0.06050891628574041,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.3523953085428724,
+          "sample_std": 0.09285546164217598,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.3368248283152045,
+          "sample_std": 0.1785737447382662,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 6,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 3.8333333333333335,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.26881513548180214,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.4692460317460317,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": -0.1784077046688018,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": -0.00243465807375582,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        }
+      }
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 4,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 6.25,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.17129163353653148,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.35714285714285715,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.42184180945593536,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.15475651392632522,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 4,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 3.0,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.2418698648290485,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.4,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.16807367183159283,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": -0.006837271627937382,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num": {
+        "mean": 4,
+        "sample_std": 0.0
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 3.575,
+          "sample_std": 1.3019749954929585,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.38135064935064933,
+          "sample_std": 0.006324555320336764,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.6322222222222222,
+          "sample_std": 0.04469715001517142,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.3361294313450254,
+          "sample_std": 0.015781773813432085,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.15663302909693028,
+          "sample_std": 0.06145864060396117,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "Library",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 9,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 2.7777777777777777,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.4910109655301963,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "Instability": {
+          "mean": 0.6555555555555556,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": 0.14172723679426472,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CMQ": {
+          "mean": 0.04952148817366209,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        }
+      }
+    },
+    {
+      "case": "Library",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 4,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 2.5,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.3364197271320641,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "Instability": {
+          "mean": 0.725,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": 0.23307877611067962,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CMQ": {
+          "mean": 0.07479689632626323,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "Library",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 5,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 2.8,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.03001013171225937,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "Instability": {
+          "mean": 0.65,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": 0.26941152969954524,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CMQ": {
+          "mean": 0.08771290682870951,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "Library",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num": {
+        "mean": 2.5,
+        "sample_std": 1.2692955176439846
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 4.033333333333333,
+          "sample_std": 0.9743627230397224,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.32920942072322823,
+          "sample_std": 0.0697611452008026,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "Instability": {
+          "mean": 0.5063888888888889,
+          "sample_std": 0.03479436948915942,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": 0.13981637737694277,
+          "sample_std": 0.04287952090399093,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CMQ": {
+          "mean": 0.13819805487136516,
+          "sample_std": 0.14014895907878105,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 31,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 0.6129032258064516,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.11939964157706093,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.6774193548387096,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": -0.054239398588300305,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": -0.06158239626904296,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        }
+      }
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 7,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 2.142857142857143,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.28133392119406103,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.5714285714285714,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.11542510155205626,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.03921612280216786,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 7,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 0.0,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.4882517697753155,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 1.0,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.14093784903478812,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.04341646772610104,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num": {
+        "mean": 15.3,
+        "sample_std": 2.2135943621178655
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 1.3155918037071288,
+          "sample_std": 0.1425698107971619,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CHD": {
+          "mean": 0.2178266182598802,
+          "sample_std": 0.03005521324307021,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.4995906083725356,
+          "sample_std": 0.07770192877199358,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "UCM": {
+          "mean": 0.19103099084107478,
+          "sample_std": 0.05363702075607648,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "CMQ": {
+          "mean": 0.19173819782835613,
+          "sample_std": 0.05093796185259206,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "trainticket",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 7,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 9.714285714285714,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.013175154320987653,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "Instability": {
+          "mean": 0.3873626373626374,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": -0.049704420607852004,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CMQ": {
+          "mean": 0.02683104036015215,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        }
+      }
+    },
+    {
+      "case": "trainticket",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 15,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 3.8,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.003252049110634969,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "Instability": {
+          "mean": 0.5947089947089947,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": -0.047786418518589044,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CMQ": {
+          "mean": 0.07514425035721559,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "trainticket",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 33,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 1.7878787878787878,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.0006189020798786273,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "Instability": {
+          "mean": 0.6193181818181818,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": 0.07304151793467518,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CMQ": {
+          "mean": 0.019369456755776678,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "trainticket",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num": {
+        "mean": 13.8,
+        "sample_std": 3.9101008796307144
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 7.4983940620782725,
+          "sample_std": 2.0162868761709967,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.0964287566592604,
+          "sample_std": 0.04417137132484754,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "Instability": {
+          "mean": 0.36134442214705376,
+          "sample_std": 0.016524120137668637,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": 0.052219455440171966,
+          "sample_std": 0.021428676316252122,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CMQ": {
+          "mean": 0.028347385738975807,
+          "sample_std": 0.014688756832639151,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "Spring",
+      "method": "microminer",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 66,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 1.2424242424242424,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "CHD": {
+          "mean": 0.3051442843219343,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.6593434343434343,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        },
+        "UCM": {
+          "mean": -0.029331858287386787,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "supplementary_extraction_or_export_evidence"
+        },
+        "CMQ": {
+          "mean": 0.10905835421693472,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "assumption_dependent"
+        }
+      }
+    },
+    {
+      "case": "Spring",
+      "method": "monoembed",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 21,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 3.761904761904762,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "supplementary_extraction_or_export_evidence"
+        },
+        "CHD": {
+          "mean": 0.17704761518125423,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.5476190476190477,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "supplementary_extraction_or_export_evidence"
+        },
+        "UCM": {
+          "mean": 0.145089223131625,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "supplementary_extraction_or_export_evidence"
+        },
+        "CMQ": {
+          "mean": 0.1016807456649198,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "Spring",
+      "method": "servicecutter",
+      "run_count": 1,
+      "MS_Num": {
+        "mean": 44,
+        "sample_std": null
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 0.5681818181818182,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "supplementary_extraction_or_export_evidence"
+        },
+        "CHD": {
+          "mean": 0.25935260183490344,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.8681818181818183,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "supplementary_extraction_or_export_evidence"
+        },
+        "UCM": {
+          "mean": 0.07636202187496097,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "supplementary_extraction_or_export_evidence"
+        },
+        "CMQ": {
+          "mean": 0.048829229314653166,
+          "sample_std": null,
+          "valid_runs": 1,
+          "expected_runs": 1,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    },
+    {
+      "case": "Spring",
+      "method": "unifyms",
+      "run_count": 10,
+      "MS_Num": {
+        "mean": 29.1,
+        "sample_std": 2.766867462592951
+      },
+      "metrics": {
+        "IFN": {
+          "mean": 4.198943636035822,
+          "sample_std": 0.38832135857719924,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "supplementary_extraction_or_export_evidence"
+        },
+        "CHD": {
+          "mean": 0.3463544375333196,
+          "sample_std": 0.04123562993554234,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        },
+        "Instability": {
+          "mean": 0.42397601969049864,
+          "sample_std": 0.04770301730165598,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "supplementary_extraction_or_export_evidence"
+        },
+        "UCM": {
+          "mean": 0.07612928215441772,
+          "sample_std": 0.010581840765494857,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "supplementary_extraction_or_export_evidence"
+        },
+        "CMQ": {
+          "mean": 0.0490006675991651,
+          "sample_std": 0.023146005272667733,
+          "valid_runs": 10,
+          "expected_runs": 10,
+          "status": "computable_on_frozen_model",
+          "evidence_level": "original_frozen_model_computable"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "status": "success",
+  "started": "2026-12-03T18:47:42.295654+08:00",
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "arms": [
+    "jev"
+  ],
+  "lossTolerance": 0.5,
+  "workers": 2,
+  "stages": [
+    {
+      "name": "calibrate",
+      "status": "success",
+      "seconds": 117.592905125,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/calibrate.log"
+    },
+    {
+      "name": "select",
+      "status": "success",
+      "seconds": 1.5583002919999984,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/select.log"
+    },
+    {
+      "name": "run-101-jev",
+      "status": "success",
+      "seconds": 490.990460167,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/run-101-jev.log"
+    },
+    {
+      "name": "run-103-jev",
+      "status": "success",
+      "seconds": 624.588230708,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/run-103-jev.log"
+    },
+    {
+      "name": "run-107-jev",
+      "status": "success",
+      "seconds": 433.40466508400004,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/run-107-jev.log"
+    },
+    {
+      "name": "run-109-jev",
+      "status": "success",
+      "seconds": 523.4549437080001,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/run-109-jev.log"
+    },
+    {
+      "name": "run-113-jev",
+      "status": "success",
+      "seconds": 638.960979042,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/run-113-jev.log"
+    },
+    {
+      "name": "run-127-jev",
+      "status": "success",
+      "seconds": 627.904539875,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/run-127-jev.log"
+    },
+    {
+      "name": "run-131-jev",
+      "status": "success",
+      "seconds": 558.1510697499998,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/run-131-jev.log"
+    },
+    {
+      "name": "run-137-jev",
+      "status": "success",
+      "seconds": 552.8169953749998,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/run-137-jev.log"
+    },
+    {
+      "name": "run-139-jev",
+      "status": "success",
+      "seconds": 513.9396605829997,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/run-139-jev.log"
+    },
+    {
+      "name": "run-149-jev",
+      "status": "success",
+      "seconds": 364.79733458300007,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/run-149-jev.log"
+    },
+    {
+      "name": "report",
+      "status": "success",
+      "seconds": 5.268925625000065,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/report.log"
+    },
+    {
+      "name": "ten-run-summary",
+      "status": "success",
+      "seconds": 12.975266750000173,
+      "log": "/Users/yuanyaowu/Desktop/新实验/spring/logs/ten-run-summary.log"
+    }
+  ],
+  "runs": [
+    {
+      "seed": 101,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-101.json",
+      "hv": 0.2251924516741921,
+      "metrics": [
+        4.1071,
+        0.3795,
+        0.0251,
+        0.3981,
+        0.0781
+      ],
+      "evaluations": 120407,
+      "completedGenerations": 100
+    },
+    {
+      "seed": 103,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-103.json",
+      "hv": 0.24571381746411042,
+      "metrics": [
+        4.1379,
+        0.2997,
+        0.0443,
+        0.4236,
+        0.1116
+      ],
+      "evaluations": 120413,
+      "completedGenerations": 100
+    },
+    {
+      "seed": 107,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-107.json",
+      "hv": 0.23361987413702495,
+      "metrics": [
+        3.4167,
+        0.2743,
+        0.0603,
+        0.3888,
+        0.0794
+      ],
+      "evaluations": 120405,
+      "completedGenerations": 100
+    },
+    {
+      "seed": 109,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-109.json",
+      "hv": 0.252711579568547,
+      "metrics": [
+        3.6875,
+        0.3578,
+        0.0334,
+        0.4428,
+        0.092
+      ],
+      "evaluations": 120407,
+      "completedGenerations": 100
+    },
+    {
+      "seed": 113,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-113.json",
+      "hv": 0.2614847174200693,
+      "metrics": [
+        4.1333,
+        0.3141,
+        0.0939,
+        0.3492,
+        0.0993
+      ],
+      "evaluations": 120412,
+      "completedGenerations": 100
+    },
+    {
+      "seed": 127,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-127.json",
+      "hv": 0.23245455819885927,
+      "metrics": [
+        4.1724,
+        0.3547,
+        0.0339,
+        0.3622,
+        0.0822
+      ],
+      "evaluations": 120415,
+      "completedGenerations": 100
+    },
+    {
+      "seed": 131,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-131.json",
+      "hv": 0.23156442752291617,
+      "metrics": [
+        3.9032,
+        0.3368,
+        0.0199,
+        0.38,
+        0.1102
+      ],
+      "evaluations": 120409,
+      "completedGenerations": 100
+    },
+    {
+      "seed": 137,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-137.json",
+      "hv": 0.25238096045058545,
+      "metrics": [
+        4.0333,
+        0.3117,
+        0.0615,
+        0.431,
+        0.1023
+      ],
+      "evaluations": 120407,
+      "completedGenerations": 100
+    },
+    {
+      "seed": 139,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-139.json",
+      "hv": 0.22274667259306447,
+      "metrics": [
+        3.8125,
+        0.3772,
+        0.074,
+        0.3939,
+        0.0436
+      ],
+      "evaluations": 120411,
+      "completedGenerations": 100
+    },
+    {
+      "seed": 149,
+      "arm": "jev",
+      "result": "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-149.json",
+      "hv": 0.2421717562068712,
+      "metrics": [
+        3.5405,
+        0.3528,
+        0.0335,
+        0.39,
+        0.0881
+      ],
+      "evaluations": 120401,
+      "completedGenerations": 100
+    }
+  ],
+  "report": "/Users/yuanyaowu/Desktop/新实验/spring/report/analysis.md",
+  "finished": "2026-12-03T19:34:53.589353+08:00"
+}

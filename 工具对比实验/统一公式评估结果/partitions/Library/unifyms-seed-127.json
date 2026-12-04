@@ -1,0 +1,164 @@
+{
+  "method": "unifyms",
+  "run_id": "seed-127",
+  "seed": 127,
+  "service_count": 6,
+  "owners": {
+    "entities": {
+      "Book": [
+        0
+      ],
+      "RecommendBook": [
+        0
+      ],
+      "Reserve": [
+        1
+      ],
+      "BookCopy": [
+        2
+      ],
+      "Loan": [
+        2
+      ],
+      "User": [
+        3
+      ],
+      "Student": [
+        3
+      ],
+      "Faculty": [
+        3
+      ],
+      "Subject": [
+        4
+      ],
+      "Administrator": [
+        5
+      ],
+      "Librarian": [
+        5
+      ]
+    },
+    "use_cases": {
+      "searchBook": [
+        0
+      ],
+      "cancelReservation": [
+        0
+      ],
+      "listBookHistory": [
+        1
+      ],
+      "dueSoonNotification": [
+        1
+      ],
+      "makeReservation": [
+        2
+      ],
+      "borrowBook": [
+        2
+      ],
+      "renewBook": [
+        2
+      ],
+      "payOverDueFee": [
+        2
+      ],
+      "returnBook": [
+        2
+      ],
+      "checkOverDueandComputeOverDueFee": [
+        2
+      ],
+      "recommendBook": [
+        3
+      ],
+      "listRecommendBook": [
+        3
+      ],
+      "countDownSuspensionDay": [
+        4
+      ],
+      "sendNotificationEmail": [
+        5
+      ]
+    },
+    "operations": {
+      "SearchBook::searchBookByAuthor": [
+        0
+      ],
+      "SearchBook::searchBookByBarCode": [
+        0
+      ],
+      "SearchBook::searchBookByISBN": [
+        0
+      ],
+      "SearchBook::searchBookBySubject": [
+        0
+      ],
+      "SearchBook::searchBookByTitle": [
+        0
+      ],
+      "ListBookHistory::listBorrowHistory": [
+        1
+      ],
+      "ListBookHistory::listHodingBook": [
+        1
+      ],
+      "ListBookHistory::listOverDueBook": [
+        1
+      ],
+      "ListBookHistory::listRecommendBook": [
+        1,
+        3
+      ],
+      "ListBookHistory::listReservationBook": [
+        1
+      ],
+      "LibraryManagementSystem::makeReservation": [
+        2
+      ],
+      "LibraryManagementSystem::recommendBook": [
+        3
+      ],
+      "LibraryManagementSystem::borrowBook": [
+        2
+      ],
+      "LibraryManagementSystem::renewBook": [
+        2
+      ],
+      "LibraryManagementSystem::payOverDueFee": [
+        2
+      ],
+      "LibraryManagementSystem::returnBook": [
+        2
+      ],
+      "LibraryManagementSystem::checkOverDueandComputeOverDueFee": [
+        2
+      ],
+      "LibraryManagementSystem::dueSoonNotification": [
+        1
+      ],
+      "LibraryManagementSystem::countDownSuspensionDay": [
+        4
+      ],
+      "ThirdPartServices::sendNotificationEmail": [
+        5
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/Library/UnifyMS_LLM_JEV_loss05_isolated0_10seeds_20261110/experiment/Library/online-jev/guidance-jev/run-jev-127.json",
+    "sha256": "febff216898f7c92b716bd5bfc5eba7801a1d441053c3e0d94064ced34c19363",
+    "input_sha256": "2f46f25515e81daff152fa32ce0f572c6f27f726243e970040236e3d20034b79",
+    "saved_partition_retained": true,
+    "saved_native_metrics_reference_only": [
+      4.5,
+      0.3014,
+      0.014,
+      0.475,
+      0.1931
+    ],
+    "operation_ownership": "unanimous saved native UC ownership for observed UC-operation links; uncovered or split ownership remains unresolved"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "verified",
+  "freshRuns": 30,
+  "freshCases": [
+    "loan",
+    "library",
+    "java-online-taxi"
+  ],
+  "reportedMetrics": [
+    "IFN",
+    "CHD",
+    "Instability",
+    "UCM",
+    "CMQ"
+  ],
+  "newEDCalculated": false,
+  "meanAndSampleSDVerified": true,
+  "currentCaseCounts": {
+    "cocome": 10,
+    "trainticket": 10,
+    "piggy": 10,
+    "spring": 10,
+    "light-reading": 10,
+    "loan": 10,
+    "library": 10,
+    "java-online-taxi": 10
+  },
+  "other50RawHashesUnchanged": true,
+  "otherFiveSummarySectionsByteIdentical": true,
+  "visualizations": 30,
+  "batchId": "three-case-rerun-20261203-213012"
+}

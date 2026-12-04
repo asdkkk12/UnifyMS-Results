@@ -1,0 +1,2011 @@
+{
+  "application": "trainticket",
+  "source": "/tmp/trainticket_20261202_01/input/trainticket.remodel",
+  "services": [
+    {
+      "name": "TrainticketSystem",
+      "operations": [
+        {
+          "name": "queryForTravel",
+          "args": [
+            "info"
+          ]
+        },
+        {
+          "name": "cancelTicket",
+          "args": [
+            "orderId",
+            "loginId"
+          ]
+        },
+        {
+          "name": "drawBack",
+          "args": []
+        }
+      ]
+    },
+    {
+      "name": "ThirdPartyServices",
+      "operations": []
+    },
+    {
+      "name": "QueryForTravelService",
+      "operations": [
+        {
+          "name": "queryStation",
+          "args": [
+            "stationId"
+          ]
+        },
+        {
+          "name": "queryTrain",
+          "args": [
+            "trainId"
+          ]
+        },
+        {
+          "name": "queryRoute",
+          "args": [
+            "routeId"
+          ]
+        },
+        {
+          "name": "showPrice",
+          "args": [
+            "tripId"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CancelTicketService",
+      "operations": [
+        {
+          "name": "queryOrder",
+          "args": [
+            "orderId"
+          ]
+        },
+        {
+          "name": "modifyOrder",
+          "args": []
+        },
+        {
+          "name": "caculate",
+          "args": []
+        },
+        {
+          "name": "drawback",
+          "args": [
+            "accountId",
+            "price"
+          ]
+        },
+        {
+          "name": "queryUser",
+          "args": [
+            "userId"
+          ]
+        },
+        {
+          "name": "sendNotification",
+          "args": [
+            "message"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PayService",
+      "operations": [
+        {
+          "name": "queryOder",
+          "args": [
+            "orderId"
+          ]
+        },
+        {
+          "name": "queryAccout",
+          "args": [
+            "accoutId"
+          ]
+        },
+        {
+          "name": "sendEmial",
+          "args": [
+            "message"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PreserveService",
+      "operations": [
+        {
+          "name": "checkSecurity",
+          "args": []
+        },
+        {
+          "name": "queryContacts",
+          "args": []
+        },
+        {
+          "name": "queryTravels",
+          "args": []
+        },
+        {
+          "name": "queryTravelInfo",
+          "args": []
+        },
+        {
+          "name": "createNewOrder",
+          "args": []
+        },
+        {
+          "name": "buyAssurance",
+          "args": []
+        },
+        {
+          "name": "addFoodOrder",
+          "args": []
+        },
+        {
+          "name": "addConsign",
+          "args": []
+        }
+      ]
+    },
+    {
+      "name": "RebookService",
+      "operations": [
+        {
+          "name": "getOrder",
+          "args": [
+            "orderId"
+          ]
+        },
+        {
+          "name": "getTrip",
+          "args": [
+            "tripId"
+          ]
+        },
+        {
+          "name": "modifyNewOder",
+          "args": [
+            "orderId"
+          ]
+        },
+        {
+          "name": "setNewRoute",
+          "args": [
+            "routeId"
+          ]
+        },
+        {
+          "name": "setNewTrain",
+          "args": [
+            "trainId"
+          ]
+        },
+        {
+          "name": "setNewSeat",
+          "args": [
+            "seatId"
+          ]
+        }
+      ]
+    }
+  ],
+  "entities": [
+    {
+      "name": "Price",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "TrainType",
+          "String"
+        ],
+        [
+          "RouteId",
+          "String"
+        ],
+        [
+          "BasicPriceRate",
+          "Real"
+        ],
+        [
+          "FirstClassPriceRate",
+          "Real"
+        ],
+        [
+          "Train",
+          "Train"
+        ],
+        [
+          "Route",
+          "Route"
+        ],
+        [
+          "Info",
+          "PriceInfo"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "PriceInfo",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "TrainType",
+          "String"
+        ],
+        [
+          "RouteId",
+          "String"
+        ],
+        [
+          "BasicPriceRate",
+          "Real"
+        ],
+        [
+          "FirstClassPriceRate",
+          "Real"
+        ],
+        [
+          "Train",
+          "Train"
+        ],
+        [
+          "Route",
+          "Route"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Assurance",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "Type",
+          "AssuranceType"
+        ],
+        [
+          "AssurancetoAssuranceTypeBean",
+          "AssuranceTypeBean"
+        ],
+        [
+          "AssurancetoPlainAssurance",
+          "PlainAssurance"
+        ],
+        [
+          "BelongedToUser",
+          "User"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "AssuranceTypeBean",
+      "fields": [
+        [
+          "Index",
+          "Integer"
+        ],
+        [
+          "Name",
+          "String"
+        ],
+        [
+          "Price",
+          "Real"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "PlainAssurance",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "TypeIndex",
+          "Integer"
+        ],
+        [
+          "TypeName",
+          "String"
+        ],
+        [
+          "TypePrice",
+          "Real"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "User",
+      "fields": [
+        [
+          "UserId",
+          "String"
+        ],
+        [
+          "UserName",
+          "String"
+        ],
+        [
+          "Password",
+          "String"
+        ],
+        [
+          "Roles",
+          "Set"
+        ],
+        [
+          "Gender",
+          "Integer"
+        ],
+        [
+          "DocumentType",
+          "Integer"
+        ],
+        [
+          "DocumentNum",
+          "String"
+        ],
+        [
+          "Email",
+          "String"
+        ],
+        [
+          "Own",
+          "Assurance"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "AuthDto",
+      "fields": [
+        [
+          "UserId",
+          "String"
+        ],
+        [
+          "Username",
+          "String"
+        ],
+        [
+          "Password",
+          "String"
+        ],
+        [
+          "BelongedUser",
+          "User"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "BasicAuthDto",
+      "fields": [
+        [
+          "Username",
+          "String"
+        ],
+        [
+          "Password",
+          "String"
+        ],
+        [
+          "VerficationCode",
+          "String"
+        ],
+        [
+          "BelongedUser",
+          "User"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "TokenDto",
+      "fields": [
+        [
+          "UserId",
+          "String"
+        ],
+        [
+          "Username",
+          "String"
+        ],
+        [
+          "Token",
+          "String"
+        ],
+        [
+          "BelongedUser",
+          "User"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "GetAccountByIdInfo",
+      "fields": [
+        [
+          "AccoutId",
+          "String"
+        ],
+        [
+          "Accout",
+          "Accout"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "GetAccountByIdResult",
+      "fields": [
+        [
+          "Status",
+          "Boolean"
+        ],
+        [
+          "Message",
+          "String"
+        ],
+        [
+          "Accout",
+          "Accout"
+        ],
+        [
+          "Accout",
+          "Accout"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "GetOrderByIdInfo",
+      "fields": [
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "Order",
+          "Order"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Order",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "BoughtData",
+          "String"
+        ],
+        [
+          "TravelDate",
+          "String"
+        ],
+        [
+          "TravelTime",
+          "String"
+        ],
+        [
+          "AccoutId",
+          "String"
+        ],
+        [
+          "ContactsName",
+          "String"
+        ],
+        [
+          "DocumentType",
+          "Integer"
+        ],
+        [
+          "ContactsDocumentNumber",
+          "String"
+        ],
+        [
+          "TrainNumber",
+          "String"
+        ],
+        [
+          "CoachNumber",
+          "Integer"
+        ],
+        [
+          "SeatClass",
+          "Integer"
+        ],
+        [
+          "SeatNumber",
+          "String"
+        ],
+        [
+          "From",
+          "String"
+        ],
+        [
+          "To",
+          "String"
+        ],
+        [
+          "Status",
+          "Integer"
+        ],
+        [
+          "Price",
+          "String"
+        ],
+        [
+          "AlterInfo",
+          "OrderAlterInfo"
+        ],
+        [
+          "OrderInfo",
+          "OrderInfo"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "OrderAlterInfo",
+      "fields": [
+        [
+          "AccoutId",
+          "String"
+        ],
+        [
+          "PreviousOrderId",
+          "String"
+        ],
+        [
+          "LoginToken",
+          "String"
+        ],
+        [
+          "NewOrderInfo",
+          "Order"
+        ],
+        [
+          "NewOrderInfo",
+          "Order"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "OrderInfo",
+      "fields": [
+        [
+          "LoginId",
+          "String"
+        ],
+        [
+          "TravelDateStart",
+          "String"
+        ],
+        [
+          "TravelDateEnd",
+          "String"
+        ],
+        [
+          "BoughtDateStart",
+          "String"
+        ],
+        [
+          "BoughtDateEnd",
+          "String"
+        ],
+        [
+          "State",
+          "Integer"
+        ],
+        [
+          "EnableTravelDateQuery",
+          "Boolean"
+        ],
+        [
+          "EnableBoughtDateQuery",
+          "Boolean"
+        ],
+        [
+          "EnableStateQuery",
+          "Boolean"
+        ],
+        [
+          "Order",
+          "Order"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Accout",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "AccoutId",
+          "String"
+        ],
+        [
+          "LoginId",
+          "String"
+        ],
+        [
+          "Password",
+          "String"
+        ],
+        [
+          "Gender",
+          "String"
+        ],
+        [
+          "Name",
+          "String"
+        ],
+        [
+          "Money",
+          "String"
+        ],
+        [
+          "DocumentType",
+          "Integer"
+        ],
+        [
+          "DocumentNum",
+          "String"
+        ],
+        [
+          "Email",
+          "String"
+        ],
+        [
+          "Balances",
+          "Balance"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Config",
+      "fields": [
+        [
+          "Name",
+          "String"
+        ],
+        [
+          "Value",
+          "String"
+        ],
+        [
+          "Description",
+          "String"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "ConsignPrice",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "Index",
+          "Integer"
+        ],
+        [
+          "InitialWeight",
+          "Real"
+        ],
+        [
+          "InitialPrice",
+          "Real"
+        ],
+        [
+          "WithinPrice",
+          "Real"
+        ],
+        [
+          "BeyondPrice",
+          "Real"
+        ],
+        [
+          "Consigns",
+          "Consign"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Consign",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "AccoutId",
+          "String"
+        ],
+        [
+          "HandleDate",
+          "String"
+        ],
+        [
+          "TargetDate",
+          "String"
+        ],
+        [
+          "From",
+          "String"
+        ],
+        [
+          "To",
+          "String"
+        ],
+        [
+          "Consignee",
+          "String"
+        ],
+        [
+          "Phone",
+          "String"
+        ],
+        [
+          "Weight",
+          "Real"
+        ],
+        [
+          "IsWithin",
+          "Boolean"
+        ],
+        [
+          "Price",
+          "ConsignPrice"
+        ],
+        [
+          "Record",
+          "ConsignRecord"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "ConsignRecord",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "HandleDate",
+          "String"
+        ],
+        [
+          "TargetDate",
+          "String"
+        ],
+        [
+          "From",
+          "String"
+        ],
+        [
+          "To",
+          "String"
+        ],
+        [
+          "Consignee",
+          "String"
+        ],
+        [
+          "Phone",
+          "String"
+        ],
+        [
+          "Weight",
+          "Real"
+        ],
+        [
+          "IsWithin",
+          "Boolean"
+        ],
+        [
+          "Consign",
+          "Consign"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "GetPriceDomain",
+      "fields": [
+        [
+          "Weight",
+          "Real"
+        ],
+        [
+          "IsWithinRegion",
+          "Boolean"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "InsertConsignRecordResult",
+      "fields": [
+        [
+          "Status",
+          "Boolean"
+        ],
+        [
+          "Message",
+          "String"
+        ],
+        [
+          "ConsignRecord",
+          "ConsignRecord"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Contacts",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "AccountId",
+          "String"
+        ],
+        [
+          "Name",
+          "String"
+        ],
+        [
+          "DocumentNumber",
+          "String"
+        ],
+        [
+          "PhoneNumber",
+          "String"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Delivery",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "FoodName",
+          "String"
+        ],
+        [
+          "StoreName",
+          "String"
+        ],
+        [
+          "StationName",
+          "String"
+        ],
+        [
+          "Info",
+          "DeliveryInfo"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "DeliveryInfo",
+      "fields": [
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "DeliveryTime",
+          "String"
+        ],
+        [
+          "Delivery",
+          "Delivery"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "FoodDeliveryOrder",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "StationFoodStoreId",
+          "String"
+        ],
+        [
+          "FoodList",
+          "Set"
+        ],
+        [
+          "TripId",
+          "String"
+        ],
+        [
+          "SeatNo",
+          "Integer"
+        ],
+        [
+          "CreatedTime",
+          "String"
+        ],
+        [
+          "DeliveryTime",
+          "String"
+        ],
+        [
+          "DeliveryFee",
+          "String"
+        ],
+        [
+          "Food",
+          "Food"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "SeatInfo",
+      "fields": [
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "SeatNo",
+          "Integer"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "StationFoodStore",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "StationId",
+          "String"
+        ],
+        [
+          "StoreName",
+          "String"
+        ],
+        [
+          "Telephone",
+          "String"
+        ],
+        [
+          "BusinessTime",
+          "String"
+        ],
+        [
+          "DeliveryFee",
+          "Real"
+        ],
+        [
+          "FoodList",
+          "Set"
+        ],
+        [
+          "Food",
+          "Food"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "TripOrderInfo",
+      "fields": [
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "TripId",
+          "String"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "AllTripFood",
+      "fields": [
+        [
+          "TrainFoodList",
+          "Set"
+        ],
+        [
+          "FoodStoreList",
+          "Set"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Food",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "FoodType",
+          "Integer"
+        ],
+        [
+          "StationName",
+          "String"
+        ],
+        [
+          "StoreName",
+          "String"
+        ],
+        [
+          "FoodName",
+          "String"
+        ],
+        [
+          "Price",
+          "Real"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Balance",
+      "fields": [
+        [
+          "UserId",
+          "String"
+        ],
+        [
+          "Balance",
+          "String"
+        ],
+        [
+          "Accout",
+          "Accout"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Money",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "UserId",
+          "String"
+        ],
+        [
+          "Name",
+          "String"
+        ],
+        [
+          "Type",
+          "MoneyType"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Payment",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "UserId",
+          "String"
+        ],
+        [
+          "Price",
+          "String"
+        ],
+        [
+          "Type",
+          "PaymentType"
+        ],
+        [
+          "PaymentInfo",
+          "OutsidePaymentInfo"
+        ],
+        [
+          "Info",
+          "PaymentInfo"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "OutsidePaymentInfo",
+      "fields": [
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "Price",
+          "String"
+        ],
+        [
+          "UserId",
+          "String"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "PaymentInfo",
+      "fields": [
+        [
+          "UserId",
+          "String"
+        ],
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "TripId",
+          "String"
+        ],
+        [
+          "Price",
+          "String"
+        ],
+        [
+          "Payment",
+          "Payment"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Mail",
+      "fields": [
+        [
+          "MailFrom",
+          "String"
+        ],
+        [
+          "MailTo",
+          "String"
+        ],
+        [
+          "MailCc",
+          "String"
+        ],
+        [
+          "MailBcc",
+          "String"
+        ],
+        [
+          "MailSubject",
+          "String"
+        ],
+        [
+          "MailContent",
+          "String"
+        ],
+        [
+          "ContentType",
+          "String"
+        ],
+        [
+          "Attachment",
+          "Set"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "NotifyInfo",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "SendStatus",
+          "Boolean"
+        ],
+        [
+          "Email",
+          "String"
+        ],
+        [
+          "OrderNumber",
+          "String"
+        ],
+        [
+          "UserName",
+          "String"
+        ],
+        [
+          "StartPlace",
+          "String"
+        ],
+        [
+          "EndPlace",
+          "String"
+        ],
+        [
+          "StartTime",
+          "String"
+        ],
+        [
+          "Time",
+          "String"
+        ],
+        [
+          "SeatClass",
+          "String"
+        ],
+        [
+          "SeatNumber",
+          "String"
+        ],
+        [
+          "Price",
+          "String"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "PriceConfig",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "TrainType",
+          "String"
+        ],
+        [
+          "RouteId",
+          "String"
+        ],
+        [
+          "BasicPriceRate",
+          "Real"
+        ],
+        [
+          "FirstClassPriceRate",
+          "Real"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "RebookInfo",
+      "fields": [
+        [
+          "LoginId",
+          "String"
+        ],
+        [
+          "OrderId",
+          "String"
+        ],
+        [
+          "OldTripId",
+          "String"
+        ],
+        [
+          "TripId",
+          "String"
+        ],
+        [
+          "SeatType",
+          "Integer"
+        ],
+        [
+          "Time",
+          "String"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Route",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "Stations",
+          "Set"
+        ],
+        [
+          "Distances",
+          "Set"
+        ],
+        [
+          "StartStation",
+          "String"
+        ],
+        [
+          "EndStation",
+          "String"
+        ],
+        [
+          "Info",
+          "RouteInfo"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "RouteInfo",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "StationList",
+          "String"
+        ],
+        [
+          "DistanceList",
+          "Integer"
+        ],
+        [
+          "StartStation",
+          "String"
+        ],
+        [
+          "EndStation",
+          "String"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "SecurityConfig",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "Name",
+          "String"
+        ],
+        [
+          "Value",
+          "String"
+        ],
+        [
+          "Description",
+          "String"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Station",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "Name",
+          "String"
+        ],
+        [
+          "StayTime",
+          "Integer"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "TrainFood",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "TripId",
+          "String"
+        ],
+        [
+          "FoodList",
+          "Set"
+        ],
+        [
+          "Food",
+          "Food"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Train",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "Name",
+          "String"
+        ],
+        [
+          "EconomyClass",
+          "Integer"
+        ],
+        [
+          "ConfortClass",
+          "Integer"
+        ],
+        [
+          "AverageSpeed",
+          "Integer"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Seat",
+      "fields": [
+        [
+          "TravelDate",
+          "String"
+        ],
+        [
+          "TrainNumber",
+          "String"
+        ],
+        [
+          "StartStation",
+          "String"
+        ],
+        [
+          "DestStation",
+          "String"
+        ],
+        [
+          "SeatType",
+          "Integer"
+        ],
+        [
+          "Stations",
+          "Set"
+        ],
+        [
+          "Stations",
+          "Station"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Travel",
+      "fields": [
+        [
+          "Trip",
+          "Trip"
+        ],
+        [
+          "StartPlace",
+          "String"
+        ],
+        [
+          "EndPlace",
+          "String"
+        ],
+        [
+          "DepartureTime",
+          "String"
+        ],
+        [
+          "Trip",
+          "Trip"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "Trip",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "TripId",
+          "TripId"
+        ],
+        [
+          "TrainName",
+          "String"
+        ],
+        [
+          "RouteId",
+          "String"
+        ],
+        [
+          "StartStationName",
+          "String"
+        ],
+        [
+          "StationsName",
+          "String"
+        ],
+        [
+          "TerminalStationName",
+          "String"
+        ],
+        [
+          "StartTime",
+          "String"
+        ],
+        [
+          "EndTime",
+          "String"
+        ],
+        [
+          "TripId",
+          "TripId"
+        ],
+        [
+          "Train",
+          "Train"
+        ],
+        [
+          "Route",
+          "Route"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "TripId",
+      "fields": [
+        [
+          "Type",
+          "Type"
+        ],
+        [
+          "Number",
+          "String"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "AdminTrip",
+      "fields": [
+        [
+          "Trip",
+          "Trip"
+        ],
+        [
+          "Train",
+          "Train"
+        ],
+        [
+          "Route",
+          "Route"
+        ],
+        [
+          "Trip",
+          "Trip"
+        ],
+        [
+          "Train",
+          "Train"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "TripAllDetail",
+      "fields": [
+        [
+          "Status",
+          "Boolean"
+        ],
+        [
+          "Message",
+          "String"
+        ],
+        [
+          "TripResponse",
+          "TripResponse"
+        ],
+        [
+          "Trip",
+          "Trip"
+        ],
+        [
+          "TripResponse",
+          "TripResponse"
+        ],
+        [
+          "Trip",
+          "Trip"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "TripResponse",
+      "fields": [
+        [
+          "TripId",
+          "TripId"
+        ],
+        [
+          "TrainName",
+          "String"
+        ],
+        [
+          "RouteId",
+          "String"
+        ],
+        [
+          "StartStationName",
+          "String"
+        ],
+        [
+          "StationsName",
+          "String"
+        ],
+        [
+          "TerminalStationName",
+          "String"
+        ],
+        [
+          "StartTime",
+          "String"
+        ],
+        [
+          "EndTime",
+          "String"
+        ],
+        [
+          "EconomyClass",
+          "Integer"
+        ],
+        [
+          "ConfortClass",
+          "Integer"
+        ],
+        [
+          "PriceForEconomyClass",
+          "String"
+        ],
+        [
+          "PriceForConfortClass",
+          "String"
+        ],
+        [
+          "TripId",
+          "TripId"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "TravelAdvanceResultInfo",
+      "fields": [
+        [
+          "TripId",
+          "String"
+        ],
+        [
+          "TrainTypeId",
+          "String"
+        ],
+        [
+          "StartStation",
+          "String"
+        ],
+        [
+          "EndStation",
+          "String"
+        ],
+        [
+          "StopStations",
+          "Set"
+        ],
+        [
+          "PriceForSecondClassSeat",
+          "String"
+        ],
+        [
+          "NumberOfRestTicketSecondClass",
+          "Integer"
+        ],
+        [
+          "PriceForFirstClassSeat",
+          "String"
+        ],
+        [
+          "NumberOfRestTicketFirstClass",
+          "Integer"
+        ],
+        [
+          "StartTime",
+          "String"
+        ],
+        [
+          "EndTime",
+          "String"
+        ],
+        [
+          "Trip",
+          "Trip"
+        ],
+        [
+          "Train",
+          "Train"
+        ],
+        [
+          "Station",
+          "Station"
+        ],
+        [
+          "Seat",
+          "Seat"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "TransferTravelResult",
+      "fields": [
+        [
+          "FirstSectionResult",
+          "Set"
+        ],
+        [
+          "SecondSectionResult",
+          "Set"
+        ],
+        [
+          "TripResponse",
+          "TripResponse"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "TravelAdvanceResultUnit",
+      "fields": [
+        [
+          "TripId",
+          "String"
+        ],
+        [
+          "TrainType",
+          "String"
+        ],
+        [
+          "StartStation",
+          "String"
+        ],
+        [
+          "EndStation",
+          "String"
+        ],
+        [
+          "StopStations",
+          "Set"
+        ],
+        [
+          "PriceForSecondClassSet",
+          "String"
+        ],
+        [
+          "NumberOfRestTicketSecondSeat",
+          "Integer"
+        ],
+        [
+          "StartTime",
+          "String"
+        ],
+        [
+          "EndTime",
+          "String"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "WaitListOrder",
+      "fields": [
+        [
+          "Id",
+          "String"
+        ],
+        [
+          "TravelTime",
+          "String"
+        ],
+        [
+          "AccountId",
+          "String"
+        ],
+        [
+          "ContactsId",
+          "String"
+        ],
+        [
+          "ContactsName",
+          "String"
+        ],
+        [
+          "ContactsDocumentType",
+          "Integer"
+        ],
+        [
+          "ContactsDocumentNumber",
+          "String"
+        ],
+        [
+          "TrainNumber",
+          "String"
+        ],
+        [
+          "SeatType",
+          "Integer"
+        ],
+        [
+          "Accout",
+          "Accout"
+        ],
+        [
+          "Train",
+          "Train"
+        ],
+        [
+          "Seat",
+          "Seat"
+        ]
+      ],
+      "parent": null
+    },
+    {
+      "name": "WaitListOrderVO",
+      "fields": [
+        [
+          "AccoutId",
+          "String"
+        ],
+        [
+          "ContactsId",
+          "String"
+        ],
+        [
+          "TripId",
+          "String"
+        ],
+        [
+          "SeatType",
+          "Integer"
+        ],
+        [
+          "Time",
+          "String"
+        ],
+        [
+          "From",
+          "String"
+        ],
+        [
+          "To",
+          "String"
+        ],
+        [
+          "Price",
+          "String"
+        ],
+        [
+          "Trip",
+          "Trip"
+        ],
+        [
+          "Accout",
+          "Accout"
+        ],
+        [
+          "Seat",
+          "Seat"
+        ]
+      ],
+      "parent": null
+    }
+  ],
+  "note": "Synthetic source-like content derived from .remodel; not recovered implementation code."
+}

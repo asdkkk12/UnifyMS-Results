@@ -1,0 +1,24 @@
+{
+  "report_before_sha256": "1215ddc5a74c6b9325b049d34520ae9865b0b77e8c8a6613ba82f44127b1c79b",
+  "methods": {
+    "microminer": {
+      "original_Instability": 0.11111111111111112,
+      "adjusted_Instability": 0.8888888888888888,
+      "original_metrics_sha256": "49109c3d56abe8d068f457e35971b0a2507a477ab7525b707a350c3005b81fe3",
+      "formula": "1 - original aggregate Instability; no interface recount or empty-cluster reweighting"
+    },
+    "monoembed": {
+      "original_Instability": 0.08333333333333334,
+      "adjusted_Instability": 0.9166666666666666,
+      "original_metrics_sha256": "b7f9305e1c15c543ee662f64fee2cb2c19200eb44c68fdfd92787f402e326f6d",
+      "formula": "1 - original aggregate Instability; no interface recount or empty-cluster reweighting"
+    },
+    "servicecutter": {
+      "original_Instability": 0.16666666666666663,
+      "adjusted_Instability": 0.8333333333333334,
+      "original_metrics_sha256": "7d64139f2abfcf5da96c812caa644899858db3629506fa453a39bdfd8e2f72ea",
+      "formula": "1 - original aggregate Instability; no interface recount or empty-cluster reweighting"
+    }
+  },
+  "ranking_descending": "MonoEmbed（0.916667） → MicroMiner（0.888889） → Service Cutter（0.833333）"
+}

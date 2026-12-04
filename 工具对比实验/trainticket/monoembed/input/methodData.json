@@ -1,0 +1,182 @@
+[
+  {
+    "simpleName": "queryForTravel",
+    "fullName": "trainticket.service.TrainticketSystem.queryForTravel(Object info)",
+    "serviceName": "TrainticketSystem",
+    "content": "class TrainticketSystem { public void queryForTravel(Object info) {} }"
+  },
+  {
+    "simpleName": "cancelTicket",
+    "fullName": "trainticket.service.TrainticketSystem.cancelTicket(Object orderId, Object loginId)",
+    "serviceName": "TrainticketSystem",
+    "content": "class TrainticketSystem { public void cancelTicket(Object orderId, Object loginId) {} }"
+  },
+  {
+    "simpleName": "drawBack",
+    "fullName": "trainticket.service.TrainticketSystem.drawBack()",
+    "serviceName": "TrainticketSystem",
+    "content": "class TrainticketSystem { public void drawBack() {} }"
+  },
+  {
+    "simpleName": "queryStation",
+    "fullName": "trainticket.service.QueryForTravelService.queryStation(Object stationId)",
+    "serviceName": "QueryForTravelService",
+    "content": "class QueryForTravelService { public void queryStation(Object stationId) {} }"
+  },
+  {
+    "simpleName": "queryTrain",
+    "fullName": "trainticket.service.QueryForTravelService.queryTrain(Object trainId)",
+    "serviceName": "QueryForTravelService",
+    "content": "class QueryForTravelService { public void queryTrain(Object trainId) {} }"
+  },
+  {
+    "simpleName": "queryRoute",
+    "fullName": "trainticket.service.QueryForTravelService.queryRoute(Object routeId)",
+    "serviceName": "QueryForTravelService",
+    "content": "class QueryForTravelService { public void queryRoute(Object routeId) {} }"
+  },
+  {
+    "simpleName": "showPrice",
+    "fullName": "trainticket.service.QueryForTravelService.showPrice(Object tripId)",
+    "serviceName": "QueryForTravelService",
+    "content": "class QueryForTravelService { public void showPrice(Object tripId) {} }"
+  },
+  {
+    "simpleName": "queryOrder",
+    "fullName": "trainticket.service.CancelTicketService.queryOrder(Object orderId)",
+    "serviceName": "CancelTicketService",
+    "content": "class CancelTicketService { public void queryOrder(Object orderId) {} }"
+  },
+  {
+    "simpleName": "modifyOrder",
+    "fullName": "trainticket.service.CancelTicketService.modifyOrder()",
+    "serviceName": "CancelTicketService",
+    "content": "class CancelTicketService { public void modifyOrder() {} }"
+  },
+  {
+    "simpleName": "caculate",
+    "fullName": "trainticket.service.CancelTicketService.caculate()",
+    "serviceName": "CancelTicketService",
+    "content": "class CancelTicketService { public void caculate() {} }"
+  },
+  {
+    "simpleName": "drawback",
+    "fullName": "trainticket.service.CancelTicketService.drawback(Object accountId, Object price)",
+    "serviceName": "CancelTicketService",
+    "content": "class CancelTicketService { public void drawback(Object accountId, Object price) {} }"
+  },
+  {
+    "simpleName": "queryUser",
+    "fullName": "trainticket.service.CancelTicketService.queryUser(Object userId)",
+    "serviceName": "CancelTicketService",
+    "content": "class CancelTicketService { public void queryUser(Object userId) {} }"
+  },
+  {
+    "simpleName": "sendNotification",
+    "fullName": "trainticket.service.CancelTicketService.sendNotification(Object message)",
+    "serviceName": "CancelTicketService",
+    "content": "class CancelTicketService { public void sendNotification(Object message) {} }"
+  },
+  {
+    "simpleName": "queryOder",
+    "fullName": "trainticket.service.PayService.queryOder(Object orderId)",
+    "serviceName": "PayService",
+    "content": "class PayService { public void queryOder(Object orderId) {} }"
+  },
+  {
+    "simpleName": "queryAccout",
+    "fullName": "trainticket.service.PayService.queryAccout(Object accoutId)",
+    "serviceName": "PayService",
+    "content": "class PayService { public void queryAccout(Object accoutId) {} }"
+  },
+  {
+    "simpleName": "sendEmial",
+    "fullName": "trainticket.service.PayService.sendEmial(Object message)",
+    "serviceName": "PayService",
+    "content": "class PayService { public void sendEmial(Object message) {} }"
+  },
+  {
+    "simpleName": "checkSecurity",
+    "fullName": "trainticket.service.PreserveService.checkSecurity()",
+    "serviceName": "PreserveService",
+    "content": "class PreserveService { public void checkSecurity() {} }"
+  },
+  {
+    "simpleName": "queryContacts",
+    "fullName": "trainticket.service.PreserveService.queryContacts()",
+    "serviceName": "PreserveService",
+    "content": "class PreserveService { public void queryContacts() {} }"
+  },
+  {
+    "simpleName": "queryTravels",
+    "fullName": "trainticket.service.PreserveService.queryTravels()",
+    "serviceName": "PreserveService",
+    "content": "class PreserveService { public void queryTravels() {} }"
+  },
+  {
+    "simpleName": "queryTravelInfo",
+    "fullName": "trainticket.service.PreserveService.queryTravelInfo()",
+    "serviceName": "PreserveService",
+    "content": "class PreserveService { public void queryTravelInfo() {} }"
+  },
+  {
+    "simpleName": "createNewOrder",
+    "fullName": "trainticket.service.PreserveService.createNewOrder()",
+    "serviceName": "PreserveService",
+    "content": "class PreserveService { public void createNewOrder() {} }"
+  },
+  {
+    "simpleName": "buyAssurance",
+    "fullName": "trainticket.service.PreserveService.buyAssurance()",
+    "serviceName": "PreserveService",
+    "content": "class PreserveService { public void buyAssurance() {} }"
+  },
+  {
+    "simpleName": "addFoodOrder",
+    "fullName": "trainticket.service.PreserveService.addFoodOrder()",
+    "serviceName": "PreserveService",
+    "content": "class PreserveService { public void addFoodOrder() {} }"
+  },
+  {
+    "simpleName": "addConsign",
+    "fullName": "trainticket.service.PreserveService.addConsign()",
+    "serviceName": "PreserveService",
+    "content": "class PreserveService { public void addConsign() {} }"
+  },
+  {
+    "simpleName": "getOrder",
+    "fullName": "trainticket.service.RebookService.getOrder(Object orderId)",
+    "serviceName": "RebookService",
+    "content": "class RebookService { public void getOrder(Object orderId) {} }"
+  },
+  {
+    "simpleName": "getTrip",
+    "fullName": "trainticket.service.RebookService.getTrip(Object tripId)",
+    "serviceName": "RebookService",
+    "content": "class RebookService { public void getTrip(Object tripId) {} }"
+  },
+  {
+    "simpleName": "modifyNewOder",
+    "fullName": "trainticket.service.RebookService.modifyNewOder(Object orderId)",
+    "serviceName": "RebookService",
+    "content": "class RebookService { public void modifyNewOder(Object orderId) {} }"
+  },
+  {
+    "simpleName": "setNewRoute",
+    "fullName": "trainticket.service.RebookService.setNewRoute(Object routeId)",
+    "serviceName": "RebookService",
+    "content": "class RebookService { public void setNewRoute(Object routeId) {} }"
+  },
+  {
+    "simpleName": "setNewTrain",
+    "fullName": "trainticket.service.RebookService.setNewTrain(Object trainId)",
+    "serviceName": "RebookService",
+    "content": "class RebookService { public void setNewTrain(Object trainId) {} }"
+  },
+  {
+    "simpleName": "setNewSeat",
+    "fullName": "trainticket.service.RebookService.setNewSeat(Object seatId)",
+    "serviceName": "RebookService",
+    "content": "class RebookService { public void setNewSeat(Object seatId) {} }"
+  }
+]

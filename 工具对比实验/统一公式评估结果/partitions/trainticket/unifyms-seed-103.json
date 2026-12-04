@@ -1,0 +1,412 @@
+{
+  "method": "unifyms",
+  "run_id": "seed-103",
+  "seed": 103,
+  "service_count": 9,
+  "owners": {
+    "entities": {
+      "GetAccountByIdResult": [
+        0
+      ],
+      "GetOrderByIdInfo": [
+        0
+      ],
+      "InsertConsignRecordResult": [
+        0
+      ],
+      "SeatInfo": [
+        0
+      ],
+      "AllTripFood": [
+        0
+      ],
+      "Station": [
+        0
+      ],
+      "Train": [
+        0
+      ],
+      "WaitListOrderVO": [
+        0
+      ],
+      "PriceInfo": [
+        1
+      ],
+      "PlainAssurance": [
+        1
+      ],
+      "Order": [
+        1
+      ],
+      "Config": [
+        1
+      ],
+      "ConsignPrice": [
+        1
+      ],
+      "Consign": [
+        1
+      ],
+      "DeliveryInfo": [
+        1
+      ],
+      "FoodDeliveryOrder": [
+        1
+      ],
+      "StationFoodStore": [
+        1
+      ],
+      "Food": [
+        1
+      ],
+      "Balance": [
+        1
+      ],
+      "Money": [
+        1
+      ],
+      "Payment": [
+        1
+      ],
+      "OutsidePaymentInfo": [
+        1
+      ],
+      "PaymentInfo": [
+        1
+      ],
+      "RebookInfo": [
+        1
+      ],
+      "RouteInfo": [
+        1
+      ],
+      "Travel": [
+        1
+      ],
+      "Trip": [
+        1
+      ],
+      "TripAllDetail": [
+        1
+      ],
+      "TransferTravelResult": [
+        1
+      ],
+      "WaitListOrder": [
+        1
+      ],
+      "User": [
+        2
+      ],
+      "BasicAuthDto": [
+        2
+      ],
+      "GetAccountByIdInfo": [
+        2
+      ],
+      "OrderInfo": [
+        2
+      ],
+      "Delivery": [
+        2
+      ],
+      "SecurityConfig": [
+        2
+      ],
+      "TripId": [
+        2
+      ],
+      "AdminTrip": [
+        2
+      ],
+      "TokenDto": [
+        3
+      ],
+      "Contacts": [
+        3
+      ],
+      "TrainFood": [
+        3
+      ],
+      "Price": [
+        4
+      ],
+      "Assurance": [
+        4
+      ],
+      "AssuranceTypeBean": [
+        4
+      ],
+      "Mail": [
+        4
+      ],
+      "TravelAdvanceResultInfo": [
+        4
+      ],
+      "OrderAlterInfo": [
+        5
+      ],
+      "Accout": [
+        5
+      ],
+      "GetPriceDomain": [
+        5
+      ],
+      "NotifyInfo": [
+        5
+      ],
+      "Seat": [
+        5
+      ],
+      "TripOrderInfo": [
+        6
+      ],
+      "PriceConfig": [
+        6
+      ],
+      "Route": [
+        7
+      ],
+      "TripResponse": [
+        7
+      ],
+      "TravelAdvanceResultUnit": [
+        7
+      ],
+      "AuthDto": [
+        8
+      ],
+      "ConsignRecord": [
+        8
+      ]
+    },
+    "use_cases": {
+      "manageContacts": [
+        0
+      ],
+      "getPriceByWeightAndRegion": [
+        0
+      ],
+      "executeTicket": [
+        0
+      ],
+      "addMoney": [
+        0
+      ],
+      "preserve": [
+        0
+      ],
+      "getMinStopStations": [
+        0
+      ],
+      "getFoodStores": [
+        0
+      ],
+      "getByMinStation": [
+        0
+      ],
+      "manageStation": [
+        1
+      ],
+      "managePrice": [
+        1
+      ],
+      "executeOrder": [
+        1
+      ],
+      "manageAssurance": [
+        1
+      ],
+      "queryForTravel": [
+        1
+      ],
+      "updateSeatNo": [
+        1
+      ],
+      "manageFood": [
+        1
+      ],
+      "manageAccout": [
+        1
+      ],
+      "createAccout": [
+        1
+      ],
+      "managePayment": [
+        1
+      ],
+      "manageSeat": [
+        1
+      ],
+      "manageTrain": [
+        2
+      ],
+      "manageOrder": [
+        2
+      ],
+      "manageConsignPrice": [
+        2
+      ],
+      "updateDeliveryTime": [
+        2
+      ],
+      "order_changed_success": [
+        2
+      ],
+      "rebook": [
+        2
+      ],
+      "getByQuickestTravel": [
+        2
+      ],
+      "manageConfig": [
+        3
+      ],
+      "manageRoute": [
+        3
+      ],
+      "cancelTicket": [
+        3
+      ],
+      "manageConsign": [
+        3
+      ],
+      "distributeSeat": [
+        3
+      ],
+      "getByCheapestTravel": [
+        3
+      ],
+      "manageTravel": [
+        4
+      ],
+      "getCheapestRoutes": [
+        4
+      ],
+      "getQuickestRoutes": [
+        4
+      ],
+      "getTransferResult": [
+        4
+      ],
+      "manageUser": [
+        5
+      ],
+      "manageSecurityConfig": [
+        5
+      ],
+      "getLeftTicketOfInterval": [
+        5
+      ],
+      "manageFoodDelivery": [
+        6
+      ],
+      "preserve_success": [
+        6
+      ],
+      "updateTripId": [
+        7
+      ],
+      "pay": [
+        7
+      ],
+      "payDifference": [
+        7
+      ],
+      "securityInfoCheck": [
+        7
+      ],
+      "getTrainFood": [
+        7
+      ],
+      "manageWaitListOrders": [
+        7
+      ],
+      "drawBack": [
+        8
+      ],
+      "order_create_success": [
+        8
+      ],
+      "order_cancel_success": [
+        8
+      ]
+    },
+    "operations": {
+      "TrainticketSystem::queryForTravel": [
+        1
+      ],
+      "TrainticketSystem::cancelTicket": [
+        3
+      ],
+      "TrainticketSystem::getPriceByWeightAndRegion": [
+        0
+      ],
+      "TrainticketSystem::executeTicket": [
+        0
+      ],
+      "TrainticketSystem::pay": [
+        7
+      ],
+      "TrainticketSystem::drawBack": [
+        8
+      ],
+      "TrainticketSystem::payDifference": [
+        7
+      ],
+      "TrainticketSystem::preserve_success": [
+        6
+      ],
+      "TrainticketSystem::order_create_success": [
+        8
+      ],
+      "TrainticketSystem::order_changed_success": [
+        2
+      ],
+      "TrainticketSystem::order_cancel_success": [
+        8
+      ],
+      "TrainticketSystem::securityInfoCheck": [
+        7
+      ],
+      "TrainticketSystem::preserve": [
+        0
+      ],
+      "TrainticketSystem::rebook": [
+        2
+      ],
+      "TrainticketSystem::getCheapestRoutes": [
+        4
+      ],
+      "TrainticketSystem::getQuickestRoutes": [
+        4
+      ],
+      "TrainticketSystem::distributeSeat": [
+        3
+      ],
+      "TrainticketSystem::getTransferResult": [
+        4
+      ],
+      "TrainticketSystem::getByMinStation": [
+        0
+      ],
+      "TrainticketSystem::getLeftTicketOfInterval": [
+        5
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/trainticket-input-layers-20261130-230801/trainticket/full/seed-103/run.json",
+    "sha256": "41176ea70d547bbaeb153136ae724ab8912c8d2d94ff1f824c1ae65c23494413",
+    "input_sha256": "50aba53001ebda5fee012e6b19e9530ab4be38044c4e227352618328643620a3",
+    "saved_partition_retained": true,
+    "saved_native_metrics_reference_only": [
+      9.5556,
+      0.1447,
+      0.0087,
+      0.3857,
+      0.0409
+    ],
+    "operation_ownership": "unanimous saved native UC ownership for observed UC-operation links; uncovered or split ownership remains unresolved"
+  }
+}

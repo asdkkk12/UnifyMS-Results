@@ -1,0 +1,8 @@
+wrote /tmp/trainticket_20261202_01/microminer/decomposition.json
+0 ['TrainticketSystem'] 17 entities
+1 ['ThirdPartyServices'] 0 entities
+2 ['QueryForTravelService'] 0 entities
+3 ['CancelTicketService'] 0 entities
+4 ['PayService'] 0 entities
+5 ['PreserveService'] 0 entities
+6 ['RebookService'] 0 entities

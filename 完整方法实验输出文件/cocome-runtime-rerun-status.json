@@ -1,0 +1,39 @@
+{
+  "batchId": "cocome-runtime-rerun-20261203-232010",
+  "status": "success",
+  "started": "2026-12-03T23:20:10.532612+08:00",
+  "cases": {
+    "cocome": {
+      "status": "success",
+      "completedSeeds": 10,
+      "started": "2026-12-03T23:20:10.535226+08:00",
+      "finished": "2026-12-03T23:56:27.420717+08:00"
+    }
+  },
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "calibrationSeeds": [
+    11
+  ],
+  "reportedMetrics": [
+    "IFN",
+    "CHD",
+    "Instability",
+    "UCM",
+    "CMQ"
+  ],
+  "edCalculated": false,
+  "allRunsRetained": true,
+  "history": "/Users/yuanyaowu/Desktop/新实验/history/cocome-runtime-rerun-20261203-232010",
+  "finished": "2026-12-03T23:56:27.645373+08:00"
+}

@@ -1,0 +1,47 @@
+{
+  "samples": 10,
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "initialChoice": "C5",
+  "controlMode": "jev",
+  "guidanceMode": "jev",
+  "means": {
+    "IFN": 3.91333,
+    "CHD": 0.31175,
+    "CMQ": 0.02081,
+    "Instability": 0.5465,
+    "UCM": 0.20838
+  },
+  "sampleStandardDeviations": {
+    "IFN": 0.741692658795482,
+    "CHD": 0.05927911848947224,
+    "CMQ": 0.012790834392034182,
+    "Instability": 0.0513026531694241,
+    "UCM": 0.02131977694275643
+  },
+  "meanHv": 0.524162862569882,
+  "meanServiceCount": 3.2,
+  "meanSearchSeconds": 838.2845309333001,
+  "runFiles": [
+    "/Users/yuanyaowu/Desktop/新实验/library/experiment/Library/online-jev/guidance-jev/run-jev-101.json",
+    "/Users/yuanyaowu/Desktop/新实验/library/experiment/Library/online-jev/guidance-jev/run-jev-103.json",
+    "/Users/yuanyaowu/Desktop/新实验/library/experiment/Library/online-jev/guidance-jev/run-jev-107.json",
+    "/Users/yuanyaowu/Desktop/新实验/library/experiment/Library/online-jev/guidance-jev/run-jev-109.json",
+    "/Users/yuanyaowu/Desktop/新实验/library/experiment/Library/online-jev/guidance-jev/run-jev-113.json",
+    "/Users/yuanyaowu/Desktop/新实验/library/experiment/Library/online-jev/guidance-jev/run-jev-127.json",
+    "/Users/yuanyaowu/Desktop/新实验/library/experiment/Library/online-jev/guidance-jev/run-jev-131.json",
+    "/Users/yuanyaowu/Desktop/新实验/library/experiment/Library/online-jev/guidance-jev/run-jev-137.json",
+    "/Users/yuanyaowu/Desktop/新实验/library/experiment/Library/online-jev/guidance-jev/run-jev-139.json",
+    "/Users/yuanyaowu/Desktop/新实验/library/experiment/Library/online-jev/guidance-jev/run-jev-149.json"
+  ]
+}

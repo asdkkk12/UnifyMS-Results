@@ -1,0 +1,190 @@
+{
+  "method": "unifyms",
+  "run_id": "seed-127",
+  "seed": 127,
+  "service_count": 5,
+  "owners": {
+    "entities": {
+      "BookChapter": [
+        0
+      ],
+      "User": [
+        2
+      ],
+      "UserBookshelf": [
+        2
+      ],
+      "UserLikeSee": [
+        2
+      ],
+      "DataDictionary": [
+        2
+      ],
+      "BookAuthor": [
+        3
+      ],
+      "IndexBanner": [
+        3
+      ],
+      "IndexBannerItem": [
+        3
+      ],
+      "IndexBooklist": [
+        3
+      ],
+      "IndexBooklistItem": [
+        3
+      ],
+      "IndexPageConfig": [
+        3
+      ],
+      "Book": [
+        4
+      ]
+    },
+    "use_cases": {
+      "ReadingCloudAccountUserBookshelfServiceImpl": [
+        0
+      ],
+      "ReadingCloudHomepageSearchServiceImpl": [
+        0
+      ],
+      "ReadingCloudAccountUserLikeSeeServiceImpl": [
+        1
+      ],
+      "ReadingCloudAccountUserServiceImpl": [
+        2
+      ],
+      "ReadingCloudBookDataDictionaryServiceImpl": [
+        2
+      ],
+      "ReadingCloudBookBookChapterServiceImpl": [
+        3
+      ],
+      "ReadingCloudHomepageBookCenterServiceImpl": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBannerServiceImpl": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBooklistServiceImpl": [
+        3
+      ],
+      "ReadingCloudHomepageIndexPageConfigServiceImpl": [
+        3
+      ],
+      "ReadingCloudBookBookServiceImpl": [
+        4
+      ]
+    },
+    "operations": {
+      "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplGetUserBookshelf": [
+        0
+      ],
+      "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplSyncUserBookshelf": [
+        0
+      ],
+      "ReadingCloudAccountUserBookshelfServiceImpl::ReadingCloudAccountUserBookshelfServiceImplUserBookshelfExistBook": [
+        0
+      ],
+      "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplGetBookLikesCount": [
+        1
+      ],
+      "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplGetUserLikeBookList": [
+        1
+      ],
+      "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplLikeSeeClick": [
+        1
+      ],
+      "ReadingCloudAccountUserLikeSeeServiceImpl::ReadingCloudAccountUserLikeSeeServiceImplUserLikeThisBook": [
+        1
+      ],
+      "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplLogin": [
+        2
+      ],
+      "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplLogout": [
+        2
+      ],
+      "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplRegister": [
+        2
+      ],
+      "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplUpdate": [
+        2
+      ],
+      "ReadingCloudAccountUserServiceImpl::ReadingCloudAccountUserServiceImplUpdatePassword": [
+        2
+      ],
+      "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplGetBookChapterListByBookId": [
+        3
+      ],
+      "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplGetChapterById": [
+        3
+      ],
+      "ReadingCloudBookBookChapterServiceImpl::ReadingCloudBookBookChapterServiceImplReadChapter": [
+        3
+      ],
+      "ReadingCloudBookBookServiceImpl::ReadingCloudBookBookServiceImplGetBookById": [
+        4
+      ],
+      "ReadingCloudBookBookServiceImpl::ReadingCloudBookBookServiceImplGetBookDetails": [
+        4
+      ],
+      "ReadingCloudBookDataDictionaryServiceImpl::ReadingCloudBookDataDictionaryServiceImplGetDictionarys": [
+        2
+      ],
+      "ReadingCloudHomepageBookCenterServiceImpl::ReadingCloudHomepageBookCenterServiceImplGetBookById": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBannerServiceImpl::ReadingCloudHomepageIndexBannerServiceImplGetBannerVO": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistExchange": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistOrderBooks": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistPagingBooks": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBooklistItemServiceImpl::ReadingCloudHomepageIndexBooklistItemServiceImplGetBooklistRandomBooks": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistById": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetIndexBooklistVO": [
+        3
+      ],
+      "ReadingCloudHomepageIndexBooklistServiceImpl::ReadingCloudHomepageIndexBooklistServiceImplGetRandomIndexBooklistVO": [
+        3
+      ],
+      "ReadingCloudHomepageIndexPageConfigServiceImpl::ReadingCloudHomepageIndexPageConfigServiceImplGetIndexPageByType": [
+        3
+      ],
+      "ReadingCloudHomepageSearchServiceImpl::ReadingCloudHomepageSearchServiceImplGetHotSearchWordList": [
+        0
+      ],
+      "ReadingCloudHomepageSearchServiceImpl::ReadingCloudHomepageSearchServiceImplGetSearchResultBooks": [
+        0
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/light-reading/unifyms/experiment/LightReading/online-jev/guidance-jev/run-jev-127.json",
+    "sha256": "de4af7e33d0ed3d4898543e4b165003f819ecaf192dfd260a2ce674b8c87e8f5",
+    "input_sha256": "ea351f34e84f80608396be88552199eaadf18e39a5778f1738b8adbd4cc49530",
+    "saved_partition_retained": true,
+    "saved_native_metrics_reference_only": [
+      2.2,
+      0.3093,
+      0.1678,
+      0.4667,
+      0.1405
+    ],
+    "operation_ownership": "unanimous saved native UC ownership for observed UC-operation links; uncovered or split ownership remains unresolved"
+  }
+}

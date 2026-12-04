@@ -1,0 +1,309 @@
+{
+  "status": "complete",
+  "groups": 5,
+  "formalRuns": 50,
+  "calibrations": 5,
+  "layoutUpdatedAt": "2026-12-03T15:53:31.361213+08:00",
+  "runs": [
+    {
+      "arm": "full",
+      "seed": 10913602,
+      "status": "success",
+      "run": "full/seed-10913602/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 2090315086,
+      "status": "success",
+      "run": "full/seed-2090315086/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 625297747,
+      "status": "success",
+      "run": "full/seed-625297747/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 1615334470,
+      "status": "success",
+      "run": "full/seed-1615334470/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 1153088380,
+      "status": "success",
+      "run": "full/seed-1153088380/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 1697972260,
+      "status": "success",
+      "run": "full/seed-1697972260/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 1633092741,
+      "status": "success",
+      "run": "full/seed-1633092741/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 1865506414,
+      "status": "success",
+      "run": "full/seed-1865506414/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 333605403,
+      "status": "success",
+      "run": "full/seed-333605403/run.json"
+    },
+    {
+      "arm": "full",
+      "seed": 465701933,
+      "status": "success",
+      "run": "full/seed-465701933/run.json"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 101,
+      "status": "success",
+      "run": "without-usecases/seed-101/run.json"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 103,
+      "status": "success",
+      "run": "without-usecases/seed-103/run.json"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 107,
+      "status": "success",
+      "run": "without-usecases/seed-107/run.json"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 109,
+      "status": "success",
+      "run": "without-usecases/seed-109/run.json"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 113,
+      "status": "success",
+      "run": "without-usecases/seed-113/run.json"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 127,
+      "status": "success",
+      "run": "without-usecases/seed-127/run.json"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 131,
+      "status": "success",
+      "run": "without-usecases/seed-131/run.json"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 137,
+      "status": "success",
+      "run": "without-usecases/seed-137/run.json"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 139,
+      "status": "success",
+      "run": "without-usecases/seed-139/run.json"
+    },
+    {
+      "arm": "without-usecases",
+      "seed": 149,
+      "status": "success",
+      "run": "without-usecases/seed-149/run.json"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 101,
+      "status": "success",
+      "run": "without-entities/seed-101/run.json"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 103,
+      "status": "success",
+      "run": "without-entities/seed-103/run.json"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 107,
+      "status": "success",
+      "run": "without-entities/seed-107/run.json"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 109,
+      "status": "success",
+      "run": "without-entities/seed-109/run.json"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 113,
+      "status": "success",
+      "run": "without-entities/seed-113/run.json"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 127,
+      "status": "success",
+      "run": "without-entities/seed-127/run.json"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 131,
+      "status": "success",
+      "run": "without-entities/seed-131/run.json"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 137,
+      "status": "success",
+      "run": "without-entities/seed-137/run.json"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 139,
+      "status": "success",
+      "run": "without-entities/seed-139/run.json"
+    },
+    {
+      "arm": "without-entities",
+      "seed": 149,
+      "status": "success",
+      "run": "without-entities/seed-149/run.json"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 101,
+      "status": "success",
+      "run": "without-operations/seed-101/run.json"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 103,
+      "status": "success",
+      "run": "without-operations/seed-103/run.json"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 107,
+      "status": "success",
+      "run": "without-operations/seed-107/run.json"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 109,
+      "status": "success",
+      "run": "without-operations/seed-109/run.json"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 113,
+      "status": "success",
+      "run": "without-operations/seed-113/run.json"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 127,
+      "status": "success",
+      "run": "without-operations/seed-127/run.json"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 131,
+      "status": "success",
+      "run": "without-operations/seed-131/run.json"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 137,
+      "status": "success",
+      "run": "without-operations/seed-137/run.json"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 139,
+      "status": "success",
+      "run": "without-operations/seed-139/run.json"
+    },
+    {
+      "arm": "without-operations",
+      "seed": 149,
+      "status": "success",
+      "run": "without-operations/seed-149/run.json"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 101,
+      "status": "success",
+      "run": "without-actors/seed-101/run.json"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 103,
+      "status": "success",
+      "run": "without-actors/seed-103/run.json"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 107,
+      "status": "success",
+      "run": "without-actors/seed-107/run.json"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 109,
+      "status": "success",
+      "run": "without-actors/seed-109/run.json"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 113,
+      "status": "success",
+      "run": "without-actors/seed-113/run.json"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 127,
+      "status": "success",
+      "run": "without-actors/seed-127/run.json"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 131,
+      "status": "success",
+      "run": "without-actors/seed-131/run.json"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 137,
+      "status": "success",
+      "run": "without-actors/seed-137/run.json"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 139,
+      "status": "success",
+      "run": "without-actors/seed-139/run.json"
+    },
+    {
+      "arm": "without-actors",
+      "seed": 149,
+      "status": "success",
+      "run": "without-actors/seed-149/run.json"
+    }
+  ]
+}

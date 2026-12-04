@@ -1,0 +1,663 @@
+{
+  "method": "ServiceCutter",
+  "is_official_servicecutter": true,
+  "source_solver_result": "/tmp/trainticket_20261202_01/servicecutter/solver_result.json",
+  "mapping_assumptions": [
+    "ServiceCutter entity/nanoentity clusters are retained as the decomposition.",
+    "Use-case responsibilities are mapped to remodel services by operation name.",
+    "Operations not present in ServiceCutter use-case responsibility are assigned to the largest cluster."
+  ],
+  "clusters": [
+    {
+      "name": "Service a",
+      "members": [
+        "servicecutter.domain.Assurance",
+        "servicecutter.domain.BasicAuthDto",
+        "servicecutter.domain.Config",
+        "servicecutter.domain.Contacts",
+        "servicecutter.domain.Food",
+        "servicecutter.domain.GetOrderByIdInfo",
+        "servicecutter.domain.Order",
+        "servicecutter.domain.OrderAlterInfo",
+        "servicecutter.domain.OrderInfo",
+        "servicecutter.domain.Payment",
+        "servicecutter.domain.SecurityConfig",
+        "servicecutter.domain.Travel",
+        "servicecutter.domain.User",
+        "servicecutter.service.CancelTicketService",
+        "servicecutter.service.PayService",
+        "servicecutter.service.PreserveService",
+        "servicecutter.service.QueryForTravelService",
+        "servicecutter.service.RebookService",
+        "servicecutter.service.ThirdPartyServices",
+        "servicecutter.service.TrainticketSystem"
+      ],
+      "servicecutter_nanoentities": [
+        "OrderAlterInfo.AccoutId",
+        "Food.Id",
+        "SecurityConfig.Id",
+        "User.Own",
+        "Config.Name",
+        "GetOrderByIdInfo.OrderId",
+        "Payment.Type",
+        "Payment.PaymentInfo",
+        "SecurityConfig.Name",
+        "Order.Id",
+        "Order.Price",
+        "BasicAuthDto.BelongedUser",
+        "Travel.StartPlace",
+        "OrderInfo.EnableBoughtDateQuery",
+        "Order.TrainNumber",
+        "OrderInfo.TravelDateEnd",
+        "OrderAlterInfo.NewOrderInfo",
+        "Config.Value",
+        "User.DocumentNum",
+        "SecurityConfig.Description",
+        "Order.From",
+        "Contacts.PhoneNumber",
+        "OrderInfo.BoughtDateEnd",
+        "Assurance.OrderId",
+        "Order.To",
+        "Payment.Id",
+        "Payment.Info",
+        "Food.StoreName",
+        "Food.FoodType",
+        "Travel.Trip",
+        "User.Password",
+        "OrderInfo.LoginId",
+        "Order.ContactsDocumentNumber",
+        "OrderInfo.EnableTravelDateQuery",
+        "User.Gender",
+        "Order.AlterInfo",
+        "OrderInfo.Order",
+        "OrderInfo.State",
+        "Assurance.AssurancetoPlainAssurance",
+        "GetOrderByIdInfo.Order",
+        "User.Email",
+        "User.UserName",
+        "Assurance.AssurancetoAssuranceTypeBean",
+        "Assurance.Id",
+        "Travel.DepartureTime",
+        "Payment.UserId",
+        "Contacts.DocumentNumber",
+        "BasicAuthDto.Username",
+        "Order.TravelTime",
+        "Contacts.AccountId",
+        "Assurance.BelongedToUser",
+        "Payment.OrderId",
+        "Order.DocumentType",
+        "BasicAuthDto.Password",
+        "Food.Price",
+        "SecurityConfig.Value",
+        "Contacts.Name",
+        "Order.ContactsName",
+        "Order.OrderInfo",
+        "Order.Status",
+        "User.UserId",
+        "Order.AccoutId",
+        "OrderAlterInfo.LoginToken",
+        "Travel.EndPlace",
+        "BasicAuthDto.VerficationCode",
+        "User.Roles",
+        "Assurance.Type",
+        "OrderInfo.TravelDateStart",
+        "Payment.Price",
+        "Food.FoodName",
+        "Contacts.Id",
+        "User.DocumentType",
+        "Food.OrderId",
+        "Order.SeatClass",
+        "Order.CoachNumber",
+        "Food.StationName",
+        "Order.BoughtData",
+        "Order.TravelDate",
+        "Config.Description",
+        "OrderInfo.BoughtDateStart",
+        "OrderAlterInfo.PreviousOrderId",
+        "Order.SeatNumber",
+        "OrderInfo.EnableStateQuery"
+      ]
+    },
+    {
+      "name": "Service A",
+      "members": [
+        "servicecutter.domain.TrainFood"
+      ],
+      "servicecutter_nanoentities": [
+        "TrainFood.Id",
+        "TrainFood.Food",
+        "TrainFood.TripId",
+        "TrainFood.FoodList"
+      ]
+    },
+    {
+      "name": "Service B",
+      "members": [
+        "servicecutter.domain.PriceConfig"
+      ],
+      "servicecutter_nanoentities": [
+        "PriceConfig.FirstClassPriceRate",
+        "PriceConfig.TrainType",
+        "PriceConfig.Id",
+        "PriceConfig.BasicPriceRate",
+        "PriceConfig.RouteId"
+      ]
+    },
+    {
+      "name": "Service C",
+      "members": [
+        "servicecutter.domain.Mail"
+      ],
+      "servicecutter_nanoentities": [
+        "Mail.MailSubject",
+        "Mail.MailContent",
+        "Mail.Attachment",
+        "Mail.MailTo",
+        "Mail.MailCc",
+        "Mail.ContentType",
+        "Mail.MailFrom",
+        "Mail.MailBcc"
+      ]
+    },
+    {
+      "name": "Service D",
+      "members": [
+        "servicecutter.domain.Seat"
+      ],
+      "servicecutter_nanoentities": [
+        "Seat.TravelDate",
+        "Seat.Stations",
+        "Seat.DestStation",
+        "Seat.StartStation",
+        "Seat.SeatType",
+        "Seat.TrainNumber"
+      ]
+    },
+    {
+      "name": "Service E",
+      "members": [
+        "servicecutter.domain.TripOrderInfo"
+      ],
+      "servicecutter_nanoentities": [
+        "TripOrderInfo.TripId",
+        "TripOrderInfo.OrderId"
+      ]
+    },
+    {
+      "name": "Service F",
+      "members": [
+        "servicecutter.domain.GetPriceDomain"
+      ],
+      "servicecutter_nanoentities": [
+        "GetPriceDomain.IsWithinRegion",
+        "GetPriceDomain.Weight"
+      ]
+    },
+    {
+      "name": "Service G",
+      "members": [
+        "servicecutter.domain.TokenDto"
+      ],
+      "servicecutter_nanoentities": [
+        "TokenDto.UserId",
+        "TokenDto.BelongedUser",
+        "TokenDto.Username",
+        "TokenDto.Token"
+      ]
+    },
+    {
+      "name": "Service H",
+      "members": [
+        "servicecutter.domain.TransferTravelResult",
+        "servicecutter.domain.TripId",
+        "servicecutter.domain.TripResponse"
+      ],
+      "servicecutter_nanoentities": [
+        "TripResponse.StartTime",
+        "TripResponse.TerminalStationName",
+        "TripResponse.EconomyClass",
+        "TripResponse.StartStationName",
+        "TripResponse.StationsName",
+        "TripId.Type",
+        "TripId.Number",
+        "TripResponse.EndTime",
+        "TransferTravelResult.FirstSectionResult",
+        "TripResponse.PriceForConfortClass",
+        "TransferTravelResult.SecondSectionResult",
+        "TripResponse.ConfortClass",
+        "TripResponse.RouteId",
+        "TripResponse.TripId",
+        "TripResponse.TrainName",
+        "TransferTravelResult.TripResponse",
+        "TripResponse.PriceForEconomyClass"
+      ]
+    },
+    {
+      "name": "Service I",
+      "members": [
+        "servicecutter.domain.StationFoodStore"
+      ],
+      "servicecutter_nanoentities": [
+        "StationFoodStore.Telephone",
+        "StationFoodStore.StoreName",
+        "StationFoodStore.Food",
+        "StationFoodStore.StationId",
+        "StationFoodStore.FoodList",
+        "StationFoodStore.BusinessTime",
+        "StationFoodStore.Id",
+        "StationFoodStore.DeliveryFee"
+      ]
+    },
+    {
+      "name": "Service J",
+      "members": [
+        "servicecutter.domain.PlainAssurance"
+      ],
+      "servicecutter_nanoentities": [
+        "PlainAssurance.OrderId",
+        "PlainAssurance.TypeIndex",
+        "PlainAssurance.TypeName",
+        "PlainAssurance.TypePrice",
+        "PlainAssurance.Id"
+      ]
+    },
+    {
+      "name": "Service K",
+      "members": [
+        "servicecutter.domain.FoodDeliveryOrder"
+      ],
+      "servicecutter_nanoentities": [
+        "FoodDeliveryOrder.DeliveryFee",
+        "FoodDeliveryOrder.TripId",
+        "FoodDeliveryOrder.FoodList",
+        "FoodDeliveryOrder.StationFoodStoreId",
+        "FoodDeliveryOrder.Food",
+        "FoodDeliveryOrder.SeatNo",
+        "FoodDeliveryOrder.Id",
+        "FoodDeliveryOrder.CreatedTime",
+        "FoodDeliveryOrder.DeliveryTime"
+      ]
+    },
+    {
+      "name": "Service L",
+      "members": [
+        "servicecutter.domain.RebookInfo"
+      ],
+      "servicecutter_nanoentities": [
+        "RebookInfo.LoginId",
+        "RebookInfo.SeatType",
+        "RebookInfo.OrderId",
+        "RebookInfo.TripId",
+        "RebookInfo.OldTripId",
+        "RebookInfo.Time"
+      ]
+    },
+    {
+      "name": "Service M",
+      "members": [
+        "servicecutter.domain.PriceInfo"
+      ],
+      "servicecutter_nanoentities": [
+        "PriceInfo.Id",
+        "PriceInfo.TrainType",
+        "PriceInfo.Train",
+        "PriceInfo.Route",
+        "PriceInfo.RouteId",
+        "PriceInfo.BasicPriceRate",
+        "PriceInfo.FirstClassPriceRate"
+      ]
+    },
+    {
+      "name": "Service N",
+      "members": [
+        "servicecutter.domain.Price",
+        "servicecutter.domain.Route",
+        "servicecutter.domain.Station",
+        "servicecutter.domain.Train"
+      ],
+      "servicecutter_nanoentities": [
+        "Route.StartStation",
+        "Route.Info",
+        "Price.BasicPriceRate",
+        "Train.Name",
+        "Route.Stations",
+        "Station.Name",
+        "Price.Info",
+        "Train.ConfortClass",
+        "Station.Id",
+        "Train.Id",
+        "Route.Distances",
+        "Station.StayTime",
+        "Route.Id",
+        "Route.EndStation",
+        "Price.TrainType",
+        "Price.Id",
+        "Train.EconomyClass",
+        "Price.Train",
+        "Price.RouteId",
+        "Train.AverageSpeed",
+        "Price.Route",
+        "Price.FirstClassPriceRate"
+      ]
+    },
+    {
+      "name": "Service O",
+      "members": [
+        "servicecutter.domain.Money"
+      ],
+      "servicecutter_nanoentities": [
+        "Money.Id",
+        "Money.UserId",
+        "Money.Name",
+        "Money.Type"
+      ]
+    },
+    {
+      "name": "Service P",
+      "members": [
+        "servicecutter.domain.TravelAdvanceResultInfo"
+      ],
+      "servicecutter_nanoentities": [
+        "TravelAdvanceResultInfo.PriceForSecondClassSeat",
+        "TravelAdvanceResultInfo.NumberOfRestTicketFirstClass",
+        "TravelAdvanceResultInfo.Train",
+        "TravelAdvanceResultInfo.StartStation",
+        "TravelAdvanceResultInfo.TrainTypeId",
+        "TravelAdvanceResultInfo.Station",
+        "TravelAdvanceResultInfo.Seat",
+        "TravelAdvanceResultInfo.Trip",
+        "TravelAdvanceResultInfo.PriceForFirstClassSeat",
+        "TravelAdvanceResultInfo.TripId",
+        "TravelAdvanceResultInfo.StartTime",
+        "TravelAdvanceResultInfo.EndTime",
+        "TravelAdvanceResultInfo.NumberOfRestTicketSecondClass",
+        "TravelAdvanceResultInfo.StopStations",
+        "TravelAdvanceResultInfo.EndStation"
+      ]
+    },
+    {
+      "name": "Service Q",
+      "members": [
+        "servicecutter.domain.AllTripFood"
+      ],
+      "servicecutter_nanoentities": [
+        "AllTripFood.TrainFoodList",
+        "AllTripFood.FoodStoreList"
+      ]
+    },
+    {
+      "name": "Service R",
+      "members": [
+        "servicecutter.domain.Delivery",
+        "servicecutter.domain.DeliveryInfo"
+      ],
+      "servicecutter_nanoentities": [
+        "Delivery.StationName",
+        "Delivery.Info",
+        "DeliveryInfo.Delivery",
+        "Delivery.StoreName",
+        "DeliveryInfo.DeliveryTime",
+        "Delivery.FoodName",
+        "Delivery.OrderId",
+        "DeliveryInfo.OrderId",
+        "Delivery.Id"
+      ]
+    },
+    {
+      "name": "Service S",
+      "members": [
+        "servicecutter.domain.NotifyInfo"
+      ],
+      "servicecutter_nanoentities": [
+        "NotifyInfo.Price",
+        "NotifyInfo.Id",
+        "NotifyInfo.Email",
+        "NotifyInfo.SeatNumber",
+        "NotifyInfo.SendStatus",
+        "NotifyInfo.StartPlace",
+        "NotifyInfo.Time",
+        "NotifyInfo.StartTime",
+        "NotifyInfo.EndPlace",
+        "NotifyInfo.OrderNumber",
+        "NotifyInfo.SeatClass",
+        "NotifyInfo.UserName"
+      ]
+    },
+    {
+      "name": "Service T",
+      "members": [
+        "servicecutter.domain.SeatInfo"
+      ],
+      "servicecutter_nanoentities": [
+        "SeatInfo.SeatNo",
+        "SeatInfo.OrderId"
+      ]
+    },
+    {
+      "name": "Service U",
+      "members": [
+        "servicecutter.domain.WaitListOrder"
+      ],
+      "servicecutter_nanoentities": [
+        "WaitListOrder.ContactsDocumentType",
+        "WaitListOrder.TrainNumber",
+        "WaitListOrder.ContactsDocumentNumber",
+        "WaitListOrder.ContactsName",
+        "WaitListOrder.ContactsId",
+        "WaitListOrder.Seat",
+        "WaitListOrder.Accout",
+        "WaitListOrder.TravelTime",
+        "WaitListOrder.SeatType",
+        "WaitListOrder.Train",
+        "WaitListOrder.AccountId",
+        "WaitListOrder.Id"
+      ]
+    },
+    {
+      "name": "Service V",
+      "members": [
+        "servicecutter.domain.WaitListOrderVO"
+      ],
+      "servicecutter_nanoentities": [
+        "WaitListOrderVO.Price",
+        "WaitListOrderVO.ContactsId",
+        "WaitListOrderVO.Time",
+        "WaitListOrderVO.AccoutId",
+        "WaitListOrderVO.To",
+        "WaitListOrderVO.Accout",
+        "WaitListOrderVO.TripId",
+        "WaitListOrderVO.SeatType",
+        "WaitListOrderVO.From",
+        "WaitListOrderVO.Trip",
+        "WaitListOrderVO.Seat"
+      ]
+    },
+    {
+      "name": "Service W",
+      "members": [
+        "servicecutter.domain.TravelAdvanceResultUnit"
+      ],
+      "servicecutter_nanoentities": [
+        "TravelAdvanceResultUnit.TripId",
+        "TravelAdvanceResultUnit.NumberOfRestTicketSecondSeat",
+        "TravelAdvanceResultUnit.StartStation",
+        "TravelAdvanceResultUnit.EndTime",
+        "TravelAdvanceResultUnit.PriceForSecondClassSet",
+        "TravelAdvanceResultUnit.StopStations",
+        "TravelAdvanceResultUnit.StartTime",
+        "TravelAdvanceResultUnit.TrainType",
+        "TravelAdvanceResultUnit.EndStation"
+      ]
+    },
+    {
+      "name": "Service X",
+      "members": [
+        "servicecutter.domain.RouteInfo"
+      ],
+      "servicecutter_nanoentities": [
+        "RouteInfo.Id",
+        "RouteInfo.EndStation",
+        "RouteInfo.StationList",
+        "RouteInfo.DistanceList",
+        "RouteInfo.StartStation"
+      ]
+    },
+    {
+      "name": "Service Y",
+      "members": [
+        "servicecutter.domain.AuthDto"
+      ],
+      "servicecutter_nanoentities": [
+        "AuthDto.Password",
+        "AuthDto.UserId",
+        "AuthDto.BelongedUser",
+        "AuthDto.Username"
+      ]
+    },
+    {
+      "name": "Service Z",
+      "members": [
+        "servicecutter.domain.PaymentInfo"
+      ],
+      "servicecutter_nanoentities": [
+        "PaymentInfo.OrderId",
+        "PaymentInfo.Payment",
+        "PaymentInfo.TripId",
+        "PaymentInfo.Price",
+        "PaymentInfo.UserId"
+      ]
+    },
+    {
+      "name": "Service [",
+      "members": [
+        "servicecutter.domain.TripAllDetail"
+      ],
+      "servicecutter_nanoentities": [
+        "TripAllDetail.TripResponse",
+        "TripAllDetail.Trip",
+        "TripAllDetail.Status",
+        "TripAllDetail.Message"
+      ]
+    },
+    {
+      "name": "Service \\",
+      "members": [
+        "servicecutter.domain.Accout",
+        "servicecutter.domain.Balance",
+        "servicecutter.domain.GetAccountByIdInfo",
+        "servicecutter.domain.GetAccountByIdResult"
+      ],
+      "servicecutter_nanoentities": [
+        "GetAccountByIdInfo.AccoutId",
+        "Accout.DocumentNum",
+        "Accout.Email",
+        "Accout.LoginId",
+        "Accout.Name",
+        "GetAccountByIdResult.Message",
+        "GetAccountByIdInfo.Accout",
+        "Balance.Accout",
+        "Balance.UserId",
+        "Accout.Id",
+        "Accout.Money",
+        "GetAccountByIdResult.Accout",
+        "Accout.Password",
+        "Accout.AccoutId",
+        "Balance.Balance",
+        "Accout.Gender",
+        "Accout.Balances",
+        "Accout.DocumentType",
+        "GetAccountByIdResult.Status"
+      ]
+    },
+    {
+      "name": "Service ]",
+      "members": [
+        "servicecutter.domain.OutsidePaymentInfo"
+      ],
+      "servicecutter_nanoentities": [
+        "OutsidePaymentInfo.Price",
+        "OutsidePaymentInfo.UserId",
+        "OutsidePaymentInfo.OrderId"
+      ]
+    },
+    {
+      "name": "Service ^",
+      "members": [
+        "servicecutter.domain.AssuranceTypeBean"
+      ],
+      "servicecutter_nanoentities": [
+        "AssuranceTypeBean.Price",
+        "AssuranceTypeBean.Index",
+        "AssuranceTypeBean.Name"
+      ]
+    },
+    {
+      "name": "Service _",
+      "members": [
+        "servicecutter.domain.Consign",
+        "servicecutter.domain.ConsignPrice",
+        "servicecutter.domain.ConsignRecord",
+        "servicecutter.domain.InsertConsignRecordResult"
+      ],
+      "servicecutter_nanoentities": [
+        "Consign.Record",
+        "ConsignRecord.Consign",
+        "ConsignRecord.Consignee",
+        "ConsignRecord.Id",
+        "ConsignPrice.WithinPrice",
+        "Consign.Consignee",
+        "ConsignRecord.Weight",
+        "InsertConsignRecordResult.Status",
+        "Consign.IsWithin",
+        "ConsignPrice.InitialPrice",
+        "ConsignRecord.OrderId",
+        "InsertConsignRecordResult.ConsignRecord",
+        "ConsignRecord.TargetDate",
+        "ConsignPrice.InitialWeight",
+        "ConsignRecord.Phone",
+        "ConsignRecord.IsWithin",
+        "Consign.TargetDate",
+        "Consign.To",
+        "ConsignPrice.Index",
+        "ConsignPrice.Id",
+        "Consign.AccoutId",
+        "Consign.Price",
+        "ConsignRecord.To",
+        "ConsignRecord.From",
+        "Consign.From",
+        "Consign.Weight",
+        "ConsignPrice.BeyondPrice",
+        "ConsignRecord.HandleDate",
+        "Consign.HandleDate",
+        "Consign.OrderId",
+        "Consign.Id",
+        "ConsignPrice.Consigns",
+        "InsertConsignRecordResult.Message",
+        "Consign.Phone"
+      ]
+    },
+    {
+      "name": "Service `",
+      "members": [
+        "servicecutter.domain.AdminTrip",
+        "servicecutter.domain.Trip"
+      ],
+      "servicecutter_nanoentities": [
+        "Trip.TerminalStationName",
+        "Trip.StartStationName",
+        "Trip.StationsName",
+        "Trip.StartTime",
+        "Trip.Train",
+        "Trip.TripId",
+        "AdminTrip.Trip",
+        "Trip.Id",
+        "Trip.RouteId",
+        "Trip.EndTime",
+        "AdminTrip.Route",
+        "AdminTrip.Train",
+        "Trip.TrainName",
+        "Trip.Route"
+      ]
+    }
+  ]
+}

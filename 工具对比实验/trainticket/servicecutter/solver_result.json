@@ -1,0 +1,633 @@
+{
+  "services": [
+    {
+      "nanoentities": [
+        "OrderAlterInfo.AccoutId",
+        "Food.Id",
+        "SecurityConfig.Id",
+        "User.Own",
+        "Config.Name",
+        "GetOrderByIdInfo.OrderId",
+        "Payment.Type",
+        "Payment.PaymentInfo",
+        "SecurityConfig.Name",
+        "Order.Id",
+        "Order.Price",
+        "BasicAuthDto.BelongedUser",
+        "Travel.StartPlace",
+        "OrderInfo.EnableBoughtDateQuery",
+        "Order.TrainNumber",
+        "OrderInfo.TravelDateEnd",
+        "OrderAlterInfo.NewOrderInfo",
+        "Config.Value",
+        "User.DocumentNum",
+        "SecurityConfig.Description",
+        "Order.From",
+        "Contacts.PhoneNumber",
+        "OrderInfo.BoughtDateEnd",
+        "Assurance.OrderId",
+        "Order.To",
+        "Payment.Id",
+        "Payment.Info",
+        "Food.StoreName",
+        "Food.FoodType",
+        "Travel.Trip",
+        "User.Password",
+        "OrderInfo.LoginId",
+        "Order.ContactsDocumentNumber",
+        "OrderInfo.EnableTravelDateQuery",
+        "User.Gender",
+        "Order.AlterInfo",
+        "OrderInfo.Order",
+        "OrderInfo.State",
+        "Assurance.AssurancetoPlainAssurance",
+        "GetOrderByIdInfo.Order",
+        "User.Email",
+        "User.UserName",
+        "Assurance.AssurancetoAssuranceTypeBean",
+        "Assurance.Id",
+        "Travel.DepartureTime",
+        "Payment.UserId",
+        "Contacts.DocumentNumber",
+        "BasicAuthDto.Username",
+        "Order.TravelTime",
+        "Contacts.AccountId",
+        "Assurance.BelongedToUser",
+        "Payment.OrderId",
+        "Order.DocumentType",
+        "BasicAuthDto.Password",
+        "Food.Price",
+        "SecurityConfig.Value",
+        "Contacts.Name",
+        "Order.ContactsName",
+        "Order.OrderInfo",
+        "Order.Status",
+        "User.UserId",
+        "Order.AccoutId",
+        "OrderAlterInfo.LoginToken",
+        "Travel.EndPlace",
+        "BasicAuthDto.VerficationCode",
+        "User.Roles",
+        "Assurance.Type",
+        "OrderInfo.TravelDateStart",
+        "Payment.Price",
+        "Food.FoodName",
+        "Contacts.Id",
+        "User.DocumentType",
+        "Food.OrderId",
+        "Order.SeatClass",
+        "Order.CoachNumber",
+        "Food.StationName",
+        "Order.BoughtData",
+        "Order.TravelDate",
+        "Config.Description",
+        "OrderInfo.BoughtDateStart",
+        "OrderAlterInfo.PreviousOrderId",
+        "Order.SeatNumber",
+        "OrderInfo.EnableStateQuery"
+      ],
+      "id": "a",
+      "name": "Service a"
+    },
+    {
+      "nanoentities": [
+        "TrainFood.Id",
+        "TrainFood.Food",
+        "TrainFood.TripId",
+        "TrainFood.FoodList"
+      ],
+      "id": "A",
+      "name": "Service A"
+    },
+    {
+      "nanoentities": [
+        "PriceConfig.FirstClassPriceRate",
+        "PriceConfig.TrainType",
+        "PriceConfig.Id",
+        "PriceConfig.BasicPriceRate",
+        "PriceConfig.RouteId"
+      ],
+      "id": "B",
+      "name": "Service B"
+    },
+    {
+      "nanoentities": [
+        "Mail.MailSubject",
+        "Mail.MailContent",
+        "Mail.Attachment",
+        "Mail.MailTo",
+        "Mail.MailCc",
+        "Mail.ContentType",
+        "Mail.MailFrom",
+        "Mail.MailBcc"
+      ],
+      "id": "C",
+      "name": "Service C"
+    },
+    {
+      "nanoentities": [
+        "Seat.TravelDate",
+        "Seat.Stations",
+        "Seat.DestStation",
+        "Seat.StartStation",
+        "Seat.SeatType",
+        "Seat.TrainNumber"
+      ],
+      "id": "D",
+      "name": "Service D"
+    },
+    {
+      "nanoentities": [
+        "TripOrderInfo.TripId",
+        "TripOrderInfo.OrderId"
+      ],
+      "id": "E",
+      "name": "Service E"
+    },
+    {
+      "nanoentities": [
+        "GetPriceDomain.IsWithinRegion",
+        "GetPriceDomain.Weight"
+      ],
+      "id": "F",
+      "name": "Service F"
+    },
+    {
+      "nanoentities": [
+        "TokenDto.UserId",
+        "TokenDto.BelongedUser",
+        "TokenDto.Username",
+        "TokenDto.Token"
+      ],
+      "id": "G",
+      "name": "Service G"
+    },
+    {
+      "nanoentities": [
+        "TripResponse.StartTime",
+        "TripResponse.TerminalStationName",
+        "TripResponse.EconomyClass",
+        "TripResponse.StartStationName",
+        "TripResponse.StationsName",
+        "TripId.Type",
+        "TripId.Number",
+        "TripResponse.EndTime",
+        "TransferTravelResult.FirstSectionResult",
+        "TripResponse.PriceForConfortClass",
+        "TransferTravelResult.SecondSectionResult",
+        "TripResponse.ConfortClass",
+        "TripResponse.RouteId",
+        "TripResponse.TripId",
+        "TripResponse.TrainName",
+        "TransferTravelResult.TripResponse",
+        "TripResponse.PriceForEconomyClass"
+      ],
+      "id": "H",
+      "name": "Service H"
+    },
+    {
+      "nanoentities": [
+        "StationFoodStore.Telephone",
+        "StationFoodStore.StoreName",
+        "StationFoodStore.Food",
+        "StationFoodStore.StationId",
+        "StationFoodStore.FoodList",
+        "StationFoodStore.BusinessTime",
+        "StationFoodStore.Id",
+        "StationFoodStore.DeliveryFee"
+      ],
+      "id": "I",
+      "name": "Service I"
+    },
+    {
+      "nanoentities": [
+        "PlainAssurance.OrderId",
+        "PlainAssurance.TypeIndex",
+        "PlainAssurance.TypeName",
+        "PlainAssurance.TypePrice",
+        "PlainAssurance.Id"
+      ],
+      "id": "J",
+      "name": "Service J"
+    },
+    {
+      "nanoentities": [
+        "FoodDeliveryOrder.DeliveryFee",
+        "FoodDeliveryOrder.TripId",
+        "FoodDeliveryOrder.FoodList",
+        "FoodDeliveryOrder.StationFoodStoreId",
+        "FoodDeliveryOrder.Food",
+        "FoodDeliveryOrder.SeatNo",
+        "FoodDeliveryOrder.Id",
+        "FoodDeliveryOrder.CreatedTime",
+        "FoodDeliveryOrder.DeliveryTime"
+      ],
+      "id": "K",
+      "name": "Service K"
+    },
+    {
+      "nanoentities": [
+        "RebookInfo.LoginId",
+        "RebookInfo.SeatType",
+        "RebookInfo.OrderId",
+        "RebookInfo.TripId",
+        "RebookInfo.OldTripId",
+        "RebookInfo.Time"
+      ],
+      "id": "L",
+      "name": "Service L"
+    },
+    {
+      "nanoentities": [
+        "PriceInfo.Id",
+        "PriceInfo.TrainType",
+        "PriceInfo.Train",
+        "PriceInfo.Route",
+        "PriceInfo.RouteId",
+        "PriceInfo.BasicPriceRate",
+        "PriceInfo.FirstClassPriceRate"
+      ],
+      "id": "M",
+      "name": "Service M"
+    },
+    {
+      "nanoentities": [
+        "Route.StartStation",
+        "Route.Info",
+        "Price.BasicPriceRate",
+        "Train.Name",
+        "Route.Stations",
+        "Station.Name",
+        "Price.Info",
+        "Train.ConfortClass",
+        "Station.Id",
+        "Train.Id",
+        "Route.Distances",
+        "Station.StayTime",
+        "Route.Id",
+        "Route.EndStation",
+        "Price.TrainType",
+        "Price.Id",
+        "Train.EconomyClass",
+        "Price.Train",
+        "Price.RouteId",
+        "Train.AverageSpeed",
+        "Price.Route",
+        "Price.FirstClassPriceRate"
+      ],
+      "id": "N",
+      "name": "Service N"
+    },
+    {
+      "nanoentities": [
+        "Money.Id",
+        "Money.UserId",
+        "Money.Name",
+        "Money.Type"
+      ],
+      "id": "O",
+      "name": "Service O"
+    },
+    {
+      "nanoentities": [
+        "TravelAdvanceResultInfo.PriceForSecondClassSeat",
+        "TravelAdvanceResultInfo.NumberOfRestTicketFirstClass",
+        "TravelAdvanceResultInfo.Train",
+        "TravelAdvanceResultInfo.StartStation",
+        "TravelAdvanceResultInfo.TrainTypeId",
+        "TravelAdvanceResultInfo.Station",
+        "TravelAdvanceResultInfo.Seat",
+        "TravelAdvanceResultInfo.Trip",
+        "TravelAdvanceResultInfo.PriceForFirstClassSeat",
+        "TravelAdvanceResultInfo.TripId",
+        "TravelAdvanceResultInfo.StartTime",
+        "TravelAdvanceResultInfo.EndTime",
+        "TravelAdvanceResultInfo.NumberOfRestTicketSecondClass",
+        "TravelAdvanceResultInfo.StopStations",
+        "TravelAdvanceResultInfo.EndStation"
+      ],
+      "id": "P",
+      "name": "Service P"
+    },
+    {
+      "nanoentities": [
+        "AllTripFood.TrainFoodList",
+        "AllTripFood.FoodStoreList"
+      ],
+      "id": "Q",
+      "name": "Service Q"
+    },
+    {
+      "nanoentities": [
+        "Delivery.StationName",
+        "Delivery.Info",
+        "DeliveryInfo.Delivery",
+        "Delivery.StoreName",
+        "DeliveryInfo.DeliveryTime",
+        "Delivery.FoodName",
+        "Delivery.OrderId",
+        "DeliveryInfo.OrderId",
+        "Delivery.Id"
+      ],
+      "id": "R",
+      "name": "Service R"
+    },
+    {
+      "nanoentities": [
+        "NotifyInfo.Price",
+        "NotifyInfo.Id",
+        "NotifyInfo.Email",
+        "NotifyInfo.SeatNumber",
+        "NotifyInfo.SendStatus",
+        "NotifyInfo.StartPlace",
+        "NotifyInfo.Time",
+        "NotifyInfo.StartTime",
+        "NotifyInfo.EndPlace",
+        "NotifyInfo.OrderNumber",
+        "NotifyInfo.SeatClass",
+        "NotifyInfo.UserName"
+      ],
+      "id": "S",
+      "name": "Service S"
+    },
+    {
+      "nanoentities": [
+        "SeatInfo.SeatNo",
+        "SeatInfo.OrderId"
+      ],
+      "id": "T",
+      "name": "Service T"
+    },
+    {
+      "nanoentities": [
+        "WaitListOrder.ContactsDocumentType",
+        "WaitListOrder.TrainNumber",
+        "WaitListOrder.ContactsDocumentNumber",
+        "WaitListOrder.ContactsName",
+        "WaitListOrder.ContactsId",
+        "WaitListOrder.Seat",
+        "WaitListOrder.Accout",
+        "WaitListOrder.TravelTime",
+        "WaitListOrder.SeatType",
+        "WaitListOrder.Train",
+        "WaitListOrder.AccountId",
+        "WaitListOrder.Id"
+      ],
+      "id": "U",
+      "name": "Service U"
+    },
+    {
+      "nanoentities": [
+        "WaitListOrderVO.Price",
+        "WaitListOrderVO.ContactsId",
+        "WaitListOrderVO.Time",
+        "WaitListOrderVO.AccoutId",
+        "WaitListOrderVO.To",
+        "WaitListOrderVO.Accout",
+        "WaitListOrderVO.TripId",
+        "WaitListOrderVO.SeatType",
+        "WaitListOrderVO.From",
+        "WaitListOrderVO.Trip",
+        "WaitListOrderVO.Seat"
+      ],
+      "id": "V",
+      "name": "Service V"
+    },
+    {
+      "nanoentities": [
+        "TravelAdvanceResultUnit.TripId",
+        "TravelAdvanceResultUnit.NumberOfRestTicketSecondSeat",
+        "TravelAdvanceResultUnit.StartStation",
+        "TravelAdvanceResultUnit.EndTime",
+        "TravelAdvanceResultUnit.PriceForSecondClassSet",
+        "TravelAdvanceResultUnit.StopStations",
+        "TravelAdvanceResultUnit.StartTime",
+        "TravelAdvanceResultUnit.TrainType",
+        "TravelAdvanceResultUnit.EndStation"
+      ],
+      "id": "W",
+      "name": "Service W"
+    },
+    {
+      "nanoentities": [
+        "RouteInfo.Id",
+        "RouteInfo.EndStation",
+        "RouteInfo.StationList",
+        "RouteInfo.DistanceList",
+        "RouteInfo.StartStation"
+      ],
+      "id": "X",
+      "name": "Service X"
+    },
+    {
+      "nanoentities": [
+        "AuthDto.Password",
+        "AuthDto.UserId",
+        "AuthDto.BelongedUser",
+        "AuthDto.Username"
+      ],
+      "id": "Y",
+      "name": "Service Y"
+    },
+    {
+      "nanoentities": [
+        "PaymentInfo.OrderId",
+        "PaymentInfo.Payment",
+        "PaymentInfo.TripId",
+        "PaymentInfo.Price",
+        "PaymentInfo.UserId"
+      ],
+      "id": "Z",
+      "name": "Service Z"
+    },
+    {
+      "nanoentities": [
+        "TripAllDetail.TripResponse",
+        "TripAllDetail.Trip",
+        "TripAllDetail.Status",
+        "TripAllDetail.Message"
+      ],
+      "id": "[",
+      "name": "Service ["
+    },
+    {
+      "nanoentities": [
+        "GetAccountByIdInfo.AccoutId",
+        "Accout.DocumentNum",
+        "Accout.Email",
+        "Accout.LoginId",
+        "Accout.Name",
+        "GetAccountByIdResult.Message",
+        "GetAccountByIdInfo.Accout",
+        "Balance.Accout",
+        "Balance.UserId",
+        "Accout.Id",
+        "Accout.Money",
+        "GetAccountByIdResult.Accout",
+        "Accout.Password",
+        "Accout.AccoutId",
+        "Balance.Balance",
+        "Accout.Gender",
+        "Accout.Balances",
+        "Accout.DocumentType",
+        "GetAccountByIdResult.Status"
+      ],
+      "id": "\\",
+      "name": "Service \\"
+    },
+    {
+      "nanoentities": [
+        "OutsidePaymentInfo.Price",
+        "OutsidePaymentInfo.UserId",
+        "OutsidePaymentInfo.OrderId"
+      ],
+      "id": "]",
+      "name": "Service ]"
+    },
+    {
+      "nanoentities": [
+        "AssuranceTypeBean.Price",
+        "AssuranceTypeBean.Index",
+        "AssuranceTypeBean.Name"
+      ],
+      "id": "^",
+      "name": "Service ^"
+    },
+    {
+      "nanoentities": [
+        "Consign.Record",
+        "ConsignRecord.Consign",
+        "ConsignRecord.Consignee",
+        "ConsignRecord.Id",
+        "ConsignPrice.WithinPrice",
+        "Consign.Consignee",
+        "ConsignRecord.Weight",
+        "InsertConsignRecordResult.Status",
+        "Consign.IsWithin",
+        "ConsignPrice.InitialPrice",
+        "ConsignRecord.OrderId",
+        "InsertConsignRecordResult.ConsignRecord",
+        "ConsignRecord.TargetDate",
+        "ConsignPrice.InitialWeight",
+        "ConsignRecord.Phone",
+        "ConsignRecord.IsWithin",
+        "Consign.TargetDate",
+        "Consign.To",
+        "ConsignPrice.Index",
+        "ConsignPrice.Id",
+        "Consign.AccoutId",
+        "Consign.Price",
+        "ConsignRecord.To",
+        "ConsignRecord.From",
+        "Consign.From",
+        "Consign.Weight",
+        "ConsignPrice.BeyondPrice",
+        "ConsignRecord.HandleDate",
+        "Consign.HandleDate",
+        "Consign.OrderId",
+        "Consign.Id",
+        "ConsignPrice.Consigns",
+        "InsertConsignRecordResult.Message",
+        "Consign.Phone"
+      ],
+      "id": "_",
+      "name": "Service _"
+    },
+    {
+      "nanoentities": [
+        "Trip.TerminalStationName",
+        "Trip.StartStationName",
+        "Trip.StationsName",
+        "Trip.StartTime",
+        "Trip.Train",
+        "Trip.TripId",
+        "AdminTrip.Trip",
+        "Trip.Id",
+        "Trip.RouteId",
+        "Trip.EndTime",
+        "AdminTrip.Route",
+        "AdminTrip.Train",
+        "Trip.TrainName",
+        "Trip.Route"
+      ],
+      "id": "`",
+      "name": "Service `"
+    }
+  ],
+  "relations": [
+    {
+      "serviceA": "Service a",
+      "serviceB": "Service \\",
+      "sharedEntities": [
+        "Accout.DocumentNum",
+        "Accout.Id",
+        "Accout.Email",
+        "Accout.LoginId",
+        "Accout.Money",
+        "Accout.Name",
+        "Accout.Password",
+        "Accout.AccoutId",
+        "Accout.Gender",
+        "Accout.Balances",
+        "Accout.DocumentType"
+      ],
+      "direction": "OUTGOING"
+    },
+    {
+      "serviceA": "Service a",
+      "serviceB": "Service _",
+      "sharedEntities": [
+        "Consign.Record",
+        "Consign.From",
+        "Consign.Consignee",
+        "Consign.Weight",
+        "Consign.IsWithin",
+        "Consign.HandleDate",
+        "Consign.OrderId",
+        "Consign.TargetDate",
+        "Consign.Id",
+        "Consign.To",
+        "Consign.AccoutId",
+        "Consign.Phone",
+        "Consign.Price"
+      ],
+      "direction": "OUTGOING"
+    },
+    {
+      "serviceA": "Service D",
+      "serviceB": "Service N",
+      "sharedEntities": [
+        "Seat.TravelDate",
+        "Seat.Stations",
+        "Seat.DestStation",
+        "Seat.StartStation",
+        "Seat.SeatType",
+        "Seat.TrainNumber"
+      ],
+      "direction": "INCOMING"
+    }
+  ],
+  "useCaseResponsibility": {
+    "Service B": [
+      "getPriceByWeightAndRegion"
+    ],
+    "Service a": [
+      "cancelTicket",
+      "executeTicket",
+      "pay",
+      "payDifference",
+      "securityInfoCheck",
+      "preserve",
+      "rebook",
+      "getCheapestRoutes",
+      "getQuickestRoutes",
+      "distributeSeat",
+      "getTransferResult",
+      "getLeftTicketOfInterval"
+    ],
+    "Service N": [
+      "queryForTravel",
+      "getByMinStation"
+    ]
+  }
+}

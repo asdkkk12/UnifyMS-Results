@@ -1,0 +1,51 @@
+{
+  "batchId": "three-case-rerun-20261203-213012",
+  "status": "success",
+  "started": "2026-12-03T21:30:12.914773+08:00",
+  "cases": {
+    "loan": {
+      "status": "success",
+      "completedSeeds": 10,
+      "started": "2026-12-03T21:30:49.220283+08:00",
+      "finished": "2026-12-03T21:58:15.704167+08:00"
+    },
+    "library": {
+      "status": "success",
+      "completedSeeds": 10,
+      "started": "2026-12-03T21:30:49.222422+08:00",
+      "finished": "2026-12-03T22:03:03.220192+08:00"
+    },
+    "java-online-taxi": {
+      "status": "success",
+      "completedSeeds": 10,
+      "started": "2026-12-03T21:30:49.227333+08:00",
+      "finished": "2026-12-03T22:05:03.616057+08:00"
+    }
+  },
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "calibrationSeeds": [
+    11
+  ],
+  "reportedMetrics": [
+    "IFN",
+    "CHD",
+    "Instability",
+    "UCM",
+    "CMQ"
+  ],
+  "edCalculated": false,
+  "allRunsRetained": true,
+  "history": "/Users/yuanyaowu/Desktop/新实验/history/three-case-rerun-20261203-213012",
+  "finished": "2026-12-03T22:05:03.811306+08:00"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "verified",
+  "freshRuns": 10,
+  "freshCases": [
+    "cocome"
+  ],
+  "reportedMetrics": [
+    "IFN",
+    "CHD",
+    "Instability",
+    "UCM",
+    "CMQ"
+  ],
+  "newEDCalculated": false,
+  "meanAndSampleSDVerified": true,
+  "currentCaseCounts": {
+    "trainticket": 10,
+    "piggy": 10,
+    "spring": 10,
+    "light-reading": 10,
+    "loan": 10,
+    "library": 10,
+    "java-online-taxi": 10,
+    "cocome": 10
+  },
+  "other70RawHashesUnchanged": true,
+  "otherSevenSummarySectionsByteIdentical": true,
+  "visualizations": 10,
+  "batchId": "cocome-runtime-rerun-20261203-232010"
+}

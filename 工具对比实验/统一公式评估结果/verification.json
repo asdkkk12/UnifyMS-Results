@@ -1,0 +1,10 @@
+{
+  "golden_test_groups_passed": 6,
+  "saved_partitions_replayed": 104,
+  "numerical_metric_values_independently_checked": 339,
+  "cluster_relabeling_invariance_checked": 104,
+  "source_and_original_result_hash_checks": 152,
+  "original_metric_files_verified_unchanged": 27,
+  "missing_metrics_not_imputed": true,
+  "incomplete_ED_not_ranked": true
+}

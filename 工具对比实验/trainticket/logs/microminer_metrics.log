@@ -1,0 +1,9 @@
+{
+  "IFN": 4.285714285714286,
+  "UCM": 0.07304151793467566,
+  "Intra_Cohesion": 0.22582558570102582,
+  "Inter_Coupling": 0.17430776449499039,
+  "CMQ": 0.05151782120603543,
+  "microservices": 7
+}
+wrote /tmp/trainticket_20261202_01/microminer/metrics.json

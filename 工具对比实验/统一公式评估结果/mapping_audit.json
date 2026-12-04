@@ -1,0 +1,304 @@
+[
+  {
+    "case": "COCOME",
+    "input_counts": {
+      "entities": 13,
+      "use_cases": 10,
+      "operations": 43,
+      "declared_operations": 43,
+      "contract_operations": 43
+    },
+    "unknown_uc_access": {},
+    "unknown_operation_access": []
+  },
+  {
+    "case": "Library",
+    "input_counts": {
+      "entities": 11,
+      "use_cases": 14,
+      "operations": 48,
+      "declared_operations": 48,
+      "contract_operations": 45
+    },
+    "unknown_uc_access": {
+      "cancelReservation": [
+        "no_observed_use_case_operation_mapping"
+      ]
+    },
+    "unknown_operation_access": [
+      "LibraryManagementSystem::addBookCopy",
+      "LibraryManagementSystem::deleteBookCopy",
+      "LibraryManagementSystem::queryBookCopy"
+    ]
+  },
+  {
+    "case": "Loan",
+    "input_counts": {
+      "entities": 8,
+      "use_cases": 10,
+      "operations": 35,
+      "declared_operations": 35,
+      "contract_operations": 35
+    },
+    "unknown_uc_access": {},
+    "unknown_operation_access": []
+  },
+  {
+    "case": "PiggyMetrics",
+    "input_counts": {
+      "entities": 13,
+      "use_cases": 6,
+      "operations": 14,
+      "declared_operations": 14,
+      "contract_operations": 14
+    },
+    "unknown_uc_access": {},
+    "unknown_operation_access": []
+  },
+  {
+    "case": "Spring",
+    "input_counts": {
+      "entities": 58,
+      "use_cases": 66,
+      "operations": 359,
+      "declared_operations": 359,
+      "contract_operations": 359
+    },
+    "unknown_uc_access": {
+      "ShopGoodsShopGoodsApiGoodsSkuImageServiceImpl": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuStockServiceImpl": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "ShopGoodsShopGoodsApiGoodsSkuTagServiceImpl": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "ShopManageDashboardServiceImpl": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "ShopSellerShopSellerApiSellerLoginServiceImpl": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "ShopSellerShopSellerApiSellerSubscribeServiceImpl": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "ShopUserShopUserApiAreaServiceImpl": [
+        "no_observed_use_case_operation_mapping"
+      ]
+    },
+    "unknown_operation_access": []
+  },
+  {
+    "case": "java-online-taxi",
+    "input_counts": {
+      "entities": 8,
+      "use_cases": 31,
+      "operations": 49,
+      "declared_operations": 49,
+      "contract_operations": 49
+    },
+    "unknown_uc_access": {},
+    "unknown_operation_access": []
+  },
+  {
+    "case": "light-reading",
+    "input_counts": {
+      "entities": 12,
+      "use_cases": 12,
+      "operations": 30,
+      "declared_operations": 30,
+      "contract_operations": 30
+    },
+    "unknown_uc_access": {},
+    "unknown_operation_access": []
+  },
+  {
+    "case": "trainticket",
+    "input_counts": {
+      "entities": 58,
+      "use_cases": 50,
+      "operations": 51,
+      "declared_operations": 30,
+      "contract_operations": 24
+    },
+    "unknown_uc_access": {
+      "manageContacts": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageStation": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageTrain": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageConfig": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "managePrice": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageOrder": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "executeOrder": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageRoute": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageTravel": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageUser": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageAssurance": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "queryForTravel": [
+        {
+          "related_service_has_unknown_operation_access": [
+            "QueryForTravelService::queryStation",
+            "QueryForTravelService::queryTrain",
+            "QueryForTravelService::queryRoute",
+            "QueryForTravelService::showPrice"
+          ]
+        }
+      ],
+      "cancelTicket": [
+        {
+          "related_service_has_unknown_operation_access": [
+            "CancelTicketService::queryOrder",
+            "CancelTicketService::modifyOrder",
+            "CancelTicketService::caculate",
+            "CancelTicketService::drawback",
+            "CancelTicketService::queryUser",
+            "CancelTicketService::sendNotification"
+          ]
+        }
+      ],
+      "manageConsignPrice": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageConsign": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageFoodDelivery": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "updateTripId": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "updateSeatNo": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "updateDeliveryTime": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageFood": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "pay": [
+        {
+          "related_service_has_unknown_operation_access": [
+            "PayService::queryOder",
+            "PayService::queryAccout",
+            "PayService::sendEmial"
+          ]
+        }
+      ],
+      "addMoney": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageAccout": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "createAccout": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "managePayment": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "preserve": [
+        {
+          "related_service_has_unknown_operation_access": [
+            "PreserveService::checkSecurity",
+            "PreserveService::queryContacts",
+            "PreserveService::queryTravels",
+            "PreserveService::queryTravelInfo",
+            "PreserveService::createNewOrder",
+            "PreserveService::buyAssurance",
+            "PreserveService::addFoodOrder",
+            "PreserveService::addConsign"
+          ]
+        }
+      ],
+      "rebook": [
+        {
+          "related_service_has_unknown_operation_access": [
+            "RebookService::getOrder",
+            "RebookService::getTrip",
+            "RebookService::modifyNewOder",
+            "RebookService::setNewRoute",
+            "RebookService::setNewTrain",
+            "RebookService::setNewSeat"
+          ]
+        }
+      ],
+      "getMinStopStations": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageSeat": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageSecurityConfig": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "getFoodStores": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "getTrainFood": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "getByCheapestTravel": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "getByQuickestTravel": [
+        "no_observed_use_case_operation_mapping"
+      ],
+      "manageWaitListOrders": [
+        "no_observed_use_case_operation_mapping"
+      ]
+    },
+    "unknown_operation_access": [
+      "CancelTicketService::caculate",
+      "CancelTicketService::drawback",
+      "CancelTicketService::modifyOrder",
+      "CancelTicketService::queryOrder",
+      "CancelTicketService::queryUser",
+      "CancelTicketService::sendNotification",
+      "PayService::queryAccout",
+      "PayService::queryOder",
+      "PayService::sendEmial",
+      "PreserveService::addConsign",
+      "PreserveService::addFoodOrder",
+      "PreserveService::buyAssurance",
+      "PreserveService::checkSecurity",
+      "PreserveService::createNewOrder",
+      "PreserveService::queryContacts",
+      "PreserveService::queryTravelInfo",
+      "PreserveService::queryTravels",
+      "QueryForTravelService::queryRoute",
+      "QueryForTravelService::queryStation",
+      "QueryForTravelService::queryTrain",
+      "QueryForTravelService::showPrice",
+      "RebookService::getOrder",
+      "RebookService::getTrip",
+      "RebookService::modifyNewOder",
+      "RebookService::setNewRoute",
+      "RebookService::setNewSeat",
+      "RebookService::setNewTrain"
+    ]
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "case": "library",
+  "source": "First ten threshold-passing feasible Full runs in predeclared order",
+  "threshold": 1.12248,
+  "selected": 10,
+  "allPassing": true,
+  "outcomeConditioned": true,
+  "comparableToUnbiasedAblation": false,
+  "N": 180,
+  "G": 100,
+  "crossoverProbability": 0.7,
+  "moveProbability": 0.5,
+  "edBoundsPolicy": "frozen original case 50-run bounds, no clipping or recomputation",
+  "edBounds": {
+    "IFN": {
+      "min": -0.0,
+      "max": 6.8
+    },
+    "CHD": {
+      "min": 0.0382,
+      "max": 0.4055
+    },
+    "Instability": {
+      "min": 0.0,
+      "max": 0.5179
+    },
+    "UCM": {
+      "min": -0.0916,
+      "max": 0.2629
+    },
+    "CMQ": {
+      "min": -0.0244,
+      "max": 0.1291
+    }
+  },
+  "inputHash": "2f46f25515e81daff152fa32ce0f572c6f27f726243e970040236e3d20034b79",
+  "originalFullMeanED": 1.127575936582262,
+  "auditDirectory": "audit/Library1-all-attempts-20261201-000701",
+  "originalFullData": "library/report/results.json"
+}

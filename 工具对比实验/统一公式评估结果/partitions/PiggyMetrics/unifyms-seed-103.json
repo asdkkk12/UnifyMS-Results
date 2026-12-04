@@ -1,0 +1,127 @@
+{
+  "method": "unifyms",
+  "run_id": "seed-103",
+  "seed": 103,
+  "service_count": 4,
+  "owners": {
+    "entities": {
+      "AccountServiceAccount": [
+        0
+      ],
+      "AccountServiceItem": [
+        0
+      ],
+      "AccountServiceSaving": [
+        0
+      ],
+      "StatisticsServiceAccount": [
+        0
+      ],
+      "StatisticsServiceItem": [
+        0
+      ],
+      "StatisticsServiceSaving": [
+        0
+      ],
+      "StatisticsServiceDataPoint": [
+        0
+      ],
+      "StatisticsServiceItemMetric": [
+        0
+      ],
+      "AccountServiceUser": [
+        1
+      ],
+      "NotificationServiceNotificationSettings": [
+        2
+      ],
+      "NotificationServiceRecipient": [
+        2
+      ],
+      "StatisticsServiceExchangeRatesContainer": [
+        3
+      ],
+      "StatisticsServiceDataPointId": [
+        3
+      ]
+    },
+    "use_cases": {
+      "AccountServiceAccountServiceImpl": [
+        0
+      ],
+      "StatisticsServiceStatisticsServiceImpl": [
+        0
+      ],
+      "NotificationServiceEmailServiceImpl": [
+        1
+      ],
+      "NotificationServiceRecipientServiceImpl": [
+        1
+      ],
+      "NotificationServiceNotificationServiceImpl": [
+        2
+      ],
+      "StatisticsServiceExchangeRatesServiceImpl": [
+        3
+      ]
+    },
+    "operations": {
+      "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplCreate": [
+        0
+      ],
+      "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplFindByName": [
+        0
+      ],
+      "AccountServiceAccountServiceImpl::AccountServiceAccountServiceImplSaveChanges": [
+        0
+      ],
+      "NotificationServiceEmailServiceImpl::NotificationServiceEmailServiceImplSend": [
+        1
+      ],
+      "NotificationServiceNotificationServiceImpl::NotificationServiceNotificationServiceImplSendBackupNotifications": [
+        2
+      ],
+      "NotificationServiceNotificationServiceImpl::NotificationServiceNotificationServiceImplSendRemindNotifications": [
+        2
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplFindByAccountName": [
+        1
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplFindReadyToNotify": [
+        1
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplMarkNotified": [
+        1
+      ],
+      "NotificationServiceRecipientServiceImpl::NotificationServiceRecipientServiceImplSave": [
+        1
+      ],
+      "StatisticsServiceExchangeRatesServiceImpl::StatisticsServiceExchangeRatesServiceImplConvert": [
+        3
+      ],
+      "StatisticsServiceExchangeRatesServiceImpl::StatisticsServiceExchangeRatesServiceImplGetCurrentRates": [
+        3
+      ],
+      "StatisticsServiceStatisticsServiceImpl::StatisticsServiceStatisticsServiceImplFindByAccountName": [
+        0
+      ],
+      "StatisticsServiceStatisticsServiceImpl::StatisticsServiceStatisticsServiceImplSave": [
+        0
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/PiggyMetrics/unifyms/experiment/PiggyMetrics/online-jev/guidance-jev/run-jev-103.json",
+    "sha256": "7759da6ff7c97f84694c25d8383640e12405d8be0e859514e9612b869577fbd9",
+    "input_sha256": "88bcf174ce5a8d9c719dda60f8f9f3380005c52064b48bd5b213c5bb0cec7af2",
+    "saved_partition_retained": true,
+    "saved_native_metrics_reference_only": [
+      3.0,
+      0.3844,
+      0.1774,
+      0.5625,
+      0.3436
+    ],
+    "operation_ownership": "unanimous saved native UC ownership for observed UC-operation links; uncovered or split ownership remains unresolved"
+  }
+}

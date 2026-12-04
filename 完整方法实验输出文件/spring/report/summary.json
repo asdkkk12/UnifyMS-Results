@@ -1,0 +1,47 @@
+{
+  "samples": 10,
+  "seeds": [
+    101,
+    103,
+    107,
+    109,
+    113,
+    127,
+    131,
+    137,
+    139,
+    149
+  ],
+  "initialChoice": "C3",
+  "controlMode": "jev",
+  "guidanceMode": "jev",
+  "means": {
+    "IFN": 3.89444,
+    "CHD": 0.33586,
+    "CMQ": 0.04798,
+    "Instability": 0.39596,
+    "UCM": 0.08868
+  },
+  "sampleStandardDeviations": {
+    "IFN": 0.27105126698344967,
+    "CHD": 0.034788222783643956,
+    "CMQ": 0.023725925810293588,
+    "Instability": 0.029556582271222688,
+    "UCM": 0.01991742955303219
+  },
+  "meanHv": 0.24000408152362404,
+  "meanServiceCount": 31.4,
+  "meanSearchSeconds": 522.4039021917,
+  "runFiles": [
+    "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-101.json",
+    "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-103.json",
+    "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-107.json",
+    "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-109.json",
+    "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-113.json",
+    "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-127.json",
+    "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-131.json",
+    "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-137.json",
+    "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-139.json",
+    "/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/run-jev-149.json"
+  ]
+}

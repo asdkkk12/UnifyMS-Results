@@ -1,0 +1,621 @@
+{
+  "kind": "separate-unified-evaluation-bundle",
+  "version": "paper-formulas-strict-model-v1",
+  "files": [
+    {
+      "path": "evaluate.py",
+      "bytes": 11362,
+      "sha256": "36b832f8312b6448f607214a6a15485ee4326898cb3a4329717f5baef74024e4"
+    },
+    {
+      "path": "formula_policy.json",
+      "bytes": 1650,
+      "sha256": "c39a6d642f8de8471f354f5491cd5258e734da83f28780d7946d31520bac1eb2"
+    },
+    {
+      "path": "formula_reference.json",
+      "bytes": 7802,
+      "sha256": "64cb08c3d83226d76e5379c6654f4235cd87d74e9f0e7138c57cc6fe8497e07c"
+    },
+    {
+      "path": "inputs/COCOME/model.json",
+      "bytes": 18156,
+      "sha256": "cc7741dede6e88483812d285e04dcd0c62a4ecefa855a7fb99e5bca52b557b92"
+    },
+    {
+      "path": "inputs/Library/model.json",
+      "bytes": 22377,
+      "sha256": "22cf76612c9f2efc14002baecd197ae46493a5ea78d765c41684e378681bb02a"
+    },
+    {
+      "path": "inputs/Loan/model.json",
+      "bytes": 17251,
+      "sha256": "90ce9b0a6b0b95ed41d0f4961fcf0ed0d5a798867e0bf3a07164ba641ce1583e"
+    },
+    {
+      "path": "inputs/PiggyMetrics/model.json",
+      "bytes": 15303,
+      "sha256": "b1dd9e1373ce222dee18572b4cd448806a529b3bce35229e029c1046db54cd88"
+    },
+    {
+      "path": "inputs/Spring/model.json",
+      "bytes": 249086,
+      "sha256": "4a3b8c5c479579e9f204e531368afe44295c71d79b21a5dfd4532185d0a1366e"
+    },
+    {
+      "path": "inputs/java-online-taxi/model.json",
+      "bytes": 37327,
+      "sha256": "06702b4a0984fa977a23086b447f759b4887ab9286d496ade2184a3af507a90a"
+    },
+    {
+      "path": "inputs/light-reading/model.json",
+      "bytes": 26818,
+      "sha256": "9ffd73e67ac40125a4528ff00a465480e81447e5b985ae8af4d20756310820af"
+    },
+    {
+      "path": "inputs/trainticket/model.json",
+      "bytes": 49655,
+      "sha256": "56a56f8f0253b146180db35488dded31176799c67c06de982c26427a36a76537"
+    },
+    {
+      "path": "mapping_audit.json",
+      "bytes": 8485,
+      "sha256": "18558bc0eca7ed4da69629d58fcfdd03529ece3240488499180d756e1a1f285d"
+    },
+    {
+      "path": "model_parser.py",
+      "bytes": 3785,
+      "sha256": "52719451f7679addeced3e3ba8c16c53eb32bbcf587d25aa430565da9d4181ca"
+    },
+    {
+      "path": "partitions/COCOME/microminer-saved.json",
+      "bytes": 4545,
+      "sha256": "e195a93c9c539b5cc9c4d04706056bc415a57acd0d81b4c0aa06ec4ec84bc77f"
+    },
+    {
+      "path": "partitions/COCOME/monoembed-saved.json",
+      "bytes": 4480,
+      "sha256": "130a8ae9c37d9e8eb7612518ba355a7f491a031f2f60e20dfbe5f235e40255f5"
+    },
+    {
+      "path": "partitions/COCOME/servicecutter-saved.json",
+      "bytes": 4488,
+      "sha256": "35ee7886a448d91592b868a5adce786491c14155c6b50c4e33c454bd82fb490b"
+    },
+    {
+      "path": "partitions/COCOME/unifyms-seed-101.json",
+      "bytes": 2845,
+      "sha256": "68fc0dc90b5673826124dda831b7a167a262fb7320d6a9b5aeb2c9744349a72d"
+    },
+    {
+      "path": "partitions/COCOME/unifyms-seed-103.json",
+      "bytes": 2844,
+      "sha256": "a4c431c2f9f4c1940ea0b3856b9073f8f73246dcb2d61650d8bdb402af95aa7a"
+    },
+    {
+      "path": "partitions/COCOME/unifyms-seed-107.json",
+      "bytes": 2844,
+      "sha256": "6d11d90ac3b6db2fb83d82bc1185a818b4781d9d1e4f74d44e4e3164baf4a4dd"
+    },
+    {
+      "path": "partitions/COCOME/unifyms-seed-109.json",
+      "bytes": 2847,
+      "sha256": "848b25950d5b55cfd600b9d50a86a0e9d9a2ebf670db4dffd719716e7610eb7f"
+    },
+    {
+      "path": "partitions/COCOME/unifyms-seed-113.json",
+      "bytes": 2847,
+      "sha256": "6128ca09ffac0e7cf9929b19efe9a96c70eefa02d38b365d9dac7f59e376f87f"
+    },
+    {
+      "path": "partitions/COCOME/unifyms-seed-127.json",
+      "bytes": 2844,
+      "sha256": "8500b57c4644712c039ad81dba1ad7687b8dc2a712b2d6660b80bcc0ad56c353"
+    },
+    {
+      "path": "partitions/COCOME/unifyms-seed-131.json",
+      "bytes": 2848,
+      "sha256": "2cd08295161ad622e3cfd2b9782383dab7704ad95e06a64c0a0148d561c8c62d"
+    },
+    {
+      "path": "partitions/COCOME/unifyms-seed-137.json",
+      "bytes": 2846,
+      "sha256": "0153334fef00a5d477c43207a4f8652f3c751db3faf6452b7eec055f494ca241"
+    },
+    {
+      "path": "partitions/COCOME/unifyms-seed-139.json",
+      "bytes": 2850,
+      "sha256": "a1e574622ac13be762f968eff1a08c325e2849f052e1492c93df66c638c56709"
+    },
+    {
+      "path": "partitions/COCOME/unifyms-seed-149.json",
+      "bytes": 2844,
+      "sha256": "b2a798dea108959acfb9b2e11fd2e1760584fa6e7bc513ad7149fbaada7cb353"
+    },
+    {
+      "path": "partitions/Library/microminer-saved.json",
+      "bytes": 5111,
+      "sha256": "a6fc2f4caa37fff68044b8854b5de577ab793f03c390639d3d1f8e450d92472b"
+    },
+    {
+      "path": "partitions/Library/monoembed-saved.json",
+      "bytes": 5021,
+      "sha256": "2af7f36022a5497c67d7c71c1d2e54b5cad1eb05d4fa77888ffd1e583467a7d2"
+    },
+    {
+      "path": "partitions/Library/servicecutter-saved.json",
+      "bytes": 5029,
+      "sha256": "b72f5464cd8ef44925a372557669e08614ea1fe124941a9b37334653aa81da20"
+    },
+    {
+      "path": "partitions/Library/unifyms-seed-101.json",
+      "bytes": 3282,
+      "sha256": "58904b003e65b01175bdf6e3fe1a594ac4414156a3c16afda7433c8cbab488f3"
+    },
+    {
+      "path": "partitions/Library/unifyms-seed-103.json",
+      "bytes": 3282,
+      "sha256": "e9c843bce45e3c9195c25c8b357b6e28a4dea3535b204d2bb259014a129038e6"
+    },
+    {
+      "path": "partitions/Library/unifyms-seed-107.json",
+      "bytes": 3282,
+      "sha256": "d0c95f41d0998ac43edcc4ae9c55db0b9e3d982bf1cffcd29f44cc7cea22a9c0"
+    },
+    {
+      "path": "partitions/Library/unifyms-seed-109.json",
+      "bytes": 3290,
+      "sha256": "27b8cbfa6d43dd32606236d1c209c54c0b214427e9a9c5c0c19dd94e082b6ba3"
+    },
+    {
+      "path": "partitions/Library/unifyms-seed-113.json",
+      "bytes": 3282,
+      "sha256": "ea209b33441a4c823294a649c1f321dc075fa8cd2fa524eb1853493a68ad5ca2"
+    },
+    {
+      "path": "partitions/Library/unifyms-seed-127.json",
+      "bytes": 3295,
+      "sha256": "c83ca5019f349698059bab82bc68043663a44f2561e54747037e6da22d1ce4f4"
+    },
+    {
+      "path": "partitions/Library/unifyms-seed-131.json",
+      "bytes": 3281,
+      "sha256": "5be636ae8a6cc2119c82f1b31d19c835789345aca9b05947b3096c8dd2157d54"
+    },
+    {
+      "path": "partitions/Library/unifyms-seed-137.json",
+      "bytes": 3281,
+      "sha256": "e0a887a3859480b1e401a5aaaaadf86d687d43a5b409ac9b24cbac78e605f3f1"
+    },
+    {
+      "path": "partitions/Library/unifyms-seed-139.json",
+      "bytes": 3282,
+      "sha256": "80e2609ab66edf8e4897b95eaf81f26c483fa4f337c1f7e035efb7abc499bafa"
+    },
+    {
+      "path": "partitions/Library/unifyms-seed-149.json",
+      "bytes": 3282,
+      "sha256": "bb9ca5b5b22b588a0d1b30d2dcc681730c94b45d0fb08fa6d05aef935ea546b3"
+    },
+    {
+      "path": "partitions/Loan/microminer-saved.json",
+      "bytes": 4139,
+      "sha256": "f1fa541a0c13a021816036810244bb176277f8591cd902a9a8473b6295c44da3"
+    },
+    {
+      "path": "partitions/Loan/monoembed-saved.json",
+      "bytes": 4071,
+      "sha256": "73166b4737d73b7d729e4d2ae5eae2c9d5c32f24b3c62559a8bfe133d02a5f5e"
+    },
+    {
+      "path": "partitions/Loan/servicecutter-saved.json",
+      "bytes": 4079,
+      "sha256": "19a781609e3517cd4b0357f5fb6beffb46c7e7f30be9ba4f7f99b35c7f394511"
+    },
+    {
+      "path": "partitions/Loan/unifyms-seed-101.json",
+      "bytes": 3727,
+      "sha256": "0e1fca6c72e06c93cde5486e14ec44e2e99e42b4e7b3de3b27f82bde082d57c1"
+    },
+    {
+      "path": "partitions/Loan/unifyms-seed-103.json",
+      "bytes": 3727,
+      "sha256": "a4ebcccbf174bbf345ab1ecd30c269d4c792274606f7a1fd174e9a8b1eb071f5"
+    },
+    {
+      "path": "partitions/Loan/unifyms-seed-107.json",
+      "bytes": 3725,
+      "sha256": "0c16da8bbdb03fc7c68fa135ed319e45f103dedef3fa2f41609175c58659af03"
+    },
+    {
+      "path": "partitions/Loan/unifyms-seed-109.json",
+      "bytes": 3728,
+      "sha256": "e407c1cf1532f2f0b1da96c10fb214bb6425ee3721f3bd2d18bbb34ffc666f7e"
+    },
+    {
+      "path": "partitions/Loan/unifyms-seed-113.json",
+      "bytes": 3728,
+      "sha256": "2c1bd0795c3d8f8d1535af6a76cfbd92b10ab5879db083ad87596381c9e7679f"
+    },
+    {
+      "path": "partitions/Loan/unifyms-seed-127.json",
+      "bytes": 3725,
+      "sha256": "a917908246746b7766d2a9e43de135ae02affb612f7691f7278e81c399673ef8"
+    },
+    {
+      "path": "partitions/Loan/unifyms-seed-131.json",
+      "bytes": 3725,
+      "sha256": "b7817ad017cb62aacfb8b01d8a9269a13251c7b06172ca6c135273e80f7f9ac5"
+    },
+    {
+      "path": "partitions/Loan/unifyms-seed-137.json",
+      "bytes": 3725,
+      "sha256": "016500852eef4b38c9ed988fb9bdc400ee91ac4c081dbce1c90c1feff0e9d274"
+    },
+    {
+      "path": "partitions/Loan/unifyms-seed-139.json",
+      "bytes": 3727,
+      "sha256": "18ce71dac6d2d906cc8398f77e7115c0fa702e6d22f1468fa6cb067dc3387d14"
+    },
+    {
+      "path": "partitions/Loan/unifyms-seed-149.json",
+      "bytes": 3727,
+      "sha256": "7454e10d92ca7c8ba281f1fc10a7c460ef001ce81e1c603039becf3d13d84b66"
+    },
+    {
+      "path": "partitions/PiggyMetrics/microminer-saved.json",
+      "bytes": 3675,
+      "sha256": "e011dd8c311eec4ae45751f28b2093505939f9a1693d4ab6217e17c83475a95e"
+    },
+    {
+      "path": "partitions/PiggyMetrics/monoembed-saved.json",
+      "bytes": 3541,
+      "sha256": "e434f5ff71528bf9927e5f55d7f54eb35559056dd948586e219943b61b603b21"
+    },
+    {
+      "path": "partitions/PiggyMetrics/servicecutter-saved.json",
+      "bytes": 3549,
+      "sha256": "84580e9dfea9aaba0ad7785b57db9b07b70d815ce06f017ee018b97b5854233d"
+    },
+    {
+      "path": "partitions/PiggyMetrics/unifyms-seed-101.json",
+      "bytes": 3667,
+      "sha256": "d65fcaa5d339e5456a1f0ae7587176ed8459577657f5ee187291d4d57330ed1c"
+    },
+    {
+      "path": "partitions/PiggyMetrics/unifyms-seed-103.json",
+      "bytes": 3667,
+      "sha256": "8ec5eadbad5526dfc3fdda9b0ac65146ff3b5b31a9b51fe8dd82495e05521668"
+    },
+    {
+      "path": "partitions/PiggyMetrics/unifyms-seed-107.json",
+      "bytes": 3666,
+      "sha256": "10cffc471505dce69ef2ae30aa4098215f70f6200a0fd621570e9467ad99f5be"
+    },
+    {
+      "path": "partitions/PiggyMetrics/unifyms-seed-109.json",
+      "bytes": 3668,
+      "sha256": "055cb7fe459799a5a88dd89145d868449967222fb524e15b2b9eeb5debcd4af3"
+    },
+    {
+      "path": "partitions/PiggyMetrics/unifyms-seed-113.json",
+      "bytes": 3667,
+      "sha256": "932ae030d62e36317351bfdb7e54cc9f0a7211f99feb240e209802268e0b6922"
+    },
+    {
+      "path": "partitions/PiggyMetrics/unifyms-seed-127.json",
+      "bytes": 3667,
+      "sha256": "a3f6889d3142101f556f7ecf2697b6aad95cac8659d7b263cbdc155e4abb726e"
+    },
+    {
+      "path": "partitions/PiggyMetrics/unifyms-seed-131.json",
+      "bytes": 3667,
+      "sha256": "dfed81f419eede67e69ba0f23e2cc7fef6c3542a131c7ec33fd56638eaf79a1f"
+    },
+    {
+      "path": "partitions/PiggyMetrics/unifyms-seed-137.json",
+      "bytes": 3666,
+      "sha256": "41aac4f221c51bd3e84610bdc953aeb86c8301f891148618579c296968b8189c"
+    },
+    {
+      "path": "partitions/PiggyMetrics/unifyms-seed-139.json",
+      "bytes": 3667,
+      "sha256": "ac5c67b1fd8dcb2722d1598312d02c07041ed6217264ced3b8b1771eaa6cdaa6"
+    },
+    {
+      "path": "partitions/PiggyMetrics/unifyms-seed-149.json",
+      "bytes": 3667,
+      "sha256": "350f6c0add9e63a6af2c54f35c0b0b611c2328f2403358b9570c2f8b46ef559e"
+    },
+    {
+      "path": "partitions/Spring/microminer-saved.json",
+      "bytes": 53490,
+      "sha256": "a97ee1ebf5d0c915993121e1224f36ad158c1f8fabb94bde5b13fd7facc06dde"
+    },
+    {
+      "path": "partitions/Spring/monoembed-saved.json",
+      "bytes": 53660,
+      "sha256": "493ab902aaba0d97240f4c25e626b05bca358d06f79b0dbcdc178b7ea510b4d4"
+    },
+    {
+      "path": "partitions/Spring/servicecutter-saved.json",
+      "bytes": 53888,
+      "sha256": "428dfcb7a1ae1e0ca43eaf5e225fdb35deda06fa91afc489124c425d7527d672"
+    },
+    {
+      "path": "partitions/Spring/unifyms-seed-101.json",
+      "bytes": 53921,
+      "sha256": "b21f874d264e8e335bcc693904bcc00c6a5daa7de6533db36e5879089f5316aa"
+    },
+    {
+      "path": "partitions/Spring/unifyms-seed-103.json",
+      "bytes": 53967,
+      "sha256": "a08449df4b5cdb845b542a4fcef6d6c6f9c0076ea8984c20d29ae9f71e544ca7"
+    },
+    {
+      "path": "partitions/Spring/unifyms-seed-107.json",
+      "bytes": 53980,
+      "sha256": "f10e2d1e1142f6f5bf96c065b279679a1db2316cbdd5b193afa9ff640904d7fa"
+    },
+    {
+      "path": "partitions/Spring/unifyms-seed-109.json",
+      "bytes": 53914,
+      "sha256": "6a5060141e5de35650436ee09405c2fd71c13dacc413db2ddc2014b886e7b17a"
+    },
+    {
+      "path": "partitions/Spring/unifyms-seed-113.json",
+      "bytes": 53919,
+      "sha256": "a7a73627d32dfcabd41f7f1dc02750e0e0394a30e0fbe7d119d706424d1d5653"
+    },
+    {
+      "path": "partitions/Spring/unifyms-seed-127.json",
+      "bytes": 53939,
+      "sha256": "4d2d07bb83896874be02134b753db821428b03cbf8eb1ac9c119bfc71bc0d9ec"
+    },
+    {
+      "path": "partitions/Spring/unifyms-seed-131.json",
+      "bytes": 53928,
+      "sha256": "e6c3952ebd1250d65d1cf6a76711c28d0680b683af76b23770cbab6b603d056a"
+    },
+    {
+      "path": "partitions/Spring/unifyms-seed-137.json",
+      "bytes": 53945,
+      "sha256": "276ccc50af86858b3ea1e37a19eae367488f77182411e02cb2bcbc6364baeba1"
+    },
+    {
+      "path": "partitions/Spring/unifyms-seed-139.json",
+      "bytes": 53869,
+      "sha256": "9afacda7d689e0b88a3368c5cb38608449fe8def8e03a161b967466c5572d255"
+    },
+    {
+      "path": "partitions/Spring/unifyms-seed-149.json",
+      "bytes": 53923,
+      "sha256": "2cbe3f2b7e7352eca3b6b041b0d52cac97cc67359961bad79dcdc824aa5cddd2"
+    },
+    {
+      "path": "partitions/java-online-taxi/microminer-saved.json",
+      "bytes": 7974,
+      "sha256": "d907b2d5bed6ebe7c9476a0ae7cd07105b5af9f8d1456d1e2a3101a2b3e7e0c2"
+    },
+    {
+      "path": "partitions/java-online-taxi/monoembed-saved.json",
+      "bytes": 7772,
+      "sha256": "cd970e4b84682fc3ffabb8b6f762b8640877e3bfbe97488f4bcff3868b43365b"
+    },
+    {
+      "path": "partitions/java-online-taxi/servicecutter-saved.json",
+      "bytes": 7780,
+      "sha256": "79a4f0b3fa8cb05195a5e014f821e047199ab549baca1cfbf3b7165f7ff2316b"
+    },
+    {
+      "path": "partitions/java-online-taxi/unifyms-seed-101.json",
+      "bytes": 7927,
+      "sha256": "015eafef502d8c71e098ad1b18707a3bc711984cf401ae4bc3832ea6fc571033"
+    },
+    {
+      "path": "partitions/java-online-taxi/unifyms-seed-103.json",
+      "bytes": 7938,
+      "sha256": "ccb5bb94cd9b40eb623619f2f18841d991cea9710cf7048eb0cdcced0defd2ac"
+    },
+    {
+      "path": "partitions/java-online-taxi/unifyms-seed-107.json",
+      "bytes": 7926,
+      "sha256": "0ee735cce85276245abc69db434afcef6df43d5e33a9604b0be597050b53703c"
+    },
+    {
+      "path": "partitions/java-online-taxi/unifyms-seed-109.json",
+      "bytes": 7922,
+      "sha256": "2f1374c83e175933a59f1284083cd42c114c24709f439db1a7d66d77a637c32f"
+    },
+    {
+      "path": "partitions/java-online-taxi/unifyms-seed-113.json",
+      "bytes": 7925,
+      "sha256": "d760ae9bf269e4722b9cd7849eb242e55f5653e6a32859d2a11eb2e7c86cebaf"
+    },
+    {
+      "path": "partitions/java-online-taxi/unifyms-seed-127.json",
+      "bytes": 7933,
+      "sha256": "aedc9532debbcae6d80d58dc87a71f516ba2e8806af283f1efe3e90e16556b4e"
+    },
+    {
+      "path": "partitions/java-online-taxi/unifyms-seed-131.json",
+      "bytes": 7924,
+      "sha256": "cb702f182083fe8158bb6aba89eb28ceaf8b89944aeccbe4e39c7df68f0ed2bd"
+    },
+    {
+      "path": "partitions/java-online-taxi/unifyms-seed-137.json",
+      "bytes": 7920,
+      "sha256": "b1fa9822124d1a052aaf18edbd91c5371853c5d1b0aaa8d35a6876104e12dadc"
+    },
+    {
+      "path": "partitions/java-online-taxi/unifyms-seed-139.json",
+      "bytes": 7933,
+      "sha256": "547480aa115ca74241311bcbf37045a99d18de69ef9c261936fd40bdfb2fe01d"
+    },
+    {
+      "path": "partitions/java-online-taxi/unifyms-seed-149.json",
+      "bytes": 7908,
+      "sha256": "568cade376f46702857076247b185b8a6c0ec023a27c4109804b495a155c987c"
+    },
+    {
+      "path": "partitions/light-reading/microminer-saved.json",
+      "bytes": 6077,
+      "sha256": "2d02a45b63e6698b255def2d053319fc0cae6bafac7bdd6ac0582a0e9296b867"
+    },
+    {
+      "path": "partitions/light-reading/monoembed-saved.json",
+      "bytes": 5950,
+      "sha256": "6723544aa16099d9fca8a03eae1dea51d9abe639c128cae222a71ab7e5e8cd1a"
+    },
+    {
+      "path": "partitions/light-reading/servicecutter-saved.json",
+      "bytes": 5958,
+      "sha256": "c7f4bd5b0f626bf7d9ecb3a8a97059ee8156ba177349e2ac5369e868633431f9"
+    },
+    {
+      "path": "partitions/light-reading/unifyms-seed-101.json",
+      "bytes": 6079,
+      "sha256": "0122d17ecd86eafcdfa241ad33edccced0438ac573e18e842f6f7ac81092771a"
+    },
+    {
+      "path": "partitions/light-reading/unifyms-seed-103.json",
+      "bytes": 6078,
+      "sha256": "ad393930c16112434b6bec7661882a0910df93f263ac107882d0210f137b775d"
+    },
+    {
+      "path": "partitions/light-reading/unifyms-seed-107.json",
+      "bytes": 6078,
+      "sha256": "f5ad46b135753426faae19a82ad29316f0b2f8f6e7a33ab4e29d9239d529befd"
+    },
+    {
+      "path": "partitions/light-reading/unifyms-seed-109.json",
+      "bytes": 6076,
+      "sha256": "a9e1092f0abb33a49d395ac9d9c392e679ad08adbf8e6a8f994c269949328f7b"
+    },
+    {
+      "path": "partitions/light-reading/unifyms-seed-113.json",
+      "bytes": 6077,
+      "sha256": "bc840baca45382d8ecb5b52b353a32a0ff3fd2e23795fc307e4ea277b56bf473"
+    },
+    {
+      "path": "partitions/light-reading/unifyms-seed-127.json",
+      "bytes": 6076,
+      "sha256": "50b003dd108e2396610e18f6b0d5a53e1133dea2d0ca1c845150b3058b5ee3a2"
+    },
+    {
+      "path": "partitions/light-reading/unifyms-seed-131.json",
+      "bytes": 6076,
+      "sha256": "f8d62da6ab46d15a340030df3509d0ec6c1fa378123ce4b7669ac8ff86b79c0a"
+    },
+    {
+      "path": "partitions/light-reading/unifyms-seed-137.json",
+      "bytes": 6073,
+      "sha256": "7126b93eb2c05ba23147b211f43f4a731a076d510e48b8129e81965ceeca5f11"
+    },
+    {
+      "path": "partitions/light-reading/unifyms-seed-139.json",
+      "bytes": 6075,
+      "sha256": "1035dbb0830de2deeffd60f14bb9cf100f57561d7560c189df277ea1883bd47a"
+    },
+    {
+      "path": "partitions/light-reading/unifyms-seed-149.json",
+      "bytes": 6077,
+      "sha256": "a5b4d3f4d2f6374a6dadef8537a299083ed83b14aa861dd7ebcc0c8b5a51f489"
+    },
+    {
+      "path": "partitions/trainticket/microminer-saved.json",
+      "bytes": 6254,
+      "sha256": "cc694e43afd1b2fa676bcd662242132129c6bd28a3a317991a3d21c9c43029e8"
+    },
+    {
+      "path": "partitions/trainticket/monoembed-saved.json",
+      "bytes": 8079,
+      "sha256": "aa34366d3aacd0b75b9885491b1dce7b2bb50618ba22b5b916388241a7696d9f"
+    },
+    {
+      "path": "partitions/trainticket/servicecutter-saved.json",
+      "bytes": 8080,
+      "sha256": "b94fbb2bc51e4cbef219f241c2ba018cc98628b391c7cf5a082e5c0ad8d34ee2"
+    },
+    {
+      "path": "partitions/trainticket/unifyms-seed-101.json",
+      "bytes": 6819,
+      "sha256": "127a655efc55d99f71992c0824ef03b62173ce90c4636e00cf0b28f9fbec8013"
+    },
+    {
+      "path": "partitions/trainticket/unifyms-seed-103.json",
+      "bytes": 6821,
+      "sha256": "7026d44da0a82a7e578ea7927217033dc3954c16ba6043a46b090bf374ee5938"
+    },
+    {
+      "path": "partitions/trainticket/unifyms-seed-107.json",
+      "bytes": 6868,
+      "sha256": "c438bc00f16738af94dff25262c3a9787f17645744b0ec83e80b09a0238aa450"
+    },
+    {
+      "path": "partitions/trainticket/unifyms-seed-109.json",
+      "bytes": 6883,
+      "sha256": "574c6052e29fd361ad581522c6f53f4b4af0a5402bd95bafb4cbd1ad83ba95a7"
+    },
+    {
+      "path": "partitions/trainticket/unifyms-seed-113.json",
+      "bytes": 6863,
+      "sha256": "3de6d9dc92324a46582414b5e941f85fd31e9dd1e496ff251c7d2ce878948ad2"
+    },
+    {
+      "path": "partitions/trainticket/unifyms-seed-127.json",
+      "bytes": 6840,
+      "sha256": "635f9a11db96c46eb9c4ca3bf7202edb077b36c2133584854a7cefbf8a2977c8"
+    },
+    {
+      "path": "partitions/trainticket/unifyms-seed-131.json",
+      "bytes": 6873,
+      "sha256": "9ab773447349d1d24a2575105c32d27906e6cb6433c52061f3c67f76ae5a45c4"
+    },
+    {
+      "path": "partitions/trainticket/unifyms-seed-137.json",
+      "bytes": 6820,
+      "sha256": "d3778876a0d00abd716969d8694c319b7a4dd5b3c372e702811fa83e15248636"
+    },
+    {
+      "path": "partitions/trainticket/unifyms-seed-139.json",
+      "bytes": 6848,
+      "sha256": "baeca14fe7c3aa4aa543eac98e1f403bd366ed2bee6b6d307dcf5d213b976757"
+    },
+    {
+      "path": "partitions/trainticket/unifyms-seed-149.json",
+      "bytes": 6859,
+      "sha256": "f32c451f7ab7e0e66009bd6913f47645ff17a60a12a1260ca332314796a37f26"
+    },
+    {
+      "path": "results.json",
+      "bytes": 1309425,
+      "sha256": "3f8d4bd51540560995fdc5ebd4d3c80c07e18995bcc822306bedeadea4e69d2f"
+    },
+    {
+      "path": "source_manifest.json",
+      "bytes": 30140,
+      "sha256": "50c5cb6bd8cbb7b17d2a5fe7f179a4ad44cfc5a9e3c0f2aada683a01aaca25c6"
+    },
+    {
+      "path": "summary.json",
+      "bytes": 15201,
+      "sha256": "259ed0538a10a55dfb82f4f2da051f71fcda0c09412c78abe637bee626ed34a0"
+    },
+    {
+      "path": "verification.json",
+      "bytes": 351,
+      "sha256": "b740d170b6e7850a7f393b2645fe11893733bf57f1b1370a10937b7ec367294d"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 8534,
+      "sha256": "ac761cbf8c340e8881708de5cd29090771a53225e8a0f6905fea1cdd9a6f7cc2"
+    },
+    {
+      "path": "统一公式评估结果.txt",
+      "bytes": 6110,
+      "sha256": "3f50ecfe9c76cc588ea50da2e465ac26377df486b89e47ea03c1401bebc4fcf6"
+    }
+  ]
+}

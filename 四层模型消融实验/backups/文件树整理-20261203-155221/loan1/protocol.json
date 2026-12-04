@@ -1,0 +1,40 @@
+{
+  "case": "loan",
+  "source": "First ten threshold-passing feasible Full runs in predeclared order",
+  "threshold": 0.881459,
+  "selected": 10,
+  "allPassing": true,
+  "outcomeConditioned": true,
+  "comparableToUnbiasedAblation": false,
+  "N": 140,
+  "G": 100,
+  "crossoverProbability": 0.7,
+  "moveProbability": 0.5,
+  "edBoundsPolicy": "frozen original case 50-run bounds, no clipping or recomputation",
+  "edBounds": {
+    "IFN": {
+      "min": 2.8889,
+      "max": 5.0
+    },
+    "CHD": {
+      "min": 0.1986,
+      "max": 0.5778
+    },
+    "Instability": {
+      "min": 0.2381,
+      "max": 0.5133
+    },
+    "UCM": {
+      "min": -0.2073,
+      "max": 0.5086
+    },
+    "CMQ": {
+      "min": -0.1249,
+      "max": 0.9251
+    }
+  },
+  "inputHash": "d2571e3c889b921a0a10548a2f6ba554e203059de7fc08f3efa2020fd492aed5",
+  "originalFullMeanED": 0.9426403216380497,
+  "auditDirectory": "audit/loan1-all-attempts-20261201-001237",
+  "originalFullData": "loan/report/results.json"
+}

@@ -1,0 +1,250 @@
+{
+  "application": "trainticket",
+  "method": "bailian-embedding-standardscaler-affinity",
+  "is_monoembed": false,
+  "is_monoembed_variant": true,
+  "warning": "API encoder variant; not the paper's ME-llm2vec-340K reproduction.",
+  "model": "qwen3.7-text-embedding-flash",
+  "dimensions": 1024,
+  "input": "/tmp/trainticket_20261202_01/monoembed/input/typeData.json",
+  "damping": 0.8,
+  "random_state": 0,
+  "statistics_file": "/tmp/trainticket_20261202_01/monoembed/decomposition.stats.json",
+  "clusters": [
+    {
+      "cluster": 0,
+      "members": [
+        "trainticket.service.TrainticketSystem",
+        "trainticket.service.CancelTicketService",
+        "trainticket.service.PayService"
+      ],
+      "service_names": [
+        "TrainticketSystem",
+        "CancelTicketService",
+        "PayService"
+      ]
+    },
+    {
+      "cluster": 1,
+      "members": [
+        "trainticket.service.PreserveService"
+      ],
+      "service_names": [
+        "PreserveService"
+      ]
+    },
+    {
+      "cluster": 2,
+      "members": [
+        "trainticket.domain.Price",
+        "trainticket.domain.PriceInfo",
+        "trainticket.domain.PriceConfig"
+      ],
+      "service_names": [
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 3,
+      "members": [
+        "trainticket.domain.Assurance",
+        "trainticket.domain.AssuranceTypeBean",
+        "trainticket.domain.PlainAssurance",
+        "trainticket.domain.User"
+      ],
+      "service_names": [
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 4,
+      "members": [
+        "trainticket.domain.AuthDto",
+        "trainticket.domain.BasicAuthDto",
+        "trainticket.domain.TokenDto"
+      ],
+      "service_names": [
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 5,
+      "members": [
+        "trainticket.domain.GetAccountByIdInfo",
+        "trainticket.domain.GetAccountByIdResult",
+        "trainticket.domain.Accout",
+        "trainticket.domain.Contacts",
+        "trainticket.domain.Balance",
+        "trainticket.domain.Mail"
+      ],
+      "service_names": [
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 6,
+      "members": [
+        "trainticket.domain.Config",
+        "trainticket.domain.SecurityConfig"
+      ],
+      "service_names": [
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 7,
+      "members": [
+        "trainticket.domain.ConsignPrice",
+        "trainticket.domain.Consign",
+        "trainticket.domain.ConsignRecord",
+        "trainticket.domain.InsertConsignRecordResult"
+      ],
+      "service_names": [
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 8,
+      "members": [
+        "trainticket.domain.GetPriceDomain"
+      ],
+      "service_names": [
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 9,
+      "members": [
+        "trainticket.domain.Delivery",
+        "trainticket.domain.DeliveryInfo",
+        "trainticket.domain.FoodDeliveryOrder",
+        "trainticket.domain.StationFoodStore",
+        "trainticket.domain.Food",
+        "trainticket.domain.NotifyInfo"
+      ],
+      "service_names": [
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 10,
+      "members": [
+        "trainticket.service.ThirdPartyServices",
+        "trainticket.service.RebookService",
+        "trainticket.domain.GetOrderByIdInfo",
+        "trainticket.domain.OrderAlterInfo",
+        "trainticket.domain.OrderInfo",
+        "trainticket.domain.SeatInfo",
+        "trainticket.domain.TripOrderInfo",
+        "trainticket.domain.RebookInfo"
+      ],
+      "service_names": [
+        "ThirdPartyServices",
+        "RebookService",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 11,
+      "members": [
+        "trainticket.domain.Money",
+        "trainticket.domain.Payment",
+        "trainticket.domain.OutsidePaymentInfo",
+        "trainticket.domain.PaymentInfo"
+      ],
+      "service_names": [
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 12,
+      "members": [
+        "trainticket.service.QueryForTravelService",
+        "trainticket.domain.AllTripFood",
+        "trainticket.domain.Route",
+        "trainticket.domain.RouteInfo",
+        "trainticket.domain.Station",
+        "trainticket.domain.TrainFood",
+        "trainticket.domain.Train",
+        "trainticket.domain.Seat",
+        "trainticket.domain.Travel",
+        "trainticket.domain.Trip",
+        "trainticket.domain.TripId",
+        "trainticket.domain.AdminTrip",
+        "trainticket.domain.TripAllDetail",
+        "trainticket.domain.TripResponse"
+      ],
+      "service_names": [
+        "QueryForTravelService",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 13,
+      "members": [
+        "trainticket.domain.TravelAdvanceResultInfo",
+        "trainticket.domain.TransferTravelResult",
+        "trainticket.domain.TravelAdvanceResultUnit"
+      ],
+      "service_names": [
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    },
+    {
+      "cluster": 14,
+      "members": [
+        "trainticket.domain.Order",
+        "trainticket.domain.WaitListOrder",
+        "trainticket.domain.WaitListOrderVO"
+      ],
+      "service_names": [
+        "domain-model",
+        "domain-model",
+        "domain-model"
+      ]
+    }
+  ]
+}

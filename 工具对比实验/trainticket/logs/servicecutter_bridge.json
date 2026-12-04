@@ -1,0 +1,16 @@
+{
+  "command": [
+    "python3",
+    "/tmp/trainticket_20261202_01/runtime/service cutter/ServiceCutter/tools/servicecutter_result_to_metrics_input.py",
+    "--model",
+    "/tmp/trainticket_20261202_01/input/trainticket.remodel",
+    "--solver-result",
+    "/tmp/trainticket_20261202_01/servicecutter/solver_result.json",
+    "--output",
+    "/tmp/trainticket_20261202_01/servicecutter/decomposition.json"
+  ],
+  "status": "success",
+  "started_at": "2026-12-02T23:06:42.811578+08:00",
+  "returncode": 0,
+  "seconds": 0.07319283300000023
+}

@@ -1,0 +1,20 @@
+{
+  "golden_test_groups_passed": 6,
+  "saved_partitions_replayed": 104,
+  "numerical_metric_values_independently_checked": 520,
+  "cluster_relabeling_invariance_checked": 104,
+  "source_and_original_result_hash_checks": 152,
+  "original_metric_files_verified_unchanged": 27,
+  "missing_metrics_not_imputed": false,
+  "incomplete_ED_not_ranked": true,
+  "completed_summary_cells": 160,
+  "NA_before": 64,
+  "NA_after": 0,
+  "original_96_computable_cells_unchanged": true,
+  "completion_pipeline_relabeling_invariant_for_160_summary_cells": true,
+  "frozen_evidence_offline_replay_matches": true,
+  "saved_membership_score_components_reproduced": 8052,
+  "supplementary_source_hashes_verified": 71,
+  "previous_strict_bundle_unchanged": true,
+  "assumptions_explicitly_recorded": true
+}

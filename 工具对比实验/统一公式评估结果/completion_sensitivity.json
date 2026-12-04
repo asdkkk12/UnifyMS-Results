@@ -1,0 +1,2730 @@
+{
+  "cells": [
+    {
+      "case": "light-reading",
+      "method": "microminer",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 1.5833333333333333,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 1.5833333333333333,
+        "membership_alternative": 1.5833333333333333,
+        "missing_data_alternative": 1.5833333333333333
+      },
+      "scenario_min": 1.5833333333333333,
+      "scenario_max": 1.5833333333333333,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "microminer",
+      "metric": "CHD",
+      "strict_value": 0.23400077160493826,
+      "evidence_supported_value": 0.23400077160493826,
+      "completed_value": 0.23400077160493826,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.23400077160493826,
+        "membership_alternative": 0.23400077160493826,
+        "missing_data_alternative": 0.23400077160493826
+      },
+      "scenario_min": 0.23400077160493826,
+      "scenario_max": 0.23400077160493826,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "microminer",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.4861111111111111,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.4861111111111111,
+        "membership_alternative": 0.4861111111111111,
+        "missing_data_alternative": 0.4861111111111111
+      },
+      "scenario_min": 0.4861111111111111,
+      "scenario_max": 0.4861111111111111,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "microminer",
+      "metric": "UCM",
+      "strict_value": -0.18998939362795808,
+      "evidence_supported_value": -0.18998939362795808,
+      "completed_value": -0.18998939362795808,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": -0.18998939362795808,
+        "membership_alternative": -0.18998939362795808,
+        "missing_data_alternative": -0.18998939362795808
+      },
+      "scenario_min": -0.18998939362795808,
+      "scenario_max": -0.18998939362795808,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "microminer",
+      "metric": "CMQ",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.17734569521883697,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.17734569521883697,
+        "membership_alternative": 0.07606573493219454,
+        "missing_data_alternative": 0.17734569521883697
+      },
+      "scenario_min": 0.07606573493219454,
+      "scenario_max": 0.17734569521883697,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "monoembed",
+      "metric": "IFN",
+      "strict_value": 4.4,
+      "evidence_supported_value": 4.4,
+      "completed_value": 4.4,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 4.4,
+        "membership_alternative": 4.4,
+        "missing_data_alternative": 4.4
+      },
+      "scenario_min": 4.4,
+      "scenario_max": 4.4,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "monoembed",
+      "metric": "CHD",
+      "strict_value": 0.18747883597883597,
+      "evidence_supported_value": 0.18747883597883597,
+      "completed_value": 0.18747883597883597,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.18747883597883597,
+        "membership_alternative": 0.18747883597883597,
+        "missing_data_alternative": 0.18747883597883597
+      },
+      "scenario_min": 0.18747883597883597,
+      "scenario_max": 0.18747883597883597,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "monoembed",
+      "metric": "Instability",
+      "strict_value": 0.55,
+      "evidence_supported_value": 0.55,
+      "completed_value": 0.55,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.55,
+        "membership_alternative": 0.55,
+        "missing_data_alternative": 0.55
+      },
+      "scenario_min": 0.55,
+      "scenario_max": 0.55,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "monoembed",
+      "metric": "UCM",
+      "strict_value": 0.08850206140770173,
+      "evidence_supported_value": 0.08850206140770173,
+      "completed_value": 0.08850206140770173,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.08850206140770173,
+        "membership_alternative": 0.08850206140770173,
+        "missing_data_alternative": 0.08850206140770173
+      },
+      "scenario_min": 0.08850206140770173,
+      "scenario_max": 0.08850206140770173,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "monoembed",
+      "metric": "CMQ",
+      "strict_value": 0.09894215815721755,
+      "evidence_supported_value": 0.09894215815721755,
+      "completed_value": 0.09894215815721755,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.09894215815721755,
+        "membership_alternative": 0.09894215815721755,
+        "missing_data_alternative": 0.09894215815721755
+      },
+      "scenario_min": 0.09894215815721755,
+      "scenario_max": 0.09894215815721755,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "servicecutter",
+      "metric": "IFN",
+      "strict_value": 0.4,
+      "evidence_supported_value": 0.4,
+      "completed_value": 0.4,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.4,
+        "membership_alternative": 0.4,
+        "missing_data_alternative": 0.4
+      },
+      "scenario_min": 0.4,
+      "scenario_max": 0.4,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "servicecutter",
+      "metric": "CHD",
+      "strict_value": 0.05574867724867725,
+      "evidence_supported_value": 0.05574867724867725,
+      "completed_value": 0.05574867724867725,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.05574867724867725,
+        "membership_alternative": 0.05574867724867725,
+        "missing_data_alternative": 0.05574867724867725
+      },
+      "scenario_min": 0.05574867724867725,
+      "scenario_max": 0.05574867724867725,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "servicecutter",
+      "metric": "Instability",
+      "strict_value": 0.8,
+      "evidence_supported_value": 0.8,
+      "completed_value": 0.8,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.8,
+        "membership_alternative": 0.8,
+        "missing_data_alternative": 0.8
+      },
+      "scenario_min": 0.8,
+      "scenario_max": 0.8,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "servicecutter",
+      "metric": "UCM",
+      "strict_value": 0.22277809478132268,
+      "evidence_supported_value": 0.22277809478132268,
+      "completed_value": 0.22277809478132268,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.22277809478132268,
+        "membership_alternative": 0.22277809478132268,
+        "missing_data_alternative": 0.22277809478132268
+      },
+      "scenario_min": 0.22277809478132268,
+      "scenario_max": 0.22277809478132268,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "servicecutter",
+      "metric": "CMQ",
+      "strict_value": 0.050302477426297204,
+      "evidence_supported_value": 0.050302477426297204,
+      "completed_value": 0.050302477426297204,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.050302477426297204,
+        "membership_alternative": 0.050302477426297204,
+        "missing_data_alternative": 0.050302477426297204
+      },
+      "scenario_min": 0.050302477426297204,
+      "scenario_max": 0.050302477426297204,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "unifyms",
+      "metric": "IFN",
+      "strict_value": 2.904166666666667,
+      "evidence_supported_value": 2.904166666666667,
+      "completed_value": 2.904166666666667,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 2.904166666666667,
+        "membership_alternative": 2.904166666666667,
+        "missing_data_alternative": 2.904166666666667
+      },
+      "scenario_min": 2.904166666666667,
+      "scenario_max": 2.904166666666667,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "unifyms",
+      "metric": "CHD",
+      "strict_value": 0.2704937429413973,
+      "evidence_supported_value": 0.2704937429413973,
+      "completed_value": 0.2704937429413973,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.2704937429413973,
+        "membership_alternative": 0.2704937429413973,
+        "missing_data_alternative": 0.2704937429413973
+      },
+      "scenario_min": 0.2704937429413973,
+      "scenario_max": 0.2704937429413973,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "unifyms",
+      "metric": "Instability",
+      "strict_value": 0.48319940476190476,
+      "evidence_supported_value": 0.48319940476190476,
+      "completed_value": 0.48319940476190476,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.48319940476190476,
+        "membership_alternative": 0.48319940476190476,
+        "missing_data_alternative": 0.48319940476190476
+      },
+      "scenario_min": 0.48319940476190476,
+      "scenario_max": 0.48319940476190476,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "unifyms",
+      "metric": "UCM",
+      "strict_value": 0.26996401687712623,
+      "evidence_supported_value": 0.26996401687712623,
+      "completed_value": 0.26996401687712623,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.26996401687712623,
+        "membership_alternative": 0.26996401687712623,
+        "missing_data_alternative": 0.26996401687712623
+      },
+      "scenario_min": 0.26996401687712623,
+      "scenario_max": 0.26996401687712623,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "light-reading",
+      "method": "unifyms",
+      "metric": "CMQ",
+      "strict_value": 0.20945102417603434,
+      "evidence_supported_value": 0.20945102417603434,
+      "completed_value": 0.20945102417603434,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.20945102417603434,
+        "membership_alternative": 0.20945102417603434,
+        "missing_data_alternative": 0.20945102417603434
+      },
+      "scenario_min": 0.20945102417603434,
+      "scenario_max": 0.20945102417603434,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "microminer",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 2.2857142857142856,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 2.2857142857142856,
+        "membership_alternative": 3.0,
+        "missing_data_alternative": 2.2857142857142856
+      },
+      "scenario_min": 2.2857142857142856,
+      "scenario_max": 3.0,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "microminer",
+      "metric": "CHD",
+      "strict_value": 0.4520980455674333,
+      "evidence_supported_value": 0.4520980455674333,
+      "completed_value": 0.4520980455674333,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.4520980455674333,
+        "membership_alternative": 0.4520980455674333,
+        "missing_data_alternative": 0.4520980455674333
+      },
+      "scenario_min": 0.4520980455674333,
+      "scenario_max": 0.4520980455674333,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "microminer",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.47619047619047616,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.47619047619047616,
+        "membership_alternative": 0.463265306122449,
+        "missing_data_alternative": 0.47619047619047616
+      },
+      "scenario_min": 0.463265306122449,
+      "scenario_max": 0.47619047619047616,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "microminer",
+      "metric": "UCM",
+      "strict_value": 0.36635115656090916,
+      "evidence_supported_value": 0.36635115656090916,
+      "completed_value": 0.36635115656090916,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.36635115656090916,
+        "membership_alternative": 0.36635115656090916,
+        "missing_data_alternative": 0.36635115656090916
+      },
+      "scenario_min": 0.36635115656090916,
+      "scenario_max": 0.36635115656090916,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "microminer",
+      "metric": "CMQ",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.05483502360100827,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.05483502360100827,
+        "membership_alternative": 0.16573426883928805,
+        "missing_data_alternative": 0.05483502360100827
+      },
+      "scenario_min": 0.05483502360100827,
+      "scenario_max": 0.16573426883928805,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "monoembed",
+      "metric": "IFN",
+      "strict_value": 4.0,
+      "evidence_supported_value": 4.0,
+      "completed_value": 4.0,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 4.0,
+        "membership_alternative": 4.0,
+        "missing_data_alternative": 4.0
+      },
+      "scenario_min": 4.0,
+      "scenario_max": 4.0,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "monoembed",
+      "metric": "CHD",
+      "strict_value": 0.4787797954926302,
+      "evidence_supported_value": 0.4787797954926302,
+      "completed_value": 0.4787797954926302,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.4787797954926302,
+        "membership_alternative": 0.4787797954926302,
+        "missing_data_alternative": 0.4787797954926302
+      },
+      "scenario_min": 0.4787797954926302,
+      "scenario_max": 0.4787797954926302,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "monoembed",
+      "metric": "Instability",
+      "strict_value": 0.611111111111111,
+      "evidence_supported_value": 0.611111111111111,
+      "completed_value": 0.611111111111111,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.611111111111111,
+        "membership_alternative": 0.611111111111111,
+        "missing_data_alternative": 0.611111111111111
+      },
+      "scenario_min": 0.611111111111111,
+      "scenario_max": 0.611111111111111,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "monoembed",
+      "metric": "UCM",
+      "strict_value": 0.29130548517996147,
+      "evidence_supported_value": 0.29130548517996147,
+      "completed_value": 0.29130548517996147,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.29130548517996147,
+        "membership_alternative": 0.29130548517996147,
+        "missing_data_alternative": 0.29130548517996147
+      },
+      "scenario_min": 0.29130548517996147,
+      "scenario_max": 0.29130548517996147,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "monoembed",
+      "metric": "CMQ",
+      "strict_value": 0.40037740392599724,
+      "evidence_supported_value": 0.40037740392599724,
+      "completed_value": 0.40037740392599724,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.40037740392599724,
+        "membership_alternative": 0.40037740392599724,
+        "missing_data_alternative": 0.40037740392599724
+      },
+      "scenario_min": 0.40037740392599724,
+      "scenario_max": 0.40037740392599724,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "servicecutter",
+      "metric": "IFN",
+      "strict_value": 1.6,
+      "evidence_supported_value": 1.6,
+      "completed_value": 1.6,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 1.6,
+        "membership_alternative": 1.6,
+        "missing_data_alternative": 1.6
+      },
+      "scenario_min": 1.6,
+      "scenario_max": 1.6,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "servicecutter",
+      "metric": "CHD",
+      "strict_value": 0.0438639455782313,
+      "evidence_supported_value": 0.0438639455782313,
+      "completed_value": 0.0438639455782313,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.0438639455782313,
+        "membership_alternative": 0.0438639455782313,
+        "missing_data_alternative": 0.0438639455782313
+      },
+      "scenario_min": 0.0438639455782313,
+      "scenario_max": 0.0438639455782313,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "servicecutter",
+      "metric": "Instability",
+      "strict_value": 0.8,
+      "evidence_supported_value": 0.8,
+      "completed_value": 0.8,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.8,
+        "membership_alternative": 0.8,
+        "missing_data_alternative": 0.8
+      },
+      "scenario_min": 0.8,
+      "scenario_max": 0.8,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "servicecutter",
+      "metric": "UCM",
+      "strict_value": 0.21053026540166245,
+      "evidence_supported_value": 0.21053026540166245,
+      "completed_value": 0.21053026540166245,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.21053026540166245,
+        "membership_alternative": 0.21053026540166245,
+        "missing_data_alternative": 0.21053026540166245
+      },
+      "scenario_min": 0.21053026540166245,
+      "scenario_max": 0.21053026540166245,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "servicecutter",
+      "metric": "CMQ",
+      "strict_value": 0.05483502360100827,
+      "evidence_supported_value": 0.05483502360100827,
+      "completed_value": 0.05483502360100827,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.05483502360100827,
+        "membership_alternative": 0.05483502360100827,
+        "missing_data_alternative": 0.05483502360100827
+      },
+      "scenario_min": 0.05483502360100827,
+      "scenario_max": 0.05483502360100827,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "unifyms",
+      "metric": "IFN",
+      "strict_value": 3.7417857142857143,
+      "evidence_supported_value": 3.7417857142857143,
+      "completed_value": 3.7417857142857143,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 3.7417857142857143,
+        "membership_alternative": 3.7417857142857143,
+        "missing_data_alternative": 3.7417857142857143
+      },
+      "scenario_min": 3.7417857142857143,
+      "scenario_max": 3.7417857142857143,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "unifyms",
+      "metric": "CHD",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.45280104839959506,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.45280104839959506,
+        "membership_alternative": 0.45280104839959506,
+        "missing_data_alternative": 0.45280104839959506
+      },
+      "scenario_min": 0.45280104839959506,
+      "scenario_max": 0.45280104839959506,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "unifyms",
+      "metric": "Instability",
+      "strict_value": 0.4222715419501134,
+      "evidence_supported_value": 0.4222715419501134,
+      "completed_value": 0.4222715419501134,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.4222715419501134,
+        "membership_alternative": 0.4222715419501134,
+        "missing_data_alternative": 0.4222715419501134
+      },
+      "scenario_min": 0.4222715419501134,
+      "scenario_max": 0.4222715419501134,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "unifyms",
+      "metric": "UCM",
+      "strict_value": 0.40664204747311034,
+      "evidence_supported_value": 0.40664204747311034,
+      "completed_value": 0.40664204747311034,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.40664204747311034,
+        "membership_alternative": 0.40664204747311034,
+        "missing_data_alternative": 0.40664204747311034
+      },
+      "scenario_min": 0.40664204747311034,
+      "scenario_max": 0.40664204747311034,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Loan",
+      "method": "unifyms",
+      "metric": "CMQ",
+      "strict_value": 0.811732917820631,
+      "evidence_supported_value": 0.811732917820631,
+      "completed_value": 0.811732917820631,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.811732917820631,
+        "membership_alternative": 0.811732917820631,
+        "missing_data_alternative": 0.811732917820631
+      },
+      "scenario_min": 0.811732917820631,
+      "scenario_max": 0.811732917820631,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "microminer",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 2.090909090909091,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 2.090909090909091,
+        "membership_alternative": 2.0,
+        "missing_data_alternative": 2.090909090909091
+      },
+      "scenario_min": 2.0,
+      "scenario_max": 2.090909090909091,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "microminer",
+      "metric": "CHD",
+      "strict_value": 0.43041666666666667,
+      "evidence_supported_value": 0.43041666666666667,
+      "completed_value": 0.43041666666666667,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.43041666666666667,
+        "membership_alternative": 0.43041666666666667,
+        "missing_data_alternative": 0.43041666666666667
+      },
+      "scenario_min": 0.43041666666666667,
+      "scenario_max": 0.43041666666666667,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "microminer",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.6439393939393939,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.6439393939393939,
+        "membership_alternative": 0.6287878787878788,
+        "missing_data_alternative": 0.6439393939393939
+      },
+      "scenario_min": 0.6287878787878788,
+      "scenario_max": 0.6439393939393939,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "microminer",
+      "metric": "UCM",
+      "strict_value": 0.04417201289007011,
+      "evidence_supported_value": 0.04417201289007011,
+      "completed_value": 0.04417201289007011,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.04417201289007011,
+        "membership_alternative": 0.04417201289007011,
+        "missing_data_alternative": 0.04417201289007011
+      },
+      "scenario_min": 0.04417201289007011,
+      "scenario_max": 0.04417201289007011,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "microminer",
+      "metric": "CMQ",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.0327859268707483,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.0327859268707483,
+        "membership_alternative": 0.04563252470799642,
+        "missing_data_alternative": 0.0327859268707483
+      },
+      "scenario_min": 0.0327859268707483,
+      "scenario_max": 0.04563252470799642,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "monoembed",
+      "metric": "IFN",
+      "strict_value": 4.4,
+      "evidence_supported_value": 4.4,
+      "completed_value": 4.4,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 4.4,
+        "membership_alternative": 4.4,
+        "missing_data_alternative": 4.4
+      },
+      "scenario_min": 4.4,
+      "scenario_max": 4.4,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "monoembed",
+      "metric": "CHD",
+      "strict_value": 0.22447222222222224,
+      "evidence_supported_value": 0.22447222222222224,
+      "completed_value": 0.22447222222222224,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.22447222222222224,
+        "membership_alternative": 0.22447222222222224,
+        "missing_data_alternative": 0.22447222222222224
+      },
+      "scenario_min": 0.22447222222222224,
+      "scenario_max": 0.22447222222222224,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "monoembed",
+      "metric": "Instability",
+      "strict_value": 0.3944444444444445,
+      "evidence_supported_value": 0.3944444444444445,
+      "completed_value": 0.3944444444444445,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.3944444444444445,
+        "membership_alternative": 0.3944444444444445,
+        "missing_data_alternative": 0.3944444444444445
+      },
+      "scenario_min": 0.3944444444444445,
+      "scenario_max": 0.3944444444444445,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "monoembed",
+      "metric": "UCM",
+      "strict_value": 0.04417201289007011,
+      "evidence_supported_value": 0.04417201289007011,
+      "completed_value": 0.04417201289007011,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.04417201289007011,
+        "membership_alternative": 0.04417201289007011,
+        "missing_data_alternative": 0.04417201289007011
+      },
+      "scenario_min": 0.04417201289007011,
+      "scenario_max": 0.04417201289007011,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "monoembed",
+      "metric": "CMQ",
+      "strict_value": 0.12802343159486015,
+      "evidence_supported_value": 0.12802343159486015,
+      "completed_value": 0.12802343159486015,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.12802343159486015,
+        "membership_alternative": 0.12802343159486015,
+        "missing_data_alternative": 0.12802343159486015
+      },
+      "scenario_min": 0.12802343159486015,
+      "scenario_max": 0.12802343159486015,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "servicecutter",
+      "metric": "IFN",
+      "strict_value": 2.6,
+      "evidence_supported_value": 2.6,
+      "completed_value": 2.6,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 2.6,
+        "membership_alternative": 2.6,
+        "missing_data_alternative": 2.6
+      },
+      "scenario_min": 2.6,
+      "scenario_max": 2.6,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "servicecutter",
+      "metric": "CHD",
+      "strict_value": 0.01952406706327745,
+      "evidence_supported_value": 0.01952406706327745,
+      "completed_value": 0.01952406706327745,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.01952406706327745,
+        "membership_alternative": 0.01952406706327745,
+        "missing_data_alternative": 0.01952406706327745
+      },
+      "scenario_min": 0.01952406706327745,
+      "scenario_max": 0.01952406706327745,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "servicecutter",
+      "metric": "Instability",
+      "strict_value": 0.6,
+      "evidence_supported_value": 0.6,
+      "completed_value": 0.6,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.6,
+        "membership_alternative": 0.6,
+        "missing_data_alternative": 0.6
+      },
+      "scenario_min": 0.6,
+      "scenario_max": 0.6,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "servicecutter",
+      "metric": "UCM",
+      "strict_value": 0.1944106535628972,
+      "evidence_supported_value": 0.1944106535628972,
+      "completed_value": 0.1944106535628972,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.1944106535628972,
+        "membership_alternative": 0.1944106535628972,
+        "missing_data_alternative": 0.1944106535628972
+      },
+      "scenario_min": 0.1944106535628972,
+      "scenario_max": 0.1944106535628972,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "servicecutter",
+      "metric": "CMQ",
+      "strict_value": 0.002537119000533633,
+      "evidence_supported_value": 0.002537119000533633,
+      "completed_value": 0.002537119000533633,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.002537119000533633,
+        "membership_alternative": 0.002537119000533633,
+        "missing_data_alternative": 0.002537119000533633
+      },
+      "scenario_min": 0.002537119000533633,
+      "scenario_max": 0.002537119000533633,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "unifyms",
+      "metric": "IFN",
+      "strict_value": 4.093571428571429,
+      "evidence_supported_value": 4.093571428571429,
+      "completed_value": 4.093571428571429,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 4.093571428571429,
+        "membership_alternative": 4.093571428571429,
+        "missing_data_alternative": 4.093571428571429
+      },
+      "scenario_min": 4.093571428571429,
+      "scenario_max": 4.093571428571429,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "unifyms",
+      "metric": "CHD",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.29659039913480956,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.29659039913480956,
+        "membership_alternative": 0.29659039913480956,
+        "missing_data_alternative": 0.29659039913480956
+      },
+      "scenario_min": 0.29659039913480956,
+      "scenario_max": 0.29659039913480956,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "unifyms",
+      "metric": "Instability",
+      "strict_value": 0.41683477633477634,
+      "evidence_supported_value": 0.41683477633477634,
+      "completed_value": 0.41683477633477634,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.41683477633477634,
+        "membership_alternative": 0.41683477633477634,
+        "missing_data_alternative": 0.41683477633477634
+      },
+      "scenario_min": 0.41683477633477634,
+      "scenario_max": 0.41683477633477634,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "unifyms",
+      "metric": "UCM",
+      "strict_value": 0.3523953085428724,
+      "evidence_supported_value": 0.3523953085428724,
+      "completed_value": 0.3523953085428724,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.3523953085428724,
+        "membership_alternative": 0.3523953085428724,
+        "missing_data_alternative": 0.3523953085428724
+      },
+      "scenario_min": 0.3523953085428724,
+      "scenario_max": 0.3523953085428724,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "COCOME",
+      "method": "unifyms",
+      "metric": "CMQ",
+      "strict_value": 0.3368248283152045,
+      "evidence_supported_value": 0.3368248283152045,
+      "completed_value": 0.3368248283152045,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.3368248283152045,
+        "membership_alternative": 0.3368248283152045,
+        "missing_data_alternative": 0.3368248283152045
+      },
+      "scenario_min": 0.3368248283152045,
+      "scenario_max": 0.3368248283152045,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "microminer",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 3.8333333333333335,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 3.8333333333333335,
+        "membership_alternative": 3.8333333333333335,
+        "missing_data_alternative": 3.8333333333333335
+      },
+      "scenario_min": 3.8333333333333335,
+      "scenario_max": 3.8333333333333335,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "microminer",
+      "metric": "CHD",
+      "strict_value": 0.26881513548180214,
+      "evidence_supported_value": 0.26881513548180214,
+      "completed_value": 0.26881513548180214,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.26881513548180214,
+        "membership_alternative": 0.26881513548180214,
+        "missing_data_alternative": 0.26881513548180214
+      },
+      "scenario_min": 0.26881513548180214,
+      "scenario_max": 0.26881513548180214,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "microminer",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.4692460317460317,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.4692460317460317,
+        "membership_alternative": 0.3055555555555555,
+        "missing_data_alternative": 0.4692460317460317
+      },
+      "scenario_min": 0.3055555555555555,
+      "scenario_max": 0.4692460317460317,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "microminer",
+      "metric": "UCM",
+      "strict_value": -0.1784077046688018,
+      "evidence_supported_value": -0.1784077046688018,
+      "completed_value": -0.1784077046688018,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": -0.1784077046688018,
+        "membership_alternative": -0.1784077046688018,
+        "missing_data_alternative": -0.1784077046688018
+      },
+      "scenario_min": -0.1784077046688018,
+      "scenario_max": -0.1784077046688018,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "microminer",
+      "metric": "CMQ",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": -0.00243465807375582,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": -0.00243465807375582,
+        "membership_alternative": 0.08372294372294371,
+        "missing_data_alternative": -0.00243465807375582
+      },
+      "scenario_min": -0.00243465807375582,
+      "scenario_max": 0.08372294372294371,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "monoembed",
+      "metric": "IFN",
+      "strict_value": 6.25,
+      "evidence_supported_value": 6.25,
+      "completed_value": 6.25,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 6.25,
+        "membership_alternative": 6.25,
+        "missing_data_alternative": 6.25
+      },
+      "scenario_min": 6.25,
+      "scenario_max": 6.25,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "monoembed",
+      "metric": "CHD",
+      "strict_value": 0.17129163353653148,
+      "evidence_supported_value": 0.17129163353653148,
+      "completed_value": 0.17129163353653148,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.17129163353653148,
+        "membership_alternative": 0.17129163353653148,
+        "missing_data_alternative": 0.17129163353653148
+      },
+      "scenario_min": 0.17129163353653148,
+      "scenario_max": 0.17129163353653148,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "monoembed",
+      "metric": "Instability",
+      "strict_value": 0.35714285714285715,
+      "evidence_supported_value": 0.35714285714285715,
+      "completed_value": 0.35714285714285715,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.35714285714285715,
+        "membership_alternative": 0.35714285714285715,
+        "missing_data_alternative": 0.35714285714285715
+      },
+      "scenario_min": 0.35714285714285715,
+      "scenario_max": 0.35714285714285715,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "monoembed",
+      "metric": "UCM",
+      "strict_value": 0.42184180945593536,
+      "evidence_supported_value": 0.42184180945593536,
+      "completed_value": 0.42184180945593536,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.42184180945593536,
+        "membership_alternative": 0.42184180945593536,
+        "missing_data_alternative": 0.42184180945593536
+      },
+      "scenario_min": 0.42184180945593536,
+      "scenario_max": 0.42184180945593536,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "monoembed",
+      "metric": "CMQ",
+      "strict_value": 0.15475651392632522,
+      "evidence_supported_value": 0.15475651392632522,
+      "completed_value": 0.15475651392632522,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.15475651392632522,
+        "membership_alternative": 0.15475651392632522,
+        "missing_data_alternative": 0.15475651392632522
+      },
+      "scenario_min": 0.15475651392632522,
+      "scenario_max": 0.15475651392632522,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "servicecutter",
+      "metric": "IFN",
+      "strict_value": 3.0,
+      "evidence_supported_value": 3.0,
+      "completed_value": 3.0,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 3.0,
+        "membership_alternative": 3.0,
+        "missing_data_alternative": 3.0
+      },
+      "scenario_min": 3.0,
+      "scenario_max": 3.0,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "servicecutter",
+      "metric": "CHD",
+      "strict_value": 0.2418698648290485,
+      "evidence_supported_value": 0.2418698648290485,
+      "completed_value": 0.2418698648290485,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.2418698648290485,
+        "membership_alternative": 0.2418698648290485,
+        "missing_data_alternative": 0.2418698648290485
+      },
+      "scenario_min": 0.2418698648290485,
+      "scenario_max": 0.2418698648290485,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "servicecutter",
+      "metric": "Instability",
+      "strict_value": 0.4,
+      "evidence_supported_value": 0.4,
+      "completed_value": 0.4,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.4,
+        "membership_alternative": 0.4,
+        "missing_data_alternative": 0.4
+      },
+      "scenario_min": 0.4,
+      "scenario_max": 0.4,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "servicecutter",
+      "metric": "UCM",
+      "strict_value": 0.16807367183159283,
+      "evidence_supported_value": 0.16807367183159283,
+      "completed_value": 0.16807367183159283,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.16807367183159283,
+        "membership_alternative": 0.16807367183159283,
+        "missing_data_alternative": 0.16807367183159283
+      },
+      "scenario_min": 0.16807367183159283,
+      "scenario_max": 0.16807367183159283,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "servicecutter",
+      "metric": "CMQ",
+      "strict_value": -0.006837271627937382,
+      "evidence_supported_value": -0.006837271627937382,
+      "completed_value": -0.006837271627937382,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": -0.006837271627937382,
+        "membership_alternative": -0.006837271627937382,
+        "missing_data_alternative": -0.006837271627937382
+      },
+      "scenario_min": -0.006837271627937382,
+      "scenario_max": -0.006837271627937382,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "unifyms",
+      "metric": "IFN",
+      "strict_value": 3.575,
+      "evidence_supported_value": 3.575,
+      "completed_value": 3.575,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 3.575,
+        "membership_alternative": 3.575,
+        "missing_data_alternative": 3.575
+      },
+      "scenario_min": 3.575,
+      "scenario_max": 3.575,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "unifyms",
+      "metric": "CHD",
+      "strict_value": 0.38135064935064933,
+      "evidence_supported_value": 0.38135064935064933,
+      "completed_value": 0.38135064935064933,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.38135064935064933,
+        "membership_alternative": 0.38135064935064933,
+        "missing_data_alternative": 0.38135064935064933
+      },
+      "scenario_min": 0.38135064935064933,
+      "scenario_max": 0.38135064935064933,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "unifyms",
+      "metric": "Instability",
+      "strict_value": 0.6322222222222222,
+      "evidence_supported_value": 0.6322222222222222,
+      "completed_value": 0.6322222222222222,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.6322222222222222,
+        "membership_alternative": 0.6322222222222222,
+        "missing_data_alternative": 0.6322222222222222
+      },
+      "scenario_min": 0.6322222222222222,
+      "scenario_max": 0.6322222222222222,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "unifyms",
+      "metric": "UCM",
+      "strict_value": 0.3361294313450254,
+      "evidence_supported_value": 0.3361294313450254,
+      "completed_value": 0.3361294313450254,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.3361294313450254,
+        "membership_alternative": 0.3361294313450254,
+        "missing_data_alternative": 0.3361294313450254
+      },
+      "scenario_min": 0.3361294313450254,
+      "scenario_max": 0.3361294313450254,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "PiggyMetrics",
+      "method": "unifyms",
+      "metric": "CMQ",
+      "strict_value": 0.15663302909693028,
+      "evidence_supported_value": 0.15663302909693028,
+      "completed_value": 0.15663302909693028,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.15663302909693028,
+        "membership_alternative": 0.15663302909693028,
+        "missing_data_alternative": 0.15663302909693028
+      },
+      "scenario_min": 0.15663302909693028,
+      "scenario_max": 0.15663302909693028,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "microminer",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 2.7777777777777777,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 2.7777777777777777,
+        "membership_alternative": 2.111111111111111,
+        "missing_data_alternative": 2.7777777777777777
+      },
+      "scenario_min": 2.111111111111111,
+      "scenario_max": 2.7777777777777777,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "microminer",
+      "metric": "CHD",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.4910109655301963,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.4910109655301963,
+        "membership_alternative": 0.4910109655301963,
+        "missing_data_alternative": 0.4910109655301963
+      },
+      "scenario_min": 0.4910109655301963,
+      "scenario_max": 0.4910109655301963,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "microminer",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.6555555555555556,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.6555555555555556,
+        "membership_alternative": 0.671957671957672,
+        "missing_data_alternative": 0.6555555555555556
+      },
+      "scenario_min": 0.6555555555555556,
+      "scenario_max": 0.671957671957672,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "microminer",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.14172723679426472,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.14172723679426472,
+        "membership_alternative": 0.14172723679426472,
+        "missing_data_alternative": 0.14172723679426472
+      },
+      "scenario_min": 0.14172723679426472,
+      "scenario_max": 0.14172723679426472,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "microminer",
+      "metric": "CMQ",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.04952148817366209,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.04952148817366209,
+        "membership_alternative": 0.04777762731726927,
+        "missing_data_alternative": 0.04952148817366209
+      },
+      "scenario_min": 0.04777762731726927,
+      "scenario_max": 0.04952148817366209,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "monoembed",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 2.5,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 2.5,
+        "membership_alternative": 2.5,
+        "missing_data_alternative": 2.5
+      },
+      "scenario_min": 2.5,
+      "scenario_max": 2.5,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "monoembed",
+      "metric": "CHD",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.3364197271320641,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.3364197271320641,
+        "membership_alternative": 0.3364197271320641,
+        "missing_data_alternative": 0.3364197271320641
+      },
+      "scenario_min": 0.3364197271320641,
+      "scenario_max": 0.3364197271320641,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "monoembed",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.725,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.725,
+        "membership_alternative": 0.725,
+        "missing_data_alternative": 0.725
+      },
+      "scenario_min": 0.725,
+      "scenario_max": 0.725,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "monoembed",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.23307877611067962,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.23307877611067962,
+        "membership_alternative": 0.23307877611067962,
+        "missing_data_alternative": 0.23307877611067962
+      },
+      "scenario_min": 0.23307877611067962,
+      "scenario_max": 0.23307877611067962,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "monoembed",
+      "metric": "CMQ",
+      "strict_value": 0.07479689632626323,
+      "evidence_supported_value": 0.07479689632626323,
+      "completed_value": 0.07479689632626323,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.07479689632626323,
+        "membership_alternative": 0.07479689632626323,
+        "missing_data_alternative": 0.07479689632626323
+      },
+      "scenario_min": 0.07479689632626323,
+      "scenario_max": 0.07479689632626323,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "servicecutter",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 2.8,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 2.8,
+        "membership_alternative": 2.8,
+        "missing_data_alternative": 2.8
+      },
+      "scenario_min": 2.8,
+      "scenario_max": 2.8,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "servicecutter",
+      "metric": "CHD",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.03001013171225937,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.03001013171225937,
+        "membership_alternative": 0.03001013171225937,
+        "missing_data_alternative": 0.03001013171225937
+      },
+      "scenario_min": 0.03001013171225937,
+      "scenario_max": 0.03001013171225937,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "servicecutter",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.65,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.65,
+        "membership_alternative": 0.65,
+        "missing_data_alternative": 0.65
+      },
+      "scenario_min": 0.65,
+      "scenario_max": 0.65,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "servicecutter",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.26941152969954524,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.26941152969954524,
+        "membership_alternative": 0.26941152969954524,
+        "missing_data_alternative": 0.26941152969954524
+      },
+      "scenario_min": 0.26941152969954524,
+      "scenario_max": 0.26941152969954524,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "servicecutter",
+      "metric": "CMQ",
+      "strict_value": 0.08771290682870951,
+      "evidence_supported_value": 0.08771290682870951,
+      "completed_value": 0.08771290682870951,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.08771290682870951,
+        "membership_alternative": 0.08771290682870951,
+        "missing_data_alternative": 0.08771290682870951
+      },
+      "scenario_min": 0.08771290682870951,
+      "scenario_max": 0.08771290682870951,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "unifyms",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 4.033333333333333,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 4.033333333333333,
+        "membership_alternative": 4.033333333333333,
+        "missing_data_alternative": 4.033333333333333
+      },
+      "scenario_min": 4.033333333333333,
+      "scenario_max": 4.033333333333333,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "unifyms",
+      "metric": "CHD",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.32920942072322823,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.32920942072322823,
+        "membership_alternative": 0.32920942072322823,
+        "missing_data_alternative": 0.32920942072322823
+      },
+      "scenario_min": 0.32920942072322823,
+      "scenario_max": 0.32920942072322823,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "unifyms",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.5063888888888889,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.5063888888888889,
+        "membership_alternative": 0.5063888888888889,
+        "missing_data_alternative": 0.5063888888888889
+      },
+      "scenario_min": 0.5063888888888889,
+      "scenario_max": 0.5063888888888889,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "unifyms",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.13981637737694277,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.13981637737694277,
+        "membership_alternative": 0.13981637737694277,
+        "missing_data_alternative": 0.13981637737694277
+      },
+      "scenario_min": 0.13981637737694277,
+      "scenario_max": 0.13981637737694277,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Library",
+      "method": "unifyms",
+      "metric": "CMQ",
+      "strict_value": 0.13819805487136516,
+      "evidence_supported_value": 0.13819805487136516,
+      "completed_value": 0.13819805487136516,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.13819805487136516,
+        "membership_alternative": 0.13819805487136516,
+        "missing_data_alternative": 0.13819805487136516
+      },
+      "scenario_min": 0.13819805487136516,
+      "scenario_max": 0.13819805487136516,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "microminer",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.6129032258064516,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.6129032258064516,
+        "membership_alternative": 0.6129032258064516,
+        "missing_data_alternative": 0.6129032258064516
+      },
+      "scenario_min": 0.6129032258064516,
+      "scenario_max": 0.6129032258064516,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "microminer",
+      "metric": "CHD",
+      "strict_value": 0.11939964157706093,
+      "evidence_supported_value": 0.11939964157706093,
+      "completed_value": 0.11939964157706093,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.11939964157706093,
+        "membership_alternative": 0.11939964157706093,
+        "missing_data_alternative": 0.11939964157706093
+      },
+      "scenario_min": 0.11939964157706093,
+      "scenario_max": 0.11939964157706093,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "microminer",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.6774193548387096,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.6774193548387096,
+        "membership_alternative": 0.6451612903225806,
+        "missing_data_alternative": 0.6774193548387096
+      },
+      "scenario_min": 0.6451612903225806,
+      "scenario_max": 0.6774193548387096,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "microminer",
+      "metric": "UCM",
+      "strict_value": -0.054239398588300305,
+      "evidence_supported_value": -0.054239398588300305,
+      "completed_value": -0.054239398588300305,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": -0.054239398588300305,
+        "membership_alternative": -0.054239398588300305,
+        "missing_data_alternative": -0.054239398588300305
+      },
+      "scenario_min": -0.054239398588300305,
+      "scenario_max": -0.054239398588300305,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "microminer",
+      "metric": "CMQ",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": -0.06158239626904296,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": -0.06158239626904296,
+        "membership_alternative": 0.04341646772610104,
+        "missing_data_alternative": -0.06158239626904296
+      },
+      "scenario_min": -0.06158239626904296,
+      "scenario_max": 0.04341646772610104,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "monoembed",
+      "metric": "IFN",
+      "strict_value": 2.142857142857143,
+      "evidence_supported_value": 2.142857142857143,
+      "completed_value": 2.142857142857143,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 2.142857142857143,
+        "membership_alternative": 2.142857142857143,
+        "missing_data_alternative": 2.142857142857143
+      },
+      "scenario_min": 2.142857142857143,
+      "scenario_max": 2.142857142857143,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "monoembed",
+      "metric": "CHD",
+      "strict_value": 0.28133392119406103,
+      "evidence_supported_value": 0.28133392119406103,
+      "completed_value": 0.28133392119406103,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.28133392119406103,
+        "membership_alternative": 0.28133392119406103,
+        "missing_data_alternative": 0.28133392119406103
+      },
+      "scenario_min": 0.28133392119406103,
+      "scenario_max": 0.28133392119406103,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "monoembed",
+      "metric": "Instability",
+      "strict_value": 0.5714285714285714,
+      "evidence_supported_value": 0.5714285714285714,
+      "completed_value": 0.5714285714285714,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.5714285714285714,
+        "membership_alternative": 0.5714285714285714,
+        "missing_data_alternative": 0.5714285714285714
+      },
+      "scenario_min": 0.5714285714285714,
+      "scenario_max": 0.5714285714285714,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "monoembed",
+      "metric": "UCM",
+      "strict_value": 0.11542510155205626,
+      "evidence_supported_value": 0.11542510155205626,
+      "completed_value": 0.11542510155205626,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.11542510155205626,
+        "membership_alternative": 0.11542510155205626,
+        "missing_data_alternative": 0.11542510155205626
+      },
+      "scenario_min": 0.11542510155205626,
+      "scenario_max": 0.11542510155205626,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "monoembed",
+      "metric": "CMQ",
+      "strict_value": 0.03921612280216786,
+      "evidence_supported_value": 0.03921612280216786,
+      "completed_value": 0.03921612280216786,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.03921612280216786,
+        "membership_alternative": 0.03921612280216786,
+        "missing_data_alternative": 0.03921612280216786
+      },
+      "scenario_min": 0.03921612280216786,
+      "scenario_max": 0.03921612280216786,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "servicecutter",
+      "metric": "IFN",
+      "strict_value": 0.0,
+      "evidence_supported_value": 0.0,
+      "completed_value": 0.0,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.0,
+        "membership_alternative": 0.0,
+        "missing_data_alternative": 0.0
+      },
+      "scenario_min": 0.0,
+      "scenario_max": 0.0,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "servicecutter",
+      "metric": "CHD",
+      "strict_value": 0.4882517697753155,
+      "evidence_supported_value": 0.4882517697753155,
+      "completed_value": 0.4882517697753155,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.4882517697753155,
+        "membership_alternative": 0.4882517697753155,
+        "missing_data_alternative": 0.4882517697753155
+      },
+      "scenario_min": 0.4882517697753155,
+      "scenario_max": 0.4882517697753155,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "servicecutter",
+      "metric": "Instability",
+      "strict_value": 1.0,
+      "evidence_supported_value": 1.0,
+      "completed_value": 1.0,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 1.0,
+        "membership_alternative": 1.0,
+        "missing_data_alternative": 1.0
+      },
+      "scenario_min": 1.0,
+      "scenario_max": 1.0,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "servicecutter",
+      "metric": "UCM",
+      "strict_value": 0.14093784903478812,
+      "evidence_supported_value": 0.14093784903478812,
+      "completed_value": 0.14093784903478812,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.14093784903478812,
+        "membership_alternative": 0.14093784903478812,
+        "missing_data_alternative": 0.14093784903478812
+      },
+      "scenario_min": 0.14093784903478812,
+      "scenario_max": 0.14093784903478812,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "servicecutter",
+      "metric": "CMQ",
+      "strict_value": 0.04341646772610104,
+      "evidence_supported_value": 0.04341646772610104,
+      "completed_value": 0.04341646772610104,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.04341646772610104,
+        "membership_alternative": 0.04341646772610104,
+        "missing_data_alternative": 0.04341646772610104
+      },
+      "scenario_min": 0.04341646772610104,
+      "scenario_max": 0.04341646772610104,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "unifyms",
+      "metric": "IFN",
+      "strict_value": 1.3155918037071288,
+      "evidence_supported_value": 1.3155918037071288,
+      "completed_value": 1.3155918037071288,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 1.3155918037071288,
+        "membership_alternative": 1.3155918037071288,
+        "missing_data_alternative": 1.3155918037071288
+      },
+      "scenario_min": 1.3155918037071288,
+      "scenario_max": 1.3155918037071288,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "unifyms",
+      "metric": "CHD",
+      "strict_value": 0.2178266182598802,
+      "evidence_supported_value": 0.2178266182598802,
+      "completed_value": 0.2178266182598802,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.2178266182598802,
+        "membership_alternative": 0.2178266182598802,
+        "missing_data_alternative": 0.2178266182598802
+      },
+      "scenario_min": 0.2178266182598802,
+      "scenario_max": 0.2178266182598802,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "unifyms",
+      "metric": "Instability",
+      "strict_value": 0.4995906083725356,
+      "evidence_supported_value": 0.4995906083725356,
+      "completed_value": 0.4995906083725356,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.4995906083725356,
+        "membership_alternative": 0.4995906083725356,
+        "missing_data_alternative": 0.4995906083725356
+      },
+      "scenario_min": 0.4995906083725356,
+      "scenario_max": 0.4995906083725356,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "unifyms",
+      "metric": "UCM",
+      "strict_value": 0.19103099084107478,
+      "evidence_supported_value": 0.19103099084107478,
+      "completed_value": 0.19103099084107478,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.19103099084107478,
+        "membership_alternative": 0.19103099084107478,
+        "missing_data_alternative": 0.19103099084107478
+      },
+      "scenario_min": 0.19103099084107478,
+      "scenario_max": 0.19103099084107478,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "java-online-taxi",
+      "method": "unifyms",
+      "metric": "CMQ",
+      "strict_value": 0.19173819782835613,
+      "evidence_supported_value": 0.19173819782835613,
+      "completed_value": 0.19173819782835613,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.19173819782835613,
+        "membership_alternative": 0.19173819782835613,
+        "missing_data_alternative": 0.19173819782835613
+      },
+      "scenario_min": 0.19173819782835613,
+      "scenario_max": 0.19173819782835613,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "microminer",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 9.714285714285714,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 9.714285714285714,
+        "membership_alternative": 9.714285714285714,
+        "missing_data_alternative": 9.714285714285714
+      },
+      "scenario_min": 9.714285714285714,
+      "scenario_max": 9.714285714285714,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "microminer",
+      "metric": "CHD",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.013175154320987653,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.013175154320987653,
+        "membership_alternative": 0.013175154320987653,
+        "missing_data_alternative": 0.5786513447971782
+      },
+      "scenario_min": 0.013175154320987653,
+      "scenario_max": 0.5786513447971782,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "microminer",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.3873626373626374,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.3873626373626374,
+        "membership_alternative": 0.3873626373626374,
+        "missing_data_alternative": 0.3873626373626374
+      },
+      "scenario_min": 0.3873626373626374,
+      "scenario_max": 0.3873626373626374,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "microminer",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": -0.049704420607852004,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": -0.049704420607852004,
+        "membership_alternative": -0.049704420607852004,
+        "missing_data_alternative": -0.049704420607852004
+      },
+      "scenario_min": -0.049704420607852004,
+      "scenario_max": -0.049704420607852004,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "microminer",
+      "metric": "CMQ",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.02683104036015215,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.02683104036015215,
+        "membership_alternative": 0.031911448140186455,
+        "missing_data_alternative": 0.02683104036015215
+      },
+      "scenario_min": 0.02683104036015215,
+      "scenario_max": 0.031911448140186455,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "monoembed",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 3.8,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 3.8,
+        "membership_alternative": 3.8,
+        "missing_data_alternative": 3.8
+      },
+      "scenario_min": 3.8,
+      "scenario_max": 3.8,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "monoembed",
+      "metric": "CHD",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.003252049110634969,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.003252049110634969,
+        "membership_alternative": 0.003252049110634969,
+        "missing_data_alternative": 0.17448712716389486
+      },
+      "scenario_min": 0.003252049110634969,
+      "scenario_max": 0.17448712716389486,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "monoembed",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.5947089947089947,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.5947089947089947,
+        "membership_alternative": 0.5947089947089947,
+        "missing_data_alternative": 0.5947089947089947
+      },
+      "scenario_min": 0.5947089947089947,
+      "scenario_max": 0.5947089947089947,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "monoembed",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": -0.047786418518589044,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": -0.047786418518589044,
+        "membership_alternative": -0.047786418518589044,
+        "missing_data_alternative": 0.028050971386661565
+      },
+      "scenario_min": -0.047786418518589044,
+      "scenario_max": 0.028050971386661565,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "monoembed",
+      "metric": "CMQ",
+      "strict_value": 0.07514425035721559,
+      "evidence_supported_value": 0.07514425035721559,
+      "completed_value": 0.07514425035721559,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.07514425035721559,
+        "membership_alternative": 0.07514425035721559,
+        "missing_data_alternative": 0.07514425035721559
+      },
+      "scenario_min": 0.07514425035721559,
+      "scenario_max": 0.07514425035721559,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "servicecutter",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 1.7878787878787878,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 1.7878787878787878,
+        "membership_alternative": 1.7878787878787878,
+        "missing_data_alternative": 1.7878787878787878
+      },
+      "scenario_min": 1.7878787878787878,
+      "scenario_max": 1.7878787878787878,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "servicecutter",
+      "metric": "CHD",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.0006189020798786273,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.0006189020798786273,
+        "membership_alternative": 0.0006189020798786273,
+        "missing_data_alternative": 0.00557866244140754
+      },
+      "scenario_min": 0.0006189020798786273,
+      "scenario_max": 0.00557866244140754,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "servicecutter",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.6193181818181818,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.6193181818181818,
+        "membership_alternative": 0.6193181818181818,
+        "missing_data_alternative": 0.6193181818181818
+      },
+      "scenario_min": 0.6193181818181818,
+      "scenario_max": 0.6193181818181818,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "servicecutter",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.07304151793467518,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.07304151793467518,
+        "membership_alternative": 0.07304151793467518,
+        "missing_data_alternative": 0.07304151793467518
+      },
+      "scenario_min": 0.07304151793467518,
+      "scenario_max": 0.07304151793467518,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "servicecutter",
+      "metric": "CMQ",
+      "strict_value": 0.019369456755776678,
+      "evidence_supported_value": 0.019369456755776678,
+      "completed_value": 0.019369456755776678,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.019369456755776678,
+        "membership_alternative": 0.019369456755776678,
+        "missing_data_alternative": 0.019369456755776678
+      },
+      "scenario_min": 0.019369456755776678,
+      "scenario_max": 0.019369456755776678,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "unifyms",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 7.4983940620782725,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 7.4983940620782725,
+        "membership_alternative": 7.4983940620782725,
+        "missing_data_alternative": 7.4983940620782725
+      },
+      "scenario_min": 7.4983940620782725,
+      "scenario_max": 7.4983940620782725,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "unifyms",
+      "metric": "CHD",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.0964287566592604,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.0964287566592604,
+        "membership_alternative": 0.0964287566592604,
+        "missing_data_alternative": 0.18635171162543288
+      },
+      "scenario_min": 0.0964287566592604,
+      "scenario_max": 0.18635171162543288,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "unifyms",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.36134442214705376,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.36134442214705376,
+        "membership_alternative": 0.36134442214705376,
+        "missing_data_alternative": 0.36134442214705376
+      },
+      "scenario_min": 0.36134442214705376,
+      "scenario_max": 0.36134442214705376,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "unifyms",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.052219455440171966,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.052219455440171966,
+        "membership_alternative": 0.052219455440171966,
+        "missing_data_alternative": 0.052219455440171966
+      },
+      "scenario_min": 0.052219455440171966,
+      "scenario_max": 0.052219455440171966,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "trainticket",
+      "method": "unifyms",
+      "metric": "CMQ",
+      "strict_value": 0.028347385738975807,
+      "evidence_supported_value": 0.028347385738975807,
+      "completed_value": 0.028347385738975807,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.028347385738975807,
+        "membership_alternative": 0.028347385738975807,
+        "missing_data_alternative": 0.028347385738975807
+      },
+      "scenario_min": 0.028347385738975807,
+      "scenario_max": 0.028347385738975807,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "microminer",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 1.2424242424242424,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 1.2424242424242424,
+        "membership_alternative": 1.2424242424242424,
+        "missing_data_alternative": 1.2424242424242424
+      },
+      "scenario_min": 1.2424242424242424,
+      "scenario_max": 1.2424242424242424,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "microminer",
+      "metric": "CHD",
+      "strict_value": 0.3051442843219343,
+      "evidence_supported_value": 0.3051442843219343,
+      "completed_value": 0.3051442843219343,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.3051442843219343,
+        "membership_alternative": 0.3051442843219343,
+        "missing_data_alternative": 0.3051442843219343
+      },
+      "scenario_min": 0.3051442843219343,
+      "scenario_max": 0.3051442843219343,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "microminer",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.6593434343434343,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.6593434343434343,
+        "membership_alternative": 0.6388888888888888,
+        "missing_data_alternative": 0.6593434343434343
+      },
+      "scenario_min": 0.6388888888888888,
+      "scenario_max": 0.6593434343434343,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "microminer",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": -0.029331858287386787,
+      "completed_value": -0.029331858287386787,
+      "evidence_level": "supplementary_extraction_or_export_evidence",
+      "scenario_values": {
+        "main": -0.029331858287386787,
+        "membership_alternative": -0.029331858287386787,
+        "missing_data_alternative": -0.029331858287386787
+      },
+      "scenario_min": -0.029331858287386787,
+      "scenario_max": -0.029331858287386787,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "microminer",
+      "metric": "CMQ",
+      "strict_value": null,
+      "evidence_supported_value": null,
+      "completed_value": 0.10905835421693472,
+      "evidence_level": "assumption_dependent",
+      "scenario_values": {
+        "main": 0.10905835421693472,
+        "membership_alternative": 0.08862079622511743,
+        "missing_data_alternative": 0.10905835421693472
+      },
+      "scenario_min": 0.08862079622511743,
+      "scenario_max": 0.10905835421693472,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "monoembed",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": 3.761904761904762,
+      "completed_value": 3.761904761904762,
+      "evidence_level": "supplementary_extraction_or_export_evidence",
+      "scenario_values": {
+        "main": 3.761904761904762,
+        "membership_alternative": 3.761904761904762,
+        "missing_data_alternative": 3.761904761904762
+      },
+      "scenario_min": 3.761904761904762,
+      "scenario_max": 3.761904761904762,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "monoembed",
+      "metric": "CHD",
+      "strict_value": 0.17704761518125423,
+      "evidence_supported_value": 0.17704761518125423,
+      "completed_value": 0.17704761518125423,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.17704761518125423,
+        "membership_alternative": 0.17704761518125423,
+        "missing_data_alternative": 0.17704761518125423
+      },
+      "scenario_min": 0.17704761518125423,
+      "scenario_max": 0.17704761518125423,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "monoembed",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": 0.5476190476190477,
+      "completed_value": 0.5476190476190477,
+      "evidence_level": "supplementary_extraction_or_export_evidence",
+      "scenario_values": {
+        "main": 0.5476190476190477,
+        "membership_alternative": 0.5476190476190477,
+        "missing_data_alternative": 0.5476190476190477
+      },
+      "scenario_min": 0.5476190476190477,
+      "scenario_max": 0.5476190476190477,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "monoembed",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": 0.145089223131625,
+      "completed_value": 0.145089223131625,
+      "evidence_level": "supplementary_extraction_or_export_evidence",
+      "scenario_values": {
+        "main": 0.145089223131625,
+        "membership_alternative": 0.145089223131625,
+        "missing_data_alternative": 0.145089223131625
+      },
+      "scenario_min": 0.145089223131625,
+      "scenario_max": 0.145089223131625,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "monoembed",
+      "metric": "CMQ",
+      "strict_value": 0.1016807456649198,
+      "evidence_supported_value": 0.1016807456649198,
+      "completed_value": 0.1016807456649198,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.1016807456649198,
+        "membership_alternative": 0.1016807456649198,
+        "missing_data_alternative": 0.1016807456649198
+      },
+      "scenario_min": 0.1016807456649198,
+      "scenario_max": 0.1016807456649198,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "servicecutter",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": 0.5681818181818182,
+      "completed_value": 0.5681818181818182,
+      "evidence_level": "supplementary_extraction_or_export_evidence",
+      "scenario_values": {
+        "main": 0.5681818181818182,
+        "membership_alternative": 0.5681818181818182,
+        "missing_data_alternative": 0.5681818181818182
+      },
+      "scenario_min": 0.5681818181818182,
+      "scenario_max": 0.5681818181818182,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "servicecutter",
+      "metric": "CHD",
+      "strict_value": 0.25935260183490344,
+      "evidence_supported_value": 0.25935260183490344,
+      "completed_value": 0.25935260183490344,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.25935260183490344,
+        "membership_alternative": 0.25935260183490344,
+        "missing_data_alternative": 0.25935260183490344
+      },
+      "scenario_min": 0.25935260183490344,
+      "scenario_max": 0.25935260183490344,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "servicecutter",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": 0.8681818181818183,
+      "completed_value": 0.8681818181818183,
+      "evidence_level": "supplementary_extraction_or_export_evidence",
+      "scenario_values": {
+        "main": 0.8681818181818183,
+        "membership_alternative": 0.8681818181818183,
+        "missing_data_alternative": 0.8681818181818183
+      },
+      "scenario_min": 0.8681818181818183,
+      "scenario_max": 0.8681818181818183,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "servicecutter",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": 0.07636202187496097,
+      "completed_value": 0.07636202187496097,
+      "evidence_level": "supplementary_extraction_or_export_evidence",
+      "scenario_values": {
+        "main": 0.07636202187496097,
+        "membership_alternative": 0.07636202187496097,
+        "missing_data_alternative": 0.07636202187496097
+      },
+      "scenario_min": 0.07636202187496097,
+      "scenario_max": 0.07636202187496097,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "servicecutter",
+      "metric": "CMQ",
+      "strict_value": 0.048829229314653166,
+      "evidence_supported_value": 0.048829229314653166,
+      "completed_value": 0.048829229314653166,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.048829229314653166,
+        "membership_alternative": 0.048829229314653166,
+        "missing_data_alternative": 0.048829229314653166
+      },
+      "scenario_min": 0.048829229314653166,
+      "scenario_max": 0.048829229314653166,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "unifyms",
+      "metric": "IFN",
+      "strict_value": null,
+      "evidence_supported_value": 4.198943636035822,
+      "completed_value": 4.198943636035822,
+      "evidence_level": "supplementary_extraction_or_export_evidence",
+      "scenario_values": {
+        "main": 4.198943636035822,
+        "membership_alternative": 4.198943636035822,
+        "missing_data_alternative": 4.198943636035822
+      },
+      "scenario_min": 4.198943636035822,
+      "scenario_max": 4.198943636035822,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "unifyms",
+      "metric": "CHD",
+      "strict_value": 0.3463544375333196,
+      "evidence_supported_value": 0.3463544375333196,
+      "completed_value": 0.3463544375333196,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.3463544375333196,
+        "membership_alternative": 0.3463544375333196,
+        "missing_data_alternative": 0.3463544375333196
+      },
+      "scenario_min": 0.3463544375333196,
+      "scenario_max": 0.3463544375333196,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "unifyms",
+      "metric": "Instability",
+      "strict_value": null,
+      "evidence_supported_value": 0.42397601969049864,
+      "completed_value": 0.42397601969049864,
+      "evidence_level": "supplementary_extraction_or_export_evidence",
+      "scenario_values": {
+        "main": 0.42397601969049864,
+        "membership_alternative": 0.42397601969049864,
+        "missing_data_alternative": 0.42397601969049864
+      },
+      "scenario_min": 0.42397601969049864,
+      "scenario_max": 0.42397601969049864,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "unifyms",
+      "metric": "UCM",
+      "strict_value": null,
+      "evidence_supported_value": 0.07612928215441772,
+      "completed_value": 0.07612928215441772,
+      "evidence_level": "supplementary_extraction_or_export_evidence",
+      "scenario_values": {
+        "main": 0.07612928215441772,
+        "membership_alternative": 0.07612928215441772,
+        "missing_data_alternative": 0.07612928215441772
+      },
+      "scenario_min": 0.07612928215441772,
+      "scenario_max": 0.07612928215441772,
+      "scenario_range_is_not_a_confidence_interval": true
+    },
+    {
+      "case": "Spring",
+      "method": "unifyms",
+      "metric": "CMQ",
+      "strict_value": 0.0490006675991651,
+      "evidence_supported_value": 0.0490006675991651,
+      "completed_value": 0.0490006675991651,
+      "evidence_level": "original_frozen_model_computable",
+      "scenario_values": {
+        "main": 0.0490006675991651,
+        "membership_alternative": 0.0490006675991651,
+        "missing_data_alternative": 0.0490006675991651
+      },
+      "scenario_min": 0.0490006675991651,
+      "scenario_max": 0.0490006675991651,
+      "scenario_range_is_not_a_confidence_interval": true
+    }
+  ],
+  "scenario_definitions": {
+    "main": "Top-1 fuzzy hardening; unknown bodies empty; missing UC ownership largest operation cluster.",
+    "membership_alternative": "Choose first existing fuzzy member by source Service name; reverse lexical tie for unassigned top scores.",
+    "missing_data_alternative": "Use related-service observed access proxy for missing bodies; missing UC ownership largest entity cluster."
+  },
+  "no_ranking_based_policy_selection": true
+}

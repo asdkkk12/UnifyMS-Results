@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "formalRuns": 50,
+  "calibrationRuns": 5,
+  "independentlyReevaluated": 50,
+  "EDRecomputed": 50,
+  "rankingChecks": 6,
+  "sameSeedsReproducePreviousResults": true,
+  "resultDependentRetries": false
+}

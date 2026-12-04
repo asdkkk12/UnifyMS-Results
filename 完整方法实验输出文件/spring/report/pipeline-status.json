@@ -1,0 +1,15 @@
+{
+  "case": "Spring",
+  "input": "/Users/yuanyaowu/Desktop/新实验/spring/input/Spring.remodel",
+  "mode": "report",
+  "stages": [
+    {
+      "stage": "export-visualize-report",
+      "status": "success",
+      "seconds": 5.070918416
+    }
+  ],
+  "status": "success",
+  "report": "/Users/yuanyaowu/Desktop/新实验/spring/report/analysis.md",
+  "elapsedSeconds": 5.0710672919999995
+}

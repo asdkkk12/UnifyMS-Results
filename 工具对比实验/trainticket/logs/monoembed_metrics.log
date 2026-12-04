@@ -1,0 +1,9 @@
+{
+  "IFN": 2.0,
+  "UCM": 0.07304151793467566,
+  "Intra_Cohesion": 0.2705581978865853,
+  "Inter_Coupling": 0.16909352629733532,
+  "CMQ": 0.10146467158924999,
+  "microservices": 15
+}
+wrote /tmp/trainticket_20261202_01/monoembed/metrics.json

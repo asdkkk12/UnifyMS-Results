@@ -1,0 +1,292 @@
+{
+  "method": "unifyms",
+  "run_id": "seed-137",
+  "seed": 137,
+  "service_count": 14,
+  "owners": {
+    "entities": {
+      "Car": [
+        0
+      ],
+      "DriverCarBindingRelationship": [
+        1
+      ],
+      "DriverUserWorkStatus": [
+        1
+      ],
+      "PassengerUser": [
+        2
+      ],
+      "DriverUser": [
+        6
+      ],
+      "DicDistrict": [
+        9
+      ],
+      "OrderInfo": [
+        12
+      ],
+      "PriceRule": [
+        13
+      ]
+    },
+    "use_cases": {
+      "ApiBossCarService": [
+        0
+      ],
+      "ApiDriverPointService": [
+        0
+      ],
+      "ServiceDriverUserCarService": [
+        0
+      ],
+      "ApiBossDriverCarBindingRelationshipService": [
+        1
+      ],
+      "ServiceMapDicDistrictService": [
+        1
+      ],
+      "ApiBossDriverUserService": [
+        2
+      ],
+      "ServiceMapTrackClient": [
+        2
+      ],
+      "ApiDriverUserService": [
+        3
+      ],
+      "ApiDriverVerifyCodeService": [
+        3
+      ],
+      "ServiceDriverUserDriverUserService": [
+        3
+      ],
+      "ApiPassengerForecastPriceService": [
+        4
+      ],
+      "ServicePricePriceService": [
+        4
+      ],
+      "ApiPassengerOrderService": [
+        5
+      ],
+      "ApiPassengerTokenService": [
+        5
+      ],
+      "ServiceDriverUserDriverUserWorkStatusService": [
+        5
+      ],
+      "ServiceMapServiceMapService": [
+        5
+      ],
+      "ServiceOrderOrderInfoService": [
+        5
+      ],
+      "ApiPassengerUserService": [
+        6
+      ],
+      "ApiPassengerVerifyCodeService": [
+        6
+      ],
+      "ServicePassengerUserUserService": [
+        6
+      ],
+      "ServiceDriverUserDriverCarBindingRelationshipService": [
+        7
+      ],
+      "ServiceMapMapDicDistrictClient": [
+        8
+      ],
+      "ServiceMapPointService": [
+        8
+      ],
+      "ServiceMapMapDirectionClient": [
+        9
+      ],
+      "ServiceMapDirectionService": [
+        9
+      ],
+      "ServiceVerifycodeVerifyCodeService": [
+        9
+      ],
+      "ServiceMapPointClient": [
+        10
+      ],
+      "ServiceMapTrackService": [
+        10
+      ],
+      "ServiceMapServiceClient": [
+        11
+      ],
+      "ServiceMapTerminalClient": [
+        12
+      ],
+      "ServiceMapTerminalService": [
+        13
+      ]
+    },
+    "operations": {
+      "ApiBossCarService::ApiBossCarServiceAddCar": [
+        0
+      ],
+      "ApiBossDriverCarBindingRelationshipService::ApiBossDriverCarBindingRelationshipServiceBind": [
+        1
+      ],
+      "ApiBossDriverCarBindingRelationshipService::ApiBossDriverCarBindingRelationshipServiceUnbind": [
+        1
+      ],
+      "ApiBossDriverUserService::ApiBossDriverUserServiceAddDriverUser": [
+        2
+      ],
+      "ApiBossDriverUserService::ApiBossDriverUserServiceUpdateDriverUser": [
+        2
+      ],
+      "ApiDriverPointService::ApiDriverPointServiceUpload": [
+        0
+      ],
+      "ApiDriverUserService::ApiDriverUserServiceUpdateUser": [
+        3
+      ],
+      "ApiDriverVerifyCodeService::ApiDriverVerifyCodeServiceCheckAndSendVerifyCode": [
+        3
+      ],
+      "ApiDriverVerifyCodeService::ApiDriverVerifyCodeServiceVerifyCodeCheck": [
+        3
+      ],
+      "ApiPassengerForecastPriceService::ApiPassengerForecastPriceServiceForecastPrice": [
+        4
+      ],
+      "ApiPassengerOrderService::ApiPassengerOrderServiceAdd": [
+        5
+      ],
+      "ApiPassengerTokenService::ApiPassengerTokenServiceRefreshToken": [
+        5
+      ],
+      "ApiPassengerUserService::ApiPassengerUserServiceGetUserByAccessToken": [
+        6
+      ],
+      "ApiPassengerVerifyCodeService::ApiPassengerVerifyCodeServiceVerifyCodeCheck": [
+        6
+      ],
+      "ApiPassengerVerifyCodeService::ApiPassengerVerifyCodeServiceVerifyCodeGet": [
+        6
+      ],
+      "ServiceDriverUserCarService::ServiceDriverUserCarServiceAddCar": [
+        0
+      ],
+      "ServiceDriverUserCarService::ServiceDriverUserCarServiceGetCarById": [
+        0
+      ],
+      "ServiceDriverUserDriverCarBindingRelationshipService::ServiceDriverUserDriverCarBindingRelationshipServiceBind": [
+        7
+      ],
+      "ServiceDriverUserDriverCarBindingRelationshipService::ServiceDriverUserDriverCarBindingRelationshipServiceUnbind": [
+        7
+      ],
+      "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceAddDriverUser": [
+        3
+      ],
+      "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceGetDriverUserByPhone": [
+        3
+      ],
+      "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceTestGetDriverUser": [
+        3
+      ],
+      "ServiceDriverUserDriverUserService::ServiceDriverUserDriverUserServiceUpdateDriverUser": [
+        3
+      ],
+      "ServiceDriverUserDriverUserWorkStatusService::ServiceDriverUserDriverUserWorkStatusServiceChangeWorkStatus": [
+        5
+      ],
+      "ServiceMapMapDicDistrictClient::ServiceMapMapDicDistrictClientDicDistrict": [
+        8
+      ],
+      "ServiceMapMapDirectionClient::ServiceMapMapDirectionClientDirection": [
+        9
+      ],
+      "ServiceMapPointClient::ServiceMapPointClientUpload": [
+        10
+      ],
+      "ServiceMapServiceClient::ServiceMapServiceClientAdd": [
+        11
+      ],
+      "ServiceMapTerminalClient::ServiceMapTerminalClientAdd": [
+        12
+      ],
+      "ServiceMapTerminalClient::ServiceMapTerminalClientAroundsearch": [
+        12
+      ],
+      "ServiceMapTerminalClient::ServiceMapTerminalClientTrsearch": [
+        12
+      ],
+      "ServiceMapTrackClient::ServiceMapTrackClientAdd": [
+        2
+      ],
+      "ServiceMapDicDistrictService::ServiceMapDicDistrictServiceGenerateLevel": [
+        1
+      ],
+      "ServiceMapDicDistrictService::ServiceMapDicDistrictServiceInitDicDistrict": [
+        1
+      ],
+      "ServiceMapDicDistrictService::ServiceMapDicDistrictServiceInsertDicDistrict": [
+        1
+      ],
+      "ServiceMapDirectionService::ServiceMapDirectionServiceDriving": [
+        9
+      ],
+      "ServiceMapPointService::ServiceMapPointServiceUpload": [
+        8
+      ],
+      "ServiceMapServiceMapService::ServiceMapServiceMapServiceAdd": [
+        5
+      ],
+      "ServiceMapTerminalService::ServiceMapTerminalServiceAdd": [
+        13
+      ],
+      "ServiceMapTerminalService::ServiceMapTerminalServiceAroundsearch": [
+        13
+      ],
+      "ServiceMapTerminalService::ServiceMapTerminalServiceTrsearch": [
+        13
+      ],
+      "ServiceMapTrackService::ServiceMapTrackServiceAdd": [
+        10
+      ],
+      "ServiceOrderOrderInfoService::ServiceOrderOrderInfoServiceAdd": [
+        5
+      ],
+      "ServicePassengerUserUserService::ServicePassengerUserUserServiceGetUserByPhone": [
+        6
+      ],
+      "ServicePassengerUserUserService::ServicePassengerUserUserServiceLoginOrRegisterUser": [
+        6
+      ],
+      "ServicePricePriceService::ServicePricePriceServiceCalculatePrice": [
+        4
+      ],
+      "ServicePricePriceService::ServicePricePriceServiceForecastPrice": [
+        4
+      ],
+      "ServicePricePriceService::ServicePricePriceServiceGetPrice": [
+        4
+      ],
+      "ServiceVerifycodeVerifyCodeService::ServiceVerifycodeVerifyCodeServiceGenerateCode": [
+        9
+      ]
+    }
+  },
+  "provenance": {
+    "file": "/Volumes/PPLE/UnifyMS实验结果/工具对比实验/java-online-taxi/unifyms/experiment/JavaOnlineTaxi/online-jev/guidance-jev/run-jev-137.json",
+    "sha256": "ad7f6b1662c175e648ab0d56520ece9c46d1282ded751adb37c38805013372cd",
+    "input_sha256": "970acf9f42c1daed1596f693c35ee1ccaa0fd5cf0b0f7013309add7ac177e1c3",
+    "saved_partition_retained": true,
+    "saved_native_metrics_reference_only": [
+      1.2143,
+      0.2387,
+      0.1666,
+      0.3214,
+      0.1943
+    ],
+    "operation_ownership": "unanimous saved native UC ownership for observed UC-operation links; uncovered or split ownership remains unresolved"
+  }
+}

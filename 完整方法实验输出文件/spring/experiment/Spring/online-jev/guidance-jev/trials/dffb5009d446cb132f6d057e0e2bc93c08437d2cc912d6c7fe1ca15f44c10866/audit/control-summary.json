@@ -1,0 +1,20 @@
+{
+	"mode":"jev",
+	"status":"success",
+	"policyVersion":"online-novelty-gain-history-v1",
+	"promptVersion":"novelty-gain-history-choice-v2",
+	"contextHash":"c8b2db011b8817b4b0d8d45355cbef5ca8baccfe5a2d709f116fc85c2fbfd7d9",
+	"auditDirectory":"/Users/yuanyaowu/Desktop/新实验/spring/experiment/Spring/online-jev/guidance-jev/trials/dffb5009d446cb132f6d057e0e2bc93c08437d2cc912d6c7fe1ca15f44c10866/audit",
+	"observedGenerations":100,
+	"decisionCount":9,
+	"requestCount":9,
+	"fallbackCount":0,
+	"finalProbability":0.45,
+	"knownTokens":0,
+	"usageComplete":false,
+	"totalTokens":null,
+	"totalResponseMillis":7050.539252,
+	"monitoringMillis":84471.32950099999,
+	"controlMillis":7052.222123999999,
+	"auditMillis":57.99612699999997
+}

@@ -1,0 +1,11 @@
+attempt,seed,ED,thresholdPassed,MS_Num,run,originalForcedGroupsValid,IFN,CHD,CMQ,Instability,UCM,eligible,sourceAttemptRun
+2,1178958726,1.1121743312604087,True,6,seed-1178958726/run.json,True,4.8333,0.3091,0.0116,0.3946,0.2125,True,audit/Library1-all-attempts-20261201-000701/attempts/0002-seed-1178958726/run.json
+4,1857703543,1.0838747373282211,True,3,seed-1857703543/run.json,True,3.3333,0.3115,0.0209,0.3333,0.0874,True,audit/Library1-all-attempts-20261201-000701/attempts/0004-seed-1857703543/run.json
+6,251251022,1.0383070352147037,True,2,seed-251251022/run.json,True,3.0,0.4055,-0.0091,0.5,0.168,True,audit/Library1-all-attempts-20261201-000701/attempts/0006-seed-251251022/run.json
+9,1524798201,1.077010924589021,True,6,seed-1524798201/run.json,True,5.0,0.3334,0.0264,0.3519,0.2011,True,audit/Library1-all-attempts-20261201-000701/attempts/0009-seed-1524798201/run.json
+11,1332697945,1.1100087257408469,True,4,seed-1332697945/run.json,True,3.0,0.3017,-0.0184,0.4583,0.2115,True,audit/Library1-all-attempts-20261201-000701/attempts/0011-seed-1332697945/run.json
+12,1299042907,1.087947655694493,True,4,seed-1299042907/run.json,True,4.75,0.307,0.0269,0.3083,0.2171,True,audit/Library1-all-attempts-20261201-000701/attempts/0012-seed-1299042907/run.json
+13,502092591,1.1045198874953779,True,5,seed-502092591/run.json,True,5.4,0.2907,0.0402,0.46,0.1285,True,audit/Library1-all-attempts-20261201-000701/attempts/0013-seed-502092591/run.json
+15,1845517773,1.1033603442367652,True,9,seed-1845517773/run.json,True,3.7778,0.2024,0.0389,0.2574,0.2386,True,audit/Library1-all-attempts-20261201-000701/attempts/0015-seed-1845517773/run.json
+17,523976014,1.0911520065764808,True,5,seed-523976014/run.json,True,4.6,0.2946,0.0195,0.4167,0.1543,True,audit/Library1-all-attempts-20261201-000701/attempts/0017-seed-523976014/run.json
+20,2037743613,1.1122025273307867,True,4,seed-2037743613/run.json,True,4.5,0.2473,0.0172,0.4702,0.1667,True,audit/Library1-all-attempts-20261201-000701/attempts/0020-seed-2037743613/run.json

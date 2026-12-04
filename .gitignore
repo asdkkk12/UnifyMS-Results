@@ -7,3 +7,9 @@
 .DS_Store
 __pycache__/
 *.pyc
+
+# Exclude text reports and macOS metadata at every depth
+*.[tT][xX][tT]
+*.[tT][xX][tT].*
+*.[tT][xX][tT]-*
+._*

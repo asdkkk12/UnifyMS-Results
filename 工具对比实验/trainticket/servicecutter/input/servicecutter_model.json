@@ -1,0 +1,932 @@
+{
+  "name": "TRAINTICKET",
+  "entities": [
+    {
+      "name": "Price",
+      "nanoentities": [
+        "BasicPriceRate",
+        "FirstClassPriceRate",
+        "Id",
+        "Info",
+        "Route",
+        "RouteId",
+        "Train",
+        "TrainType"
+      ]
+    },
+    {
+      "name": "PriceInfo",
+      "nanoentities": [
+        "BasicPriceRate",
+        "FirstClassPriceRate",
+        "Id",
+        "Route",
+        "RouteId",
+        "Train",
+        "TrainType"
+      ]
+    },
+    {
+      "name": "Assurance",
+      "nanoentities": [
+        "AssurancetoAssuranceTypeBean",
+        "AssurancetoPlainAssurance",
+        "BelongedToUser",
+        "Id",
+        "OrderId",
+        "Type"
+      ]
+    },
+    {
+      "name": "AssuranceTypeBean",
+      "nanoentities": [
+        "Index",
+        "Name",
+        "Price"
+      ]
+    },
+    {
+      "name": "PlainAssurance",
+      "nanoentities": [
+        "Id",
+        "OrderId",
+        "TypeIndex",
+        "TypeName",
+        "TypePrice"
+      ]
+    },
+    {
+      "name": "User",
+      "nanoentities": [
+        "DocumentNum",
+        "DocumentType",
+        "Email",
+        "Gender",
+        "Own",
+        "Password",
+        "Roles",
+        "UserId",
+        "UserName"
+      ]
+    },
+    {
+      "name": "AuthDto",
+      "nanoentities": [
+        "BelongedUser",
+        "Password",
+        "UserId",
+        "Username"
+      ]
+    },
+    {
+      "name": "BasicAuthDto",
+      "nanoentities": [
+        "BelongedUser",
+        "Password",
+        "Username",
+        "VerficationCode"
+      ]
+    },
+    {
+      "name": "TokenDto",
+      "nanoentities": [
+        "BelongedUser",
+        "Token",
+        "UserId",
+        "Username"
+      ]
+    },
+    {
+      "name": "GetAccountByIdInfo",
+      "nanoentities": [
+        "Accout",
+        "AccoutId"
+      ]
+    },
+    {
+      "name": "GetAccountByIdResult",
+      "nanoentities": [
+        "Accout",
+        "Message",
+        "Status"
+      ]
+    },
+    {
+      "name": "GetOrderByIdInfo",
+      "nanoentities": [
+        "Order",
+        "OrderId"
+      ]
+    },
+    {
+      "name": "Order",
+      "nanoentities": [
+        "AccoutId",
+        "AlterInfo",
+        "BoughtData",
+        "CoachNumber",
+        "ContactsDocumentNumber",
+        "ContactsName",
+        "DocumentType",
+        "From",
+        "Id",
+        "OrderInfo",
+        "Price",
+        "SeatClass",
+        "SeatNumber",
+        "Status",
+        "To",
+        "TrainNumber",
+        "TravelDate",
+        "TravelTime"
+      ]
+    },
+    {
+      "name": "OrderAlterInfo",
+      "nanoentities": [
+        "AccoutId",
+        "LoginToken",
+        "NewOrderInfo",
+        "PreviousOrderId"
+      ]
+    },
+    {
+      "name": "OrderInfo",
+      "nanoentities": [
+        "BoughtDateEnd",
+        "BoughtDateStart",
+        "EnableBoughtDateQuery",
+        "EnableStateQuery",
+        "EnableTravelDateQuery",
+        "LoginId",
+        "Order",
+        "State",
+        "TravelDateEnd",
+        "TravelDateStart"
+      ]
+    },
+    {
+      "name": "Accout",
+      "nanoentities": [
+        "AccoutId",
+        "Balances",
+        "DocumentNum",
+        "DocumentType",
+        "Email",
+        "Gender",
+        "Id",
+        "LoginId",
+        "Money",
+        "Name",
+        "Password"
+      ]
+    },
+    {
+      "name": "Config",
+      "nanoentities": [
+        "Description",
+        "Name",
+        "Value"
+      ]
+    },
+    {
+      "name": "ConsignPrice",
+      "nanoentities": [
+        "BeyondPrice",
+        "Consigns",
+        "Id",
+        "Index",
+        "InitialPrice",
+        "InitialWeight",
+        "WithinPrice"
+      ]
+    },
+    {
+      "name": "Consign",
+      "nanoentities": [
+        "AccoutId",
+        "Consignee",
+        "From",
+        "HandleDate",
+        "Id",
+        "IsWithin",
+        "OrderId",
+        "Phone",
+        "Price",
+        "Record",
+        "TargetDate",
+        "To",
+        "Weight"
+      ]
+    },
+    {
+      "name": "ConsignRecord",
+      "nanoentities": [
+        "Consign",
+        "Consignee",
+        "From",
+        "HandleDate",
+        "Id",
+        "IsWithin",
+        "OrderId",
+        "Phone",
+        "TargetDate",
+        "To",
+        "Weight"
+      ]
+    },
+    {
+      "name": "GetPriceDomain",
+      "nanoentities": [
+        "IsWithinRegion",
+        "Weight"
+      ]
+    },
+    {
+      "name": "InsertConsignRecordResult",
+      "nanoentities": [
+        "ConsignRecord",
+        "Message",
+        "Status"
+      ]
+    },
+    {
+      "name": "Contacts",
+      "nanoentities": [
+        "AccountId",
+        "DocumentNumber",
+        "Id",
+        "Name",
+        "PhoneNumber"
+      ]
+    },
+    {
+      "name": "Delivery",
+      "nanoentities": [
+        "FoodName",
+        "Id",
+        "Info",
+        "OrderId",
+        "StationName",
+        "StoreName"
+      ]
+    },
+    {
+      "name": "DeliveryInfo",
+      "nanoentities": [
+        "Delivery",
+        "DeliveryTime",
+        "OrderId"
+      ]
+    },
+    {
+      "name": "FoodDeliveryOrder",
+      "nanoentities": [
+        "CreatedTime",
+        "DeliveryFee",
+        "DeliveryTime",
+        "Food",
+        "FoodList",
+        "Id",
+        "SeatNo",
+        "StationFoodStoreId",
+        "TripId"
+      ]
+    },
+    {
+      "name": "SeatInfo",
+      "nanoentities": [
+        "OrderId",
+        "SeatNo"
+      ]
+    },
+    {
+      "name": "StationFoodStore",
+      "nanoentities": [
+        "BusinessTime",
+        "DeliveryFee",
+        "Food",
+        "FoodList",
+        "Id",
+        "StationId",
+        "StoreName",
+        "Telephone"
+      ]
+    },
+    {
+      "name": "TripOrderInfo",
+      "nanoentities": [
+        "OrderId",
+        "TripId"
+      ]
+    },
+    {
+      "name": "AllTripFood",
+      "nanoentities": [
+        "FoodStoreList",
+        "TrainFoodList"
+      ]
+    },
+    {
+      "name": "Food",
+      "nanoentities": [
+        "FoodName",
+        "FoodType",
+        "Id",
+        "OrderId",
+        "Price",
+        "StationName",
+        "StoreName"
+      ]
+    },
+    {
+      "name": "Balance",
+      "nanoentities": [
+        "Accout",
+        "Balance",
+        "UserId"
+      ]
+    },
+    {
+      "name": "Money",
+      "nanoentities": [
+        "Id",
+        "Name",
+        "Type",
+        "UserId"
+      ]
+    },
+    {
+      "name": "Payment",
+      "nanoentities": [
+        "Id",
+        "Info",
+        "OrderId",
+        "PaymentInfo",
+        "Price",
+        "Type",
+        "UserId"
+      ]
+    },
+    {
+      "name": "OutsidePaymentInfo",
+      "nanoentities": [
+        "OrderId",
+        "Price",
+        "UserId"
+      ]
+    },
+    {
+      "name": "PaymentInfo",
+      "nanoentities": [
+        "OrderId",
+        "Payment",
+        "Price",
+        "TripId",
+        "UserId"
+      ]
+    },
+    {
+      "name": "Mail",
+      "nanoentities": [
+        "Attachment",
+        "ContentType",
+        "MailBcc",
+        "MailCc",
+        "MailContent",
+        "MailFrom",
+        "MailSubject",
+        "MailTo"
+      ]
+    },
+    {
+      "name": "NotifyInfo",
+      "nanoentities": [
+        "Email",
+        "EndPlace",
+        "Id",
+        "OrderNumber",
+        "Price",
+        "SeatClass",
+        "SeatNumber",
+        "SendStatus",
+        "StartPlace",
+        "StartTime",
+        "Time",
+        "UserName"
+      ]
+    },
+    {
+      "name": "PriceConfig",
+      "nanoentities": [
+        "BasicPriceRate",
+        "FirstClassPriceRate",
+        "Id",
+        "RouteId",
+        "TrainType"
+      ]
+    },
+    {
+      "name": "RebookInfo",
+      "nanoentities": [
+        "LoginId",
+        "OldTripId",
+        "OrderId",
+        "SeatType",
+        "Time",
+        "TripId"
+      ]
+    },
+    {
+      "name": "Route",
+      "nanoentities": [
+        "Distances",
+        "EndStation",
+        "Id",
+        "Info",
+        "StartStation",
+        "Stations"
+      ]
+    },
+    {
+      "name": "RouteInfo",
+      "nanoentities": [
+        "DistanceList",
+        "EndStation",
+        "Id",
+        "StartStation",
+        "StationList"
+      ]
+    },
+    {
+      "name": "SecurityConfig",
+      "nanoentities": [
+        "Description",
+        "Id",
+        "Name",
+        "Value"
+      ]
+    },
+    {
+      "name": "Station",
+      "nanoentities": [
+        "Id",
+        "Name",
+        "StayTime"
+      ]
+    },
+    {
+      "name": "TrainFood",
+      "nanoentities": [
+        "Food",
+        "FoodList",
+        "Id",
+        "TripId"
+      ]
+    },
+    {
+      "name": "Train",
+      "nanoentities": [
+        "AverageSpeed",
+        "ConfortClass",
+        "EconomyClass",
+        "Id",
+        "Name"
+      ]
+    },
+    {
+      "name": "Seat",
+      "nanoentities": [
+        "DestStation",
+        "SeatType",
+        "StartStation",
+        "Stations",
+        "TrainNumber",
+        "TravelDate"
+      ]
+    },
+    {
+      "name": "Travel",
+      "nanoentities": [
+        "DepartureTime",
+        "EndPlace",
+        "StartPlace",
+        "Trip"
+      ]
+    },
+    {
+      "name": "Trip",
+      "nanoentities": [
+        "EndTime",
+        "Id",
+        "Route",
+        "RouteId",
+        "StartStationName",
+        "StartTime",
+        "StationsName",
+        "TerminalStationName",
+        "Train",
+        "TrainName",
+        "TripId"
+      ]
+    },
+    {
+      "name": "TripId",
+      "nanoentities": [
+        "Number",
+        "Type"
+      ]
+    },
+    {
+      "name": "AdminTrip",
+      "nanoentities": [
+        "Route",
+        "Train",
+        "Trip"
+      ]
+    },
+    {
+      "name": "TripAllDetail",
+      "nanoentities": [
+        "Message",
+        "Status",
+        "Trip",
+        "TripResponse"
+      ]
+    },
+    {
+      "name": "TripResponse",
+      "nanoentities": [
+        "ConfortClass",
+        "EconomyClass",
+        "EndTime",
+        "PriceForConfortClass",
+        "PriceForEconomyClass",
+        "RouteId",
+        "StartStationName",
+        "StartTime",
+        "StationsName",
+        "TerminalStationName",
+        "TrainName",
+        "TripId"
+      ]
+    },
+    {
+      "name": "TravelAdvanceResultInfo",
+      "nanoentities": [
+        "EndStation",
+        "EndTime",
+        "NumberOfRestTicketFirstClass",
+        "NumberOfRestTicketSecondClass",
+        "PriceForFirstClassSeat",
+        "PriceForSecondClassSeat",
+        "Seat",
+        "StartStation",
+        "StartTime",
+        "Station",
+        "StopStations",
+        "Train",
+        "TrainTypeId",
+        "Trip",
+        "TripId"
+      ]
+    },
+    {
+      "name": "TransferTravelResult",
+      "nanoentities": [
+        "FirstSectionResult",
+        "SecondSectionResult",
+        "TripResponse"
+      ]
+    },
+    {
+      "name": "TravelAdvanceResultUnit",
+      "nanoentities": [
+        "EndStation",
+        "EndTime",
+        "NumberOfRestTicketSecondSeat",
+        "PriceForSecondClassSet",
+        "StartStation",
+        "StartTime",
+        "StopStations",
+        "TrainType",
+        "TripId"
+      ]
+    },
+    {
+      "name": "WaitListOrder",
+      "nanoentities": [
+        "AccountId",
+        "Accout",
+        "ContactsDocumentNumber",
+        "ContactsDocumentType",
+        "ContactsId",
+        "ContactsName",
+        "Id",
+        "Seat",
+        "SeatType",
+        "Train",
+        "TrainNumber",
+        "TravelTime"
+      ]
+    },
+    {
+      "name": "WaitListOrderVO",
+      "nanoentities": [
+        "Accout",
+        "AccoutId",
+        "ContactsId",
+        "From",
+        "Price",
+        "Seat",
+        "SeatType",
+        "Time",
+        "To",
+        "Trip",
+        "TripId"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "origin": "Price",
+      "destination": "Train",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Price",
+      "destination": "Route",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Price",
+      "destination": "PriceInfo",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "PriceInfo",
+      "destination": "Train",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "PriceInfo",
+      "destination": "Route",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Assurance",
+      "destination": "AssuranceTypeBean",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Assurance",
+      "destination": "PlainAssurance",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Assurance",
+      "destination": "User",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "User",
+      "destination": "Assurance",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "AuthDto",
+      "destination": "User",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "BasicAuthDto",
+      "destination": "User",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "TokenDto",
+      "destination": "User",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "GetAccountByIdInfo",
+      "destination": "Accout",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "GetAccountByIdResult",
+      "destination": "Accout",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "GetOrderByIdInfo",
+      "destination": "Order",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Order",
+      "destination": "OrderAlterInfo",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Order",
+      "destination": "OrderInfo",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "OrderAlterInfo",
+      "destination": "Order",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "OrderInfo",
+      "destination": "Order",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Accout",
+      "destination": "Balance",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "ConsignPrice",
+      "destination": "Consign",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Consign",
+      "destination": "ConsignPrice",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Consign",
+      "destination": "ConsignRecord",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "ConsignRecord",
+      "destination": "Consign",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "InsertConsignRecordResult",
+      "destination": "ConsignRecord",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Delivery",
+      "destination": "DeliveryInfo",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "DeliveryInfo",
+      "destination": "Delivery",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "FoodDeliveryOrder",
+      "destination": "Food",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "StationFoodStore",
+      "destination": "Food",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Balance",
+      "destination": "Accout",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Payment",
+      "destination": "OutsidePaymentInfo",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Payment",
+      "destination": "PaymentInfo",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "PaymentInfo",
+      "destination": "Payment",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Route",
+      "destination": "RouteInfo",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "TrainFood",
+      "destination": "Food",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Seat",
+      "destination": "Station",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Travel",
+      "destination": "Trip",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Trip",
+      "destination": "TripId",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Trip",
+      "destination": "Train",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "Trip",
+      "destination": "Route",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "AdminTrip",
+      "destination": "Trip",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "AdminTrip",
+      "destination": "Train",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "TripAllDetail",
+      "destination": "TripResponse",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "TripAllDetail",
+      "destination": "Trip",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "TripResponse",
+      "destination": "TripId",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "TravelAdvanceResultInfo",
+      "destination": "Trip",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "TravelAdvanceResultInfo",
+      "destination": "Train",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "TravelAdvanceResultInfo",
+      "destination": "Station",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "TravelAdvanceResultInfo",
+      "destination": "Seat",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "TransferTravelResult",
+      "destination": "TripResponse",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "WaitListOrder",
+      "destination": "Accout",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "WaitListOrder",
+      "destination": "Train",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "WaitListOrder",
+      "destination": "Seat",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "WaitListOrderVO",
+      "destination": "Trip",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "WaitListOrderVO",
+      "destination": "Accout",
+      "type": "AGGREGATION"
+    },
+    {
+      "origin": "WaitListOrderVO",
+      "destination": "Seat",
+      "type": "AGGREGATION"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "purpose": "Pre-disclosed alternative operation-domain diagnostics, no best-result selection. Primary remains the explicit 51-operation union. Other completions and formula directions unchanged.",
+  "variants": [
+    {
+      "policy": "declared_only_30",
+      "operation_count": 30,
+      "summary": [
+        {
+          "method": "microminer",
+          "MS_Num": 7,
+          "IFN": 9.0,
+          "CHD": 0.0,
+          "Instability": 0.28815628815628813,
+          "UCM": 0.011935523029258377,
+          "CMQ": -0.002929839600878996,
+          "ED": 1.8043725158490123,
+          "rank": 4
+        },
+        {
+          "method": "monoembed",
+          "MS_Num": 15,
+          "IFN": 3.8,
+          "CHD": 0.0,
+          "Instability": 0.5947089947089947,
+          "UCM": -0.047786418518589044,
+          "CMQ": 0.07983496817325145,
+          "ED": 1.0408451049452934,
+          "rank": 2
+        },
+        {
+          "method": "servicecutter",
+          "MS_Num": 33,
+          "IFN": 1.7878787878787878,
+          "CHD": 0.0,
+          "Instability": 0.6193181818181818,
+          "UCM": 0.07304151793467518,
+          "CMQ": 0.019430238589273674,
+          "ED": 0.7298359194988465,
+          "rank": 1
+        },
+        {
+          "method": "unifyms",
+          "MS_Num": 13.8,
+          "IFN": 7.4474685110211425,
+          "CHD": 0.0,
+          "Instability": 0.3620511011330849,
+          "UCM": 0.052219455440171966,
+          "CMQ": 0.02696762948331219,
+          "ED": 1.2872604090163808,
+          "rank": 3
+        }
+      ],
+      "ranking": [
+        "servicecutter",
+        "monoembed",
+        "unifyms",
+        "microminer"
+      ]
+    },
+    {
+      "policy": "contract_only_24",
+      "operation_count": 24,
+      "summary": [
+        {
+          "method": "microminer",
+          "MS_Num": 7,
+          "IFN": 9.0,
+          "CHD": 0.013175154320987653,
+          "Instability": 0.28815628815628813,
+          "UCM": 0.011935523029258377,
+          "CMQ": -0.002929839600878996,
+          "ED": 2.0084867102325528,
+          "rank": 4
+        },
+        {
+          "method": "monoembed",
+          "MS_Num": 15,
+          "IFN": 3.8,
+          "CHD": 0.006148405349794239,
+          "Instability": 0.5947089947089947,
+          "UCM": -0.047786418518589044,
+          "CMQ": 0.07983496817325145,
+          "ED": 1.417280375131507,
+          "rank": 3
+        },
+        {
+          "method": "servicecutter",
+          "MS_Num": 33,
+          "IFN": 1.7878787878787878,
+          "CHD": 0.0027947297044519266,
+          "Instability": 0.6193181818181818,
+          "UCM": 0.07304151793467518,
+          "CMQ": 0.019430238589273674,
+          "ED": 1.2380066515938946,
+          "rank": 1
+        },
+        {
+          "method": "unifyms",
+          "MS_Num": 13.8,
+          "IFN": 7.4474685110211425,
+          "CHD": 0.09090608955445525,
+          "Instability": 0.3620511011330849,
+          "UCM": 0.052219455440171966,
+          "CMQ": 0.02696762948331219,
+          "ED": 1.2872604090163808,
+          "rank": 2
+        }
+      ],
+      "ranking": [
+        "servicecutter",
+        "unifyms",
+        "monoembed",
+        "microminer"
+      ]
+    }
+  ]
+}

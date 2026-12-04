@@ -170,5 +170,47 @@
         }
       ]
     }
+  },
+  "ucm_revision": {
+    "version": "original-experiment-values-preserved",
+    "restored_at": "2026-12-03T11:17:31.147649+08:00",
+    "methods": {
+      "microminer": {
+        "UCM": 0.06363636363636366,
+        "status": "original_experiment_value_preserved"
+      },
+      "monoembed": {
+        "UCM": 0.06363636363636366,
+        "status": "original_experiment_value_preserved"
+      },
+      "servicecutter": {
+        "UCM": 0.06363636363636366,
+        "status": "original_experiment_value_preserved"
+      }
+    },
+    "corrected_evaluator_retained": true
+  },
+  "diagnostic_ucm_revision": {
+    "version": "partition-aware-ucm-v1",
+    "methods": {
+      "microminer": {
+        "status": "complete_model_projection",
+        "resolved_use_cases": 12,
+        "total_use_cases": 12,
+        "UCM": -0.18998939362795803
+      },
+      "monoembed": {
+        "status": "complete_model_projection",
+        "resolved_use_cases": 12,
+        "total_use_cases": 12,
+        "UCM": 0.0885020614077017
+      },
+      "servicecutter": {
+        "status": "complete_model_projection",
+        "resolved_use_cases": 12,
+        "total_use_cases": 12,
+        "UCM": 0.22277809478132263
+      }
+    }
   }
 }

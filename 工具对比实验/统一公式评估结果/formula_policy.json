@@ -1,0 +1,21 @@
+{
+  "version": "paper-formulas-strict-model-v1",
+  "metric_directions": {
+    "IFN": "minimize",
+    "CHD": "maximize",
+    "Instability": "maximize",
+    "UCM": "maximize",
+    "CMQ": "maximize"
+  },
+  "interface_semantics": "Distinct remote entity interfaces from UC/entity access and entity/entity references, not measured RPC endpoints.",
+  "IFN": "Mean |provided union required| across every saved service.",
+  "Instability": "Mean provided/(provided+required); isolated service contributes one.",
+  "CHD": "Ordered distinct operation-pair entity Jaccard sum / n_s^2, then average all services; n_s=0 contributes zero.",
+  "CMQ": "Within minus across distinct unordered entity-pair scalar-attribute-name Jaccard; empty pair mean zero.",
+  "UCM": "Within minus across distinct unordered UC-pair (0.2 shared actor + 0.3 direct include/extend + 0.5 binary entity cosine).",
+  "attributes": "Case-sensitive scalar property names, including inherited scalar properties, excluding association ends and types.",
+  "operation_domain": "Union of source declared and Contract operations, qualified by Service::operation. No dropping unmapped operations.",
+  "missing_data": "Unknown accesses and absent/overlapping owners block only affected metrics. No zero imputation, plurality votes, cluster fallback or entity hardening.",
+  "aggregation": "All saved runs required for a mean. Sample standard deviation only for n>1. Native representatives not reselected.",
+  "ED": "Only if all four methods have all five means and identical generation input hashes. Equal-weight min-max loss Euclidean distance of method means; constant columns contribute zero."
+}

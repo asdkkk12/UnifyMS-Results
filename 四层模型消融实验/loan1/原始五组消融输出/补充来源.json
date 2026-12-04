@@ -1,0 +1,18 @@
+{
+  "folder": "loan1",
+  "case": "loan",
+  "source": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/loan-input-layers-20261130-230516",
+  "destination": "/Volumes/PPLE/UnifyMS实验结果/四层模型消融实验/loan1/原始五组消融输出",
+  "originalRuns": 50,
+  "originalGroupCounts": {
+    "full": 10,
+    "without-usecases": 10,
+    "without-entities": 10,
+    "without-operations": 10,
+    "without-actors": 10
+  },
+  "selectedRuns": 10,
+  "inputSha256": "d2571e3c889b921a0a10548a2f6ba554e203059de7fc08f3efa2020fd492aed5",
+  "restoredAt": "2026-12-03T15:47:42.790684+08:00",
+  "scope": "Original run outputs, calibration, reports, input, manifest and status. Frozen implementation source is retained at the source location, not duplicated."
+}

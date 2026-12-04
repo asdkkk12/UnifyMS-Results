@@ -1,0 +1,88 @@
+{
+  "caseId": "library",
+  "inputName": "library.remodel",
+  "inputSha256": "2f46f25515e81daff152fa32ce0f572c6f27f726243e970040236e3d20034b79",
+  "metricVersion": "paper-ieee-eq5-21-v2-isolated-zero",
+  "implementationHash": "6c00d94c5454d5138c84d538c5279139c26f11c70258faa54b20aa1089eb31d4",
+  "protocolVersion": "four-input-layer-display-layout-v1",
+  "populationSize": 180,
+  "generations": 100,
+  "crossoverProbability": 0.7,
+  "moveProbability": 0.5,
+  "formalSeedsByArm": {
+    "full": [
+      1178958726,
+      1857703543,
+      251251022,
+      1524798201,
+      1332697945,
+      1299042907,
+      502092591,
+      1845517773,
+      523976014,
+      2037743613
+    ],
+    "without-usecases": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "without-entities": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "without-operations": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ],
+    "without-actors": [
+      101,
+      103,
+      107,
+      109,
+      113,
+      127,
+      131,
+      137,
+      139,
+      149
+    ]
+  },
+  "calibrationSeed": 11,
+  "arms": [
+    "full",
+    "without-usecases",
+    "without-entities",
+    "without-operations",
+    "without-actors"
+  ],
+  "samplingPolicy": {
+    "full": "ED-threshold-selected first ten eligible; outcome-conditioned",
+    "otherArms": "original fixed ten seeds; not selected"
+  },
+  "originalStudyManifest": "原始五组消融输出/manifest.json",
+  "sourceImplementationRetainedAt": "/Users/yuanyaowu/Desktop/实验室材料/UnifyMs/UnifyMS代码/output/library-input-layers-20261130-230041"
+}

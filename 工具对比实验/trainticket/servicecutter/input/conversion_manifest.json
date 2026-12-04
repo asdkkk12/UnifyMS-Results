@@ -1,0 +1,144 @@
+{
+  "entities": 58,
+  "real_fields": 355,
+  "all_use_cases": 50,
+  "nonempty_contract_access_use_cases": 15,
+  "omitted_unknown_or_empty_entity_access_use_cases": [
+    "manageContacts",
+    "manageStation",
+    "manageTrain",
+    "manageConfig",
+    "managePrice",
+    "manageOrder",
+    "executeOrder",
+    "manageRoute",
+    "manageTravel",
+    "manageUser",
+    "manageAssurance",
+    "manageConsignPrice",
+    "manageConsign",
+    "manageFoodDelivery",
+    "updateTripId",
+    "updateSeatNo",
+    "updateDeliveryTime",
+    "manageFood",
+    "addMoney",
+    "manageAccout",
+    "createAccout",
+    "drawBack",
+    "preserve_success",
+    "order_create_success",
+    "order_changed_success",
+    "order_cancel_success",
+    "managePayment",
+    "getMinStopStations",
+    "manageSeat",
+    "manageSecurityConfig",
+    "getFoodStores",
+    "getTrainFood",
+    "getByCheapestTravel",
+    "getByQuickestTravel",
+    "manageWaitListOrders"
+  ],
+  "uc_entities": {
+    "manageContacts": [],
+    "manageStation": [],
+    "manageTrain": [],
+    "manageConfig": [],
+    "managePrice": [],
+    "manageOrder": [],
+    "executeOrder": [],
+    "manageRoute": [],
+    "manageTravel": [],
+    "manageUser": [],
+    "manageAssurance": [],
+    "queryForTravel": [
+      "Price",
+      "Route",
+      "Station",
+      "Train"
+    ],
+    "cancelTicket": [
+      "Accout",
+      "Order"
+    ],
+    "manageConsignPrice": [],
+    "getPriceByWeightAndRegion": [
+      "PriceConfig"
+    ],
+    "manageConsign": [],
+    "executeTicket": [
+      "Order"
+    ],
+    "manageFoodDelivery": [],
+    "updateTripId": [],
+    "updateSeatNo": [],
+    "updateDeliveryTime": [],
+    "manageFood": [],
+    "pay": [
+      "Order",
+      "Payment"
+    ],
+    "addMoney": [],
+    "manageAccout": [],
+    "createAccout": [],
+    "drawBack": [],
+    "payDifference": [
+      "Order",
+      "Payment"
+    ],
+    "preserve_success": [],
+    "order_create_success": [],
+    "order_changed_success": [],
+    "order_cancel_success": [],
+    "securityInfoCheck": [
+      "Order",
+      "SecurityConfig"
+    ],
+    "managePayment": [],
+    "preserve": [
+      "Assurance",
+      "Consign",
+      "Contacts",
+      "Food",
+      "Order",
+      "SecurityConfig",
+      "Travel",
+      "User"
+    ],
+    "rebook": [
+      "Order",
+      "Travel"
+    ],
+    "getCheapestRoutes": [
+      "Travel"
+    ],
+    "getQuickestRoutes": [
+      "Travel"
+    ],
+    "getMinStopStations": [],
+    "manageSeat": [],
+    "distributeSeat": [
+      "Order"
+    ],
+    "manageSecurityConfig": [],
+    "getFoodStores": [],
+    "getTrainFood": [],
+    "getTransferResult": [
+      "Travel"
+    ],
+    "getByCheapestTravel": [],
+    "getByQuickestTravel": [],
+    "getByMinStation": [
+      "Route",
+      "Seat",
+      "Train"
+    ],
+    "manageWaitListOrders": [],
+    "getLeftTicketOfInterval": [
+      "Config",
+      "Order"
+    ]
+  },
+  "policy": "Real declared fields/association end names; exact UC-to-contract operation name; conservative entity-level access expanded to all actual fields; no fake id/sentinel, no typo aliases, no guessed CRUD methods. Native CW solver selected before seeing results."
+}

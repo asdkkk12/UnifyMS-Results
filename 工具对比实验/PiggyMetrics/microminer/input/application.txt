@@ -1,6 +1,0 @@
-AccountServiceAccountServiceImpl.java
-NotificationServiceEmailServiceImpl.java
-NotificationServiceNotificationServiceImpl.java
-NotificationServiceRecipientServiceImpl.java
-StatisticsServiceExchangeRatesServiceImpl.java
-StatisticsServiceStatisticsServiceImpl.java

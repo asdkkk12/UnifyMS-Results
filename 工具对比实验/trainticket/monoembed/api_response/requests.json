@@ -1,0 +1,137 @@
+[
+  {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "payload": {
+      "model": "qwen3.7-text-embedding-flash",
+      "input": [
+        "// Derived from RapidOOD .remodel\n// service TrainticketSystem: queryForTravel, cancelTicket, drawBack\npublic class TrainticketSystem {\n    public void queryForTravel(Object info) {}\n    public void cancelTicket(Object orderId, Object loginId) {}\n    public void drawBack() {}\n}",
+        "// Derived from RapidOOD .remodel\n// service ThirdPartyServices: \npublic class ThirdPartyServices {\n\n}",
+        "// Derived from RapidOOD .remodel\n// service QueryForTravelService: queryStation, queryTrain, queryRoute, showPrice\npublic class QueryForTravelService {\n    public void queryStation(Object stationId) {}\n    public void queryTrain(Object trainId) {}\n    public void queryRoute(Object routeId) {}\n    public void showPrice(Object tripId) {}\n}",
+        "// Derived from RapidOOD .remodel\n// service CancelTicketService: queryOrder, modifyOrder, caculate, drawback, queryUser, sendNotification\npublic class CancelTicketService {\n    public void queryOrder(Object orderId) {}\n    public void modifyOrder() {}\n    public void caculate() {}\n    public void drawback(Object accountId, Object price) {}\n    public void queryUser(Object userId) {}\n    public void sendNotification(Object message) {}\n}",
+        "// Derived from RapidOOD .remodel\n// service PayService: queryOder, queryAccout, sendEmial\npublic class PayService {\n    public void queryOder(Object orderId) {}\n    public void queryAccout(Object accoutId) {}\n    public void sendEmial(Object message) {}\n}",
+        "// Derived from RapidOOD .remodel\n// service PreserveService: checkSecurity, queryContacts, queryTravels, queryTravelInfo, createNewOrder, buyAssurance, addFoodOrder, addConsign\npublic class PreserveService {\n    public void checkSecurity() {}\n    public void queryContacts() {}\n    public void queryTravels() {}\n    public void queryTravelInfo() {}\n    public void createNewOrder() {}\n    public void buyAssurance() {}\n    public void addFoodOrder() {}\n    public void addConsign() {}\n}",
+        "// Derived from RapidOOD .remodel\n// service RebookService: getOrder, getTrip, modifyNewOder, setNewRoute, setNewTrain, setNewSeat\npublic class RebookService {\n    public void getOrder(Object orderId) {}\n    public void getTrip(Object tripId) {}\n    public void modifyNewOder(Object orderId) {}\n    public void setNewRoute(Object routeId) {}\n    public void setNewTrain(Object trainId) {}\n    public void setNewSeat(Object seatId) {}\n}",
+        "// Derived from RapidOOD .remodel\npublic class Price {\n    private String Id;\n    private String TrainType;\n    private String RouteId;\n    private Real BasicPriceRate;\n    private Real FirstClassPriceRate;\n    private Train Train;\n    private Route Route;\n    private PriceInfo Info;\n}",
+        "// Derived from RapidOOD .remodel\npublic class PriceInfo {\n    private String Id;\n    private String TrainType;\n    private String RouteId;\n    private Real BasicPriceRate;\n    private Real FirstClassPriceRate;\n    private Train Train;\n    private Route Route;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Assurance {\n    private String Id;\n    private String OrderId;\n    private AssuranceType Type;\n    private AssuranceTypeBean AssurancetoAssuranceTypeBean;\n    private PlainAssurance AssurancetoPlainAssurance;\n    private User BelongedToUser;\n}"
+      ],
+      "dimensions": 1024,
+      "encoding_format": "float"
+    }
+  },
+  {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "payload": {
+      "model": "qwen3.7-text-embedding-flash",
+      "input": [
+        "// Derived from RapidOOD .remodel\npublic class AssuranceTypeBean {\n    private Integer Index;\n    private String Name;\n    private Real Price;\n}",
+        "// Derived from RapidOOD .remodel\npublic class PlainAssurance {\n    private String Id;\n    private String OrderId;\n    private Integer TypeIndex;\n    private String TypeName;\n    private Real TypePrice;\n}",
+        "// Derived from RapidOOD .remodel\npublic class User {\n    private String UserId;\n    private String UserName;\n    private String Password;\n    private Set Roles;\n    private Integer Gender;\n    private Integer DocumentType;\n    private String DocumentNum;\n    private String Email;\n    private Assurance Own;\n}",
+        "// Derived from RapidOOD .remodel\npublic class AuthDto {\n    private String UserId;\n    private String Username;\n    private String Password;\n    private User BelongedUser;\n}",
+        "// Derived from RapidOOD .remodel\npublic class BasicAuthDto {\n    private String Username;\n    private String Password;\n    private String VerficationCode;\n    private User BelongedUser;\n}",
+        "// Derived from RapidOOD .remodel\npublic class TokenDto {\n    private String UserId;\n    private String Username;\n    private String Token;\n    private User BelongedUser;\n}",
+        "// Derived from RapidOOD .remodel\npublic class GetAccountByIdInfo {\n    private String AccoutId;\n    private Accout Accout;\n}",
+        "// Derived from RapidOOD .remodel\npublic class GetAccountByIdResult {\n    private Boolean Status;\n    private String Message;\n    private Accout Accout;\n    private Accout Accout;\n}",
+        "// Derived from RapidOOD .remodel\npublic class GetOrderByIdInfo {\n    private String OrderId;\n    private Order Order;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Order {\n    private String Id;\n    private String BoughtData;\n    private String TravelDate;\n    private String TravelTime;\n    private String AccoutId;\n    private String ContactsName;\n    private Integer DocumentType;\n    private String ContactsDocumentNumber;\n    private String TrainNumber;\n    private Integer CoachNumber;\n    private Integer SeatClass;\n    private String SeatNumber;\n    private String From;\n    private String To;\n    private Integer Status;\n    private String Price;\n    private OrderAlterInfo AlterInfo;\n    private OrderInfo OrderInfo;\n}"
+      ],
+      "dimensions": 1024,
+      "encoding_format": "float"
+    }
+  },
+  {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "payload": {
+      "model": "qwen3.7-text-embedding-flash",
+      "input": [
+        "// Derived from RapidOOD .remodel\npublic class OrderAlterInfo {\n    private String AccoutId;\n    private String PreviousOrderId;\n    private String LoginToken;\n    private Order NewOrderInfo;\n    private Order NewOrderInfo;\n}",
+        "// Derived from RapidOOD .remodel\npublic class OrderInfo {\n    private String LoginId;\n    private String TravelDateStart;\n    private String TravelDateEnd;\n    private String BoughtDateStart;\n    private String BoughtDateEnd;\n    private Integer State;\n    private Boolean EnableTravelDateQuery;\n    private Boolean EnableBoughtDateQuery;\n    private Boolean EnableStateQuery;\n    private Order Order;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Accout {\n    private String Id;\n    private String AccoutId;\n    private String LoginId;\n    private String Password;\n    private String Gender;\n    private String Name;\n    private String Money;\n    private Integer DocumentType;\n    private String DocumentNum;\n    private String Email;\n    private Balance Balances;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Config {\n    private String Name;\n    private String Value;\n    private String Description;\n}",
+        "// Derived from RapidOOD .remodel\npublic class ConsignPrice {\n    private String Id;\n    private Integer Index;\n    private Real InitialWeight;\n    private Real InitialPrice;\n    private Real WithinPrice;\n    private Real BeyondPrice;\n    private Consign Consigns;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Consign {\n    private String Id;\n    private String OrderId;\n    private String AccoutId;\n    private String HandleDate;\n    private String TargetDate;\n    private String From;\n    private String To;\n    private String Consignee;\n    private String Phone;\n    private Real Weight;\n    private Boolean IsWithin;\n    private ConsignPrice Price;\n    private ConsignRecord Record;\n}",
+        "// Derived from RapidOOD .remodel\npublic class ConsignRecord {\n    private String Id;\n    private String OrderId;\n    private String HandleDate;\n    private String TargetDate;\n    private String From;\n    private String To;\n    private String Consignee;\n    private String Phone;\n    private Real Weight;\n    private Boolean IsWithin;\n    private Consign Consign;\n}",
+        "// Derived from RapidOOD .remodel\npublic class GetPriceDomain {\n    private Real Weight;\n    private Boolean IsWithinRegion;\n}",
+        "// Derived from RapidOOD .remodel\npublic class InsertConsignRecordResult {\n    private Boolean Status;\n    private String Message;\n    private ConsignRecord ConsignRecord;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Contacts {\n    private String Id;\n    private String AccountId;\n    private String Name;\n    private String DocumentNumber;\n    private String PhoneNumber;\n}"
+      ],
+      "dimensions": 1024,
+      "encoding_format": "float"
+    }
+  },
+  {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "payload": {
+      "model": "qwen3.7-text-embedding-flash",
+      "input": [
+        "// Derived from RapidOOD .remodel\npublic class Delivery {\n    private String Id;\n    private String OrderId;\n    private String FoodName;\n    private String StoreName;\n    private String StationName;\n    private DeliveryInfo Info;\n}",
+        "// Derived from RapidOOD .remodel\npublic class DeliveryInfo {\n    private String OrderId;\n    private String DeliveryTime;\n    private Delivery Delivery;\n}",
+        "// Derived from RapidOOD .remodel\npublic class FoodDeliveryOrder {\n    private String Id;\n    private String StationFoodStoreId;\n    private Set FoodList;\n    private String TripId;\n    private Integer SeatNo;\n    private String CreatedTime;\n    private String DeliveryTime;\n    private String DeliveryFee;\n    private Food Food;\n}",
+        "// Derived from RapidOOD .remodel\npublic class SeatInfo {\n    private String OrderId;\n    private Integer SeatNo;\n}",
+        "// Derived from RapidOOD .remodel\npublic class StationFoodStore {\n    private String Id;\n    private String StationId;\n    private String StoreName;\n    private String Telephone;\n    private String BusinessTime;\n    private Real DeliveryFee;\n    private Set FoodList;\n    private Food Food;\n}",
+        "// Derived from RapidOOD .remodel\npublic class TripOrderInfo {\n    private String OrderId;\n    private String TripId;\n}",
+        "// Derived from RapidOOD .remodel\npublic class AllTripFood {\n    private Set TrainFoodList;\n    private Set FoodStoreList;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Food {\n    private String Id;\n    private String OrderId;\n    private Integer FoodType;\n    private String StationName;\n    private String StoreName;\n    private String FoodName;\n    private Real Price;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Balance {\n    private String UserId;\n    private String Balance;\n    private Accout Accout;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Money {\n    private String Id;\n    private String UserId;\n    private String Name;\n    private MoneyType Type;\n}"
+      ],
+      "dimensions": 1024,
+      "encoding_format": "float"
+    }
+  },
+  {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "payload": {
+      "model": "qwen3.7-text-embedding-flash",
+      "input": [
+        "// Derived from RapidOOD .remodel\npublic class Payment {\n    private String Id;\n    private String OrderId;\n    private String UserId;\n    private String Price;\n    private PaymentType Type;\n    private OutsidePaymentInfo PaymentInfo;\n    private PaymentInfo Info;\n}",
+        "// Derived from RapidOOD .remodel\npublic class OutsidePaymentInfo {\n    private String OrderId;\n    private String Price;\n    private String UserId;\n}",
+        "// Derived from RapidOOD .remodel\npublic class PaymentInfo {\n    private String UserId;\n    private String OrderId;\n    private String TripId;\n    private String Price;\n    private Payment Payment;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Mail {\n    private String MailFrom;\n    private String MailTo;\n    private String MailCc;\n    private String MailBcc;\n    private String MailSubject;\n    private String MailContent;\n    private String ContentType;\n    private Set Attachment;\n}",
+        "// Derived from RapidOOD .remodel\npublic class NotifyInfo {\n    private String Id;\n    private Boolean SendStatus;\n    private String Email;\n    private String OrderNumber;\n    private String UserName;\n    private String StartPlace;\n    private String EndPlace;\n    private String StartTime;\n    private String Time;\n    private String SeatClass;\n    private String SeatNumber;\n    private String Price;\n}",
+        "// Derived from RapidOOD .remodel\npublic class PriceConfig {\n    private String Id;\n    private String TrainType;\n    private String RouteId;\n    private Real BasicPriceRate;\n    private Real FirstClassPriceRate;\n}",
+        "// Derived from RapidOOD .remodel\npublic class RebookInfo {\n    private String LoginId;\n    private String OrderId;\n    private String OldTripId;\n    private String TripId;\n    private Integer SeatType;\n    private String Time;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Route {\n    private String Id;\n    private Set Stations;\n    private Set Distances;\n    private String StartStation;\n    private String EndStation;\n    private RouteInfo Info;\n}",
+        "// Derived from RapidOOD .remodel\npublic class RouteInfo {\n    private String Id;\n    private String StationList;\n    private Integer DistanceList;\n    private String StartStation;\n    private String EndStation;\n}",
+        "// Derived from RapidOOD .remodel\npublic class SecurityConfig {\n    private String Id;\n    private String Name;\n    private String Value;\n    private String Description;\n}"
+      ],
+      "dimensions": 1024,
+      "encoding_format": "float"
+    }
+  },
+  {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "payload": {
+      "model": "qwen3.7-text-embedding-flash",
+      "input": [
+        "// Derived from RapidOOD .remodel\npublic class Station {\n    private String Id;\n    private String Name;\n    private Integer StayTime;\n}",
+        "// Derived from RapidOOD .remodel\npublic class TrainFood {\n    private String Id;\n    private String TripId;\n    private Set FoodList;\n    private Food Food;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Train {\n    private String Id;\n    private String Name;\n    private Integer EconomyClass;\n    private Integer ConfortClass;\n    private Integer AverageSpeed;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Seat {\n    private String TravelDate;\n    private String TrainNumber;\n    private String StartStation;\n    private String DestStation;\n    private Integer SeatType;\n    private Set Stations;\n    private Station Stations;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Travel {\n    private Trip Trip;\n    private String StartPlace;\n    private String EndPlace;\n    private String DepartureTime;\n    private Trip Trip;\n}",
+        "// Derived from RapidOOD .remodel\npublic class Trip {\n    private String Id;\n    private TripId TripId;\n    private String TrainName;\n    private String RouteId;\n    private String StartStationName;\n    private String StationsName;\n    private String TerminalStationName;\n    private String StartTime;\n    private String EndTime;\n    private TripId TripId;\n    private Train Train;\n    private Route Route;\n}",
+        "// Derived from RapidOOD .remodel\npublic class TripId {\n    private Type Type;\n    private String Number;\n}",
+        "// Derived from RapidOOD .remodel\npublic class AdminTrip {\n    private Trip Trip;\n    private Train Train;\n    private Route Route;\n    private Trip Trip;\n    private Train Train;\n}",
+        "// Derived from RapidOOD .remodel\npublic class TripAllDetail {\n    private Boolean Status;\n    private String Message;\n    private TripResponse TripResponse;\n    private Trip Trip;\n    private TripResponse TripResponse;\n    private Trip Trip;\n}",
+        "// Derived from RapidOOD .remodel\npublic class TripResponse {\n    private TripId TripId;\n    private String TrainName;\n    private String RouteId;\n    private String StartStationName;\n    private String StationsName;\n    private String TerminalStationName;\n    private String StartTime;\n    private String EndTime;\n    private Integer EconomyClass;\n    private Integer ConfortClass;\n    private String PriceForEconomyClass;\n    private String PriceForConfortClass;\n    private TripId TripId;\n}"
+      ],
+      "dimensions": 1024,
+      "encoding_format": "float"
+    }
+  },
+  {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "payload": {
+      "model": "qwen3.7-text-embedding-flash",
+      "input": [
+        "// Derived from RapidOOD .remodel\npublic class TravelAdvanceResultInfo {\n    private String TripId;\n    private String TrainTypeId;\n    private String StartStation;\n    private String EndStation;\n    private Set StopStations;\n    private String PriceForSecondClassSeat;\n    private Integer NumberOfRestTicketSecondClass;\n    private String PriceForFirstClassSeat;\n    private Integer NumberOfRestTicketFirstClass;\n    private String StartTime;\n    private String EndTime;\n    private Trip Trip;\n    private Train Train;\n    private Station Station;\n    private Seat Seat;\n}",
+        "// Derived from RapidOOD .remodel\npublic class TransferTravelResult {\n    private Set FirstSectionResult;\n    private Set SecondSectionResult;\n    private TripResponse TripResponse;\n}",
+        "// Derived from RapidOOD .remodel\npublic class TravelAdvanceResultUnit {\n    private String TripId;\n    private String TrainType;\n    private String StartStation;\n    private String EndStation;\n    private Set StopStations;\n    private String PriceForSecondClassSet;\n    private Integer NumberOfRestTicketSecondSeat;\n    private String StartTime;\n    private String EndTime;\n}",
+        "// Derived from RapidOOD .remodel\npublic class WaitListOrder {\n    private String Id;\n    private String TravelTime;\n    private String AccountId;\n    private String ContactsId;\n    private String ContactsName;\n    private Integer ContactsDocumentType;\n    private String ContactsDocumentNumber;\n    private String TrainNumber;\n    private Integer SeatType;\n    private Accout Accout;\n    private Train Train;\n    private Seat Seat;\n}",
+        "// Derived from RapidOOD .remodel\npublic class WaitListOrderVO {\n    private String AccoutId;\n    private String ContactsId;\n    private String TripId;\n    private Integer SeatType;\n    private String Time;\n    private String From;\n    private String To;\n    private String Price;\n    private Trip Trip;\n    private Accout Accout;\n    private Seat Seat;\n}"
+      ],
+      "dimensions": 1024,
+      "encoding_format": "float"
+    }
+  }
+]

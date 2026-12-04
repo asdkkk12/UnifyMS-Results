@@ -1,0 +1,9 @@
+{
+  "IFN": 0.9090909090909091,
+  "UCM": 0.07304151793467566,
+  "Intra_Cohesion": 0.22488943679503975,
+  "Inter_Coupling": 0.1755304930914568,
+  "CMQ": 0.04935894370358296,
+  "microservices": 33
+}
+wrote /tmp/trainticket_20261202_01/servicecutter/metrics.json
